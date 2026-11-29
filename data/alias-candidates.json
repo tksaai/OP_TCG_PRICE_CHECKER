@@ -1086,7 +1086,7 @@
       {
         "shopId": "mercard",
         "shopName": "メルカード",
-        "sourceKey": "st01-006@promo",
+        "sourceKey": "st01-006@flagship+promo",
         "identityKey": "st01-006@promo",
         "name": "トニートニー・チョッパー【プロモ】《赤》",
         "modelNo": "ST01-006",
@@ -2260,7 +2260,7 @@
           "unopened",
           "セブンイレブンイラスト"
         ],
-        "latestPrice": 400,
+        "latestPrice": 300,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20230818_d075a3.png"
       },
       {
@@ -2893,171 +2893,6 @@
     ]
   },
   {
-    "candidateId": "candidate_P-033_promo",
-    "suggestedCanonicalId": "P-033_PROMO",
-    "canonicalName": "モンキー・D・ルフィ【プロモ】《青》",
-    "modelCode": "P-033",
-    "signature": "promo",
-    "candidateScore": 66,
-    "confidence": 66,
-    "nameScore": 25,
-    "imageScore": null,
-    "imageStats": {
-      "max": null,
-      "median": null,
-      "min": null,
-      "pairCount": 0,
-      "hashedRecords": 1,
-      "totalRecords": 3
-    },
-    "priceStats": {
-      "min": 200,
-      "max": 8000,
-      "ratio": 40
-    },
-    "maxPrice": 8000,
-    "riskLevel": "high",
-    "warnings": [
-      "同一店舗の複数商品を含む（mercard 2件）",
-      "価格差 約40倍（価格は参考情報）",
-      "店舗間の画像比較データなし"
-    ],
-    "duplicateShops": [
-      {
-        "shopId": "mercard",
-        "count": 2
-      }
-    ],
-    "conditionConflict": false,
-    "records": [
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "p-033@promo+連載開始号表紙イラスト+週刊少年ジャンプ2023年67合併号",
-        "identityKey": "p-033@promo+連載開始号表紙イラスト+週刊少年ジャンプ2023年67合併号",
-        "name": "モンキー・D・ルフィ【プロモ】《青》※連載開始号表紙イラスト",
-        "modelNo": "週刊少年ジャンプ2023年6-7合併号P-033",
-        "tags": [
-          "promo",
-          "連載開始号表紙イラスト",
-          "週刊少年ジャンプ2023年67合併号"
-        ],
-        "latestPrice": 8000,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20230107_f39067.jpg"
-      },
-      {
-        "shopId": "torecard",
-        "shopName": "トレカード秋葉原",
-        "sourceKey": "p-033@promo+週刊少年ジャンプ",
-        "identityKey": "p-033@promo+週刊少年ジャンプ",
-        "name": "モンキー・D・ルフィ 【プロモ】【週刊少年ジャンプ】【青】【P-033】",
-        "modelNo": "P-033",
-        "tags": [
-          "promo",
-          "週刊少年ジャンプ"
-        ],
-        "latestPrice": 1000,
-        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/P-033.jpeg"
-      },
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "p-033@promo+週刊少年ジャンプ2023年67合併号",
-        "identityKey": "p-033@promo+週刊少年ジャンプ2023年67合併号",
-        "name": "モンキー・D・ルフィ【プロモ】《青》",
-        "modelNo": "週刊少年ジャンプ2023年6-7合併号P-033",
-        "tags": [
-          "promo",
-          "週刊少年ジャンプ2023年67合併号"
-        ],
-        "latestPrice": 200,
-        "imageUrl": ""
-      }
-    ]
-  },
-  {
-    "candidateId": "candidate_P-111_promo",
-    "suggestedCanonicalId": "P-111_PROMO",
-    "canonicalName": "ニコ・ロビン【プロモ】《緑》",
-    "modelCode": "P-111",
-    "signature": "promo",
-    "candidateScore": 64,
-    "confidence": 64,
-    "nameScore": 15,
-    "imageScore": null,
-    "imageStats": {
-      "max": null,
-      "median": null,
-      "min": null,
-      "pairCount": 0,
-      "hashedRecords": 0,
-      "totalRecords": 3
-    },
-    "priceStats": {
-      "min": 100,
-      "max": 8000,
-      "ratio": 80
-    },
-    "maxPrice": 8000,
-    "riskLevel": "high",
-    "warnings": [
-      "同一店舗の複数商品を含む（mercard 2件）",
-      "価格差 約80倍（価格は参考情報）",
-      "店舗間の画像比較データなし"
-    ],
-    "duplicateShops": [
-      {
-        "shopId": "mercard",
-        "count": 2
-      }
-    ],
-    "conditionConflict": false,
-    "records": [
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "p-111@promo+オフィシャルプレイマットナミロビン",
-        "identityKey": "p-111@promo+オフィシャルプレイマットナミロビン",
-        "name": "ニコ・ロビン【プロモ】《緑》",
-        "modelNo": "オフィシャルプレイマット -ナミ&#038;ロビン-版P-111",
-        "tags": [
-          "promo",
-          "オフィシャルプレイマットナミロビン"
-        ],
-        "latestPrice": 8000,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20261016_d76dcb.png"
-      },
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "p-111@promo+交流会配布版ノマル",
-        "identityKey": "p-111@promo+交流会配布版ノマル",
-        "name": "ニコ・ロビン【プロモ】《緑》",
-        "modelNo": "交流会配布版ノーマル仕様P-111",
-        "tags": [
-          "promo",
-          "交流会配布版ノマル"
-        ],
-        "latestPrice": 300,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20251007_46228b.png"
-      },
-      {
-        "shopId": "torecard",
-        "shopName": "トレカード秋葉原",
-        "sourceKey": "p-111@promo+交流会",
-        "identityKey": "p-111@promo+交流会",
-        "name": "ニコ・ロビン 【P】【プロモ】【交流会】【緑】【P-111】",
-        "modelNo": "P-111",
-        "tags": [
-          "promo",
-          "交流会"
-        ],
-        "latestPrice": 100,
-        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/P-111.png"
-      }
-    ]
-  },
-  {
     "candidateId": "candidate_OP01-016_parallel_promo",
     "suggestedCanonicalId": "OP01-016_PARALLEL_PROMO",
     "canonicalName": "ナミ【プロモ】《赤》",
@@ -3316,6 +3151,88 @@
         ],
         "latestPrice": 2200,
         "imageUrl": ""
+      }
+    ]
+  },
+  {
+    "candidateId": "candidate_P-111_promo",
+    "suggestedCanonicalId": "P-111_PROMO",
+    "canonicalName": "ニコ・ロビン【プロモ】《緑》",
+    "modelCode": "P-111",
+    "signature": "promo",
+    "candidateScore": 64,
+    "confidence": 64,
+    "nameScore": 15,
+    "imageScore": null,
+    "imageStats": {
+      "max": null,
+      "median": null,
+      "min": null,
+      "pairCount": 0,
+      "hashedRecords": 0,
+      "totalRecords": 3
+    },
+    "priceStats": {
+      "min": 100,
+      "max": 6500,
+      "ratio": 65
+    },
+    "maxPrice": 6500,
+    "riskLevel": "high",
+    "warnings": [
+      "同一店舗の複数商品を含む（mercard 2件）",
+      "価格差 約65倍（価格は参考情報）",
+      "店舗間の画像比較データなし"
+    ],
+    "duplicateShops": [
+      {
+        "shopId": "mercard",
+        "count": 2
+      }
+    ],
+    "conditionConflict": false,
+    "records": [
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "p-111@promo+オフィシャルプレイマットナミロビン",
+        "identityKey": "p-111@promo+オフィシャルプレイマットナミロビン",
+        "name": "ニコ・ロビン【プロモ】《緑》",
+        "modelNo": "オフィシャルプレイマット -ナミ&#038;ロビン-版P-111",
+        "tags": [
+          "promo",
+          "オフィシャルプレイマットナミロビン"
+        ],
+        "latestPrice": 6500,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20261016_d76dcb.png"
+      },
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "p-111@promo+交流会配布版ノマル",
+        "identityKey": "p-111@promo+交流会配布版ノマル",
+        "name": "ニコ・ロビン【プロモ】《緑》",
+        "modelNo": "交流会配布版ノーマル仕様P-111",
+        "tags": [
+          "promo",
+          "交流会配布版ノマル"
+        ],
+        "latestPrice": 300,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20251007_46228b.png"
+      },
+      {
+        "shopId": "torecard",
+        "shopName": "トレカード秋葉原",
+        "sourceKey": "p-111@promo+交流会",
+        "identityKey": "p-111@promo+交流会",
+        "name": "ニコ・ロビン 【P】【プロモ】【交流会】【緑】【P-111】",
+        "modelNo": "P-111",
+        "tags": [
+          "promo",
+          "交流会"
+        ],
+        "latestPrice": 100,
+        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/P-111.png"
       }
     ]
   },
@@ -3938,6 +3855,89 @@
     ]
   },
   {
+    "candidateId": "candidate_P-033_promo",
+    "suggestedCanonicalId": "P-033_PROMO",
+    "canonicalName": "モンキー・D・ルフィ【プロモ】《青》",
+    "modelCode": "P-033",
+    "signature": "promo",
+    "candidateScore": 67,
+    "confidence": 67,
+    "nameScore": 25,
+    "imageScore": null,
+    "imageStats": {
+      "max": null,
+      "median": null,
+      "min": null,
+      "pairCount": 0,
+      "hashedRecords": 1,
+      "totalRecords": 3
+    },
+    "priceStats": {
+      "min": 200,
+      "max": 4000,
+      "ratio": 20
+    },
+    "maxPrice": 4000,
+    "riskLevel": "high",
+    "warnings": [
+      "同一店舗の複数商品を含む（mercard 2件）",
+      "価格差 約20倍（価格は参考情報）",
+      "店舗間の画像比較データなし"
+    ],
+    "duplicateShops": [
+      {
+        "shopId": "mercard",
+        "count": 2
+      }
+    ],
+    "conditionConflict": false,
+    "records": [
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "p-033@promo+連載開始号表紙イラスト+週刊少年ジャンプ2023年67合併号",
+        "identityKey": "p-033@promo+連載開始号表紙イラスト+週刊少年ジャンプ2023年67合併号",
+        "name": "モンキー・D・ルフィ【プロモ】《青》※連載開始号表紙イラスト",
+        "modelNo": "週刊少年ジャンプ2023年6-7合併号P-033",
+        "tags": [
+          "promo",
+          "連載開始号表紙イラスト",
+          "週刊少年ジャンプ2023年67合併号"
+        ],
+        "latestPrice": 4000,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20230107_f39067.jpg"
+      },
+      {
+        "shopId": "torecard",
+        "shopName": "トレカード秋葉原",
+        "sourceKey": "p-033@promo+週刊少年ジャンプ",
+        "identityKey": "p-033@promo+週刊少年ジャンプ",
+        "name": "モンキー・D・ルフィ 【プロモ】【週刊少年ジャンプ】【青】【P-033】",
+        "modelNo": "P-033",
+        "tags": [
+          "promo",
+          "週刊少年ジャンプ"
+        ],
+        "latestPrice": 1000,
+        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/P-033.jpeg"
+      },
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "p-033@promo+週刊少年ジャンプ2023年67合併号",
+        "identityKey": "p-033@promo+週刊少年ジャンプ2023年67合併号",
+        "name": "モンキー・D・ルフィ【プロモ】《青》",
+        "modelNo": "週刊少年ジャンプ2023年6-7合併号P-033",
+        "tags": [
+          "promo",
+          "週刊少年ジャンプ2023年67合併号"
+        ],
+        "latestPrice": 200,
+        "imageUrl": ""
+      }
+    ]
+  },
+  {
     "candidateId": "candidate_OP13-001_promo_unopened",
     "suggestedCanonicalId": "OP13-001_PROMO_UNOPENED",
     "canonicalName": "モンキー・D・ルフィ【プロモ】《多色》未開封",
@@ -4053,162 +4053,6 @@
         ],
         "latestPrice": 700,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20260210_33b613.jpg"
-      }
-    ]
-  },
-  {
-    "candidateId": "candidate_P-041_promo",
-    "suggestedCanonicalId": "P-041_PROMO",
-    "canonicalName": "モンキー・D・ルフィ【プロモ】《紫》",
-    "modelCode": "P-041",
-    "signature": "promo",
-    "candidateScore": 63,
-    "confidence": 63,
-    "nameScore": 10,
-    "imageScore": null,
-    "imageStats": {
-      "max": null,
-      "median": null,
-      "min": null,
-      "pairCount": 0,
-      "hashedRecords": 2,
-      "totalRecords": 8
-    },
-    "priceStats": {
-      "min": 250,
-      "max": 4000,
-      "ratio": 16
-    },
-    "maxPrice": 4000,
-    "riskLevel": "high",
-    "warnings": [
-      "同一店舗の複数商品を含む（mercard 4件、torecard 4件）",
-      "価格差 約16倍（価格は参考情報）",
-      "店舗間の画像比較データなし"
-    ],
-    "duplicateShops": [
-      {
-        "shopId": "mercard",
-        "count": 4
-      },
-      {
-        "shopId": "torecard",
-        "count": 4
-      }
-    ],
-    "conditionConflict": false,
-    "records": [
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "p-041@promo+バンダイカドゲムフェスタ",
-        "identityKey": "p-041@promo+バンダイカドゲムフェスタ",
-        "name": "モンキー・D・ルフィ【プロモ】《紫》",
-        "modelNo": "バンダイカードゲームフェスタ版P-041",
-        "tags": [
-          "promo",
-          "バンダイカドゲムフェスタ"
-        ],
-        "latestPrice": 4000,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20231113_2ebe4d.jpg"
-      },
-      {
-        "shopId": "torecard",
-        "shopName": "トレカード秋葉原",
-        "sourceKey": "p-041@onepieceemotion+promo+来場者特典",
-        "identityKey": "p-041@onepieceemotion+promo+来場者特典",
-        "name": "モンキー・D・ルフィ 【P】【プロモ】【ONE PIECE EMOTION】【来場者特典】【紫】【P-041】",
-        "modelNo": "P-041",
-        "tags": [
-          "onepieceemotion",
-          "promo",
-          "来場者特典"
-        ],
-        "latestPrice": 3500,
-        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/P-041_p4.jpeg"
-      },
-      {
-        "shopId": "torecard",
-        "shopName": "トレカード秋葉原",
-        "sourceKey": "p-041@bandaicardgamesfest2324worldtour+promo",
-        "identityKey": "p-041@bandaicardgamesfest2324worldtour+promo",
-        "name": "モンキー・D・ルフィ 【プロモ】【BANDAI CARD GAMES Fest23-24 World Tour】【紫】【P-041】",
-        "modelNo": "P-041",
-        "tags": [
-          "bandaicardgamesfest2324worldtour",
-          "promo"
-        ],
-        "latestPrice": 2000,
-        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/P-041_p2.jpeg"
-      },
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "p-041@1stガイド+promo",
-        "identityKey": "p-041@1stガイド+promo",
-        "name": "モンキー・D・ルフィ【プロモ】《紫》",
-        "modelNo": "1stガイド版P-041",
-        "tags": [
-          "1stガイド",
-          "promo"
-        ],
-        "latestPrice": 700,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20230825_bf38bb.jpg"
-      },
-      {
-        "shopId": "torecard",
-        "shopName": "トレカード秋葉原",
-        "sourceKey": "p-041@promo",
-        "identityKey": "p-041@promo",
-        "name": "モンキー・D・ルフィ【プロモ】《紫》",
-        "modelNo": "P-041",
-        "tags": [
-          "promo"
-        ],
-        "latestPrice": 700,
-        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/P-041.jpeg"
-      },
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "p-041@promo+交流会配布",
-        "identityKey": "p-041@promo+交流会配布",
-        "name": "モンキー・D・ルフィ【プロモ】《紫》",
-        "modelNo": "交流会配布版P-041",
-        "tags": [
-          "promo",
-          "交流会配布"
-        ],
-        "latestPrice": 600,
-        "imageUrl": "https://www.mercardop.jp/data/mercardop/product/20230801_72559e.jpg"
-      },
-      {
-        "shopId": "torecard",
-        "shopName": "トレカード秋葉原",
-        "sourceKey": "p-041@promo+交流会",
-        "identityKey": "p-041@promo+交流会",
-        "name": "モンキー・D・ルフィ 【プロモ】【交流会】【紫】【P-041】",
-        "modelNo": "P-041",
-        "tags": [
-          "promo",
-          "交流会"
-        ],
-        "latestPrice": 500,
-        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/P-041.jpeg"
-      },
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "p-041@notforsale+promo",
-        "identityKey": "p-041@notforsale+promo",
-        "name": "モンキー・D・ルフィ【プロモ】《紫》※NOT FOR SALE",
-        "modelNo": "P-041【NOT FOR SALE】",
-        "tags": [
-          "notforsale",
-          "promo"
-        ],
-        "latestPrice": 250,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20260527_b25a67.jpg"
       }
     ]
   },
@@ -4545,6 +4389,162 @@
         ],
         "latestPrice": 400,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20231111_177b55.png"
+      }
+    ]
+  },
+  {
+    "candidateId": "candidate_P-041_promo",
+    "suggestedCanonicalId": "P-041_PROMO",
+    "canonicalName": "モンキー・D・ルフィ【プロモ】《紫》",
+    "modelCode": "P-041",
+    "signature": "promo",
+    "candidateScore": 63,
+    "confidence": 63,
+    "nameScore": 10,
+    "imageScore": null,
+    "imageStats": {
+      "max": null,
+      "median": null,
+      "min": null,
+      "pairCount": 0,
+      "hashedRecords": 2,
+      "totalRecords": 8
+    },
+    "priceStats": {
+      "min": 250,
+      "max": 3500,
+      "ratio": 14
+    },
+    "maxPrice": 3500,
+    "riskLevel": "high",
+    "warnings": [
+      "同一店舗の複数商品を含む（torecard 4件、mercard 4件）",
+      "価格差 約14倍（価格は参考情報）",
+      "店舗間の画像比較データなし"
+    ],
+    "duplicateShops": [
+      {
+        "shopId": "torecard",
+        "count": 4
+      },
+      {
+        "shopId": "mercard",
+        "count": 4
+      }
+    ],
+    "conditionConflict": false,
+    "records": [
+      {
+        "shopId": "torecard",
+        "shopName": "トレカード秋葉原",
+        "sourceKey": "p-041@onepieceemotion+promo+来場者特典",
+        "identityKey": "p-041@onepieceemotion+promo+来場者特典",
+        "name": "モンキー・D・ルフィ 【P】【プロモ】【ONE PIECE EMOTION】【来場者特典】【紫】【P-041】",
+        "modelNo": "P-041",
+        "tags": [
+          "onepieceemotion",
+          "promo",
+          "来場者特典"
+        ],
+        "latestPrice": 3500,
+        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/P-041_p4.jpeg"
+      },
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "p-041@promo+バンダイカドゲムフェスタ",
+        "identityKey": "p-041@promo+バンダイカドゲムフェスタ",
+        "name": "モンキー・D・ルフィ【プロモ】《紫》",
+        "modelNo": "バンダイカードゲームフェスタ版P-041",
+        "tags": [
+          "promo",
+          "バンダイカドゲムフェスタ"
+        ],
+        "latestPrice": 3000,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20231113_2ebe4d.jpg"
+      },
+      {
+        "shopId": "torecard",
+        "shopName": "トレカード秋葉原",
+        "sourceKey": "p-041@bandaicardgamesfest2324worldtour+promo",
+        "identityKey": "p-041@bandaicardgamesfest2324worldtour+promo",
+        "name": "モンキー・D・ルフィ 【プロモ】【BANDAI CARD GAMES Fest23-24 World Tour】【紫】【P-041】",
+        "modelNo": "P-041",
+        "tags": [
+          "bandaicardgamesfest2324worldtour",
+          "promo"
+        ],
+        "latestPrice": 2000,
+        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/P-041_p2.jpeg"
+      },
+      {
+        "shopId": "torecard",
+        "shopName": "トレカード秋葉原",
+        "sourceKey": "p-041@promo",
+        "identityKey": "p-041@promo",
+        "name": "モンキー・D・ルフィ【プロモ】《紫》",
+        "modelNo": "P-041",
+        "tags": [
+          "promo"
+        ],
+        "latestPrice": 700,
+        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/P-041.jpeg"
+      },
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "p-041@promo+交流会配布",
+        "identityKey": "p-041@promo+交流会配布",
+        "name": "モンキー・D・ルフィ【プロモ】《紫》",
+        "modelNo": "交流会配布版P-041",
+        "tags": [
+          "promo",
+          "交流会配布"
+        ],
+        "latestPrice": 600,
+        "imageUrl": "https://www.mercardop.jp/data/mercardop/product/20230801_72559e.jpg"
+      },
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "p-041@1stガイド+promo",
+        "identityKey": "p-041@1stガイド+promo",
+        "name": "モンキー・D・ルフィ【プロモ】《紫》",
+        "modelNo": "1stガイド版P-041",
+        "tags": [
+          "1stガイド",
+          "promo"
+        ],
+        "latestPrice": 500,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20230825_bf38bb.jpg"
+      },
+      {
+        "shopId": "torecard",
+        "shopName": "トレカード秋葉原",
+        "sourceKey": "p-041@promo+交流会",
+        "identityKey": "p-041@promo+交流会",
+        "name": "モンキー・D・ルフィ 【プロモ】【交流会】【紫】【P-041】",
+        "modelNo": "P-041",
+        "tags": [
+          "promo",
+          "交流会"
+        ],
+        "latestPrice": 500,
+        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/P-041.jpeg"
+      },
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "p-041@notforsale+promo",
+        "identityKey": "p-041@notforsale+promo",
+        "name": "モンキー・D・ルフィ【プロモ】《紫》※NOT FOR SALE",
+        "modelNo": "P-041【NOT FOR SALE】",
+        "tags": [
+          "notforsale",
+          "promo"
+        ],
+        "latestPrice": 250,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20260527_b25a67.jpg"
       }
     ]
   },
@@ -5376,21 +5376,6 @@
       {
         "shopId": "mercard",
         "shopName": "メルカード",
-        "sourceKey": "p-041@onepieceemotion+promo+unopened",
-        "identityKey": "p-041@onepieceemotion+promo+unopened",
-        "name": "モンキー・D・ルフィ【プロモ】《紫》未開封",
-        "modelNo": "ONE PIECE EMOTION版P-041",
-        "tags": [
-          "onepieceemotion",
-          "promo",
-          "unopened"
-        ],
-        "latestPrice": 1500,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20240813_7e745d.jpeg"
-      },
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
         "sourceKey": "p-041@promo+unopened+セブンイレブンプロモ",
         "identityKey": "p-041@promo+unopened+セブンイレブンプロモ",
         "name": "モンキー・D・ルフィ【プロモ】《紫》未開封",
@@ -5402,6 +5387,21 @@
         ],
         "latestPrice": 1500,
         "imageUrl": "https://www.mercardop.jp/data/mercardop/product/20230818_131ac1.webp"
+      },
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "p-041@onepieceemotion+promo+unopened",
+        "identityKey": "p-041@onepieceemotion+promo+unopened",
+        "name": "モンキー・D・ルフィ【プロモ】《紫》未開封",
+        "modelNo": "ONE PIECE EMOTION版P-041",
+        "tags": [
+          "onepieceemotion",
+          "promo",
+          "unopened"
+        ],
+        "latestPrice": 1200,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20240813_7e745d.jpeg"
       },
       {
         "shopId": "torecard",
@@ -5431,7 +5431,7 @@
           "unopened",
           "セブンイレブンイラスト"
         ],
-        "latestPrice": 500,
+        "latestPrice": 400,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20230818_131ac1.png"
       },
       {
@@ -6330,6 +6330,88 @@
     ]
   },
   {
+    "candidateId": "candidate_P-093_promo",
+    "suggestedCanonicalId": "P-093_PROMO",
+    "canonicalName": "トラファルガー・ロー【プロモ】《紫》",
+    "modelCode": "P-093",
+    "signature": "promo",
+    "candidateScore": 67,
+    "confidence": 67,
+    "nameScore": 27,
+    "imageScore": null,
+    "imageStats": {
+      "max": null,
+      "median": null,
+      "min": null,
+      "pairCount": 0,
+      "hashedRecords": 0,
+      "totalRecords": 3
+    },
+    "priceStats": {
+      "min": 100,
+      "max": 1000,
+      "ratio": 10
+    },
+    "maxPrice": 1000,
+    "riskLevel": "high",
+    "warnings": [
+      "同一店舗の複数商品を含む（mercard 2件）",
+      "価格差 約10倍（価格は参考情報）",
+      "店舗間の画像比較データなし"
+    ],
+    "duplicateShops": [
+      {
+        "shopId": "mercard",
+        "count": 2
+      }
+    ],
+    "conditionConflict": false,
+    "records": [
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "p-093@promo+プロモションパックexvol5",
+        "identityKey": "p-093@promo+プロモションパックexvol5",
+        "name": "トラファルガー・ロー【プロモ】《紫》",
+        "modelNo": "プロモーションパックEXVol.5P-093",
+        "tags": [
+          "promo",
+          "プロモションパックexvol5"
+        ],
+        "latestPrice": 1000,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20260930_706a6c.jpg"
+      },
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "p-093@promo+交流会配布",
+        "identityKey": "p-093@promo+交流会配布",
+        "name": "トラファルガー・ロー【プロモ】《紫》",
+        "modelNo": "交流会配布版P-093",
+        "tags": [
+          "promo",
+          "交流会配布"
+        ],
+        "latestPrice": 200,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20250502_8f0c96.png"
+      },
+      {
+        "shopId": "torecard",
+        "shopName": "トレカード秋葉原",
+        "sourceKey": "p-093@promo+交流会",
+        "identityKey": "p-093@promo+交流会",
+        "name": "トラファルガー・ロー 【P】【プロモ】【交流会】【紫】【P-093】",
+        "modelNo": "P-093",
+        "tags": [
+          "promo",
+          "交流会"
+        ],
+        "latestPrice": 100,
+        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/P-093.png"
+      }
+    ]
+  },
+  {
     "candidateId": "candidate_P-042_promo",
     "suggestedCanonicalId": "P-042_PROMO",
     "canonicalName": "ロロノア・ゾロ【プロモ】《黄》",
@@ -6570,88 +6652,6 @@
         ],
         "latestPrice": 10,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20260527_39e4e2.jpg"
-      }
-    ]
-  },
-  {
-    "candidateId": "candidate_P-093_promo",
-    "suggestedCanonicalId": "P-093_PROMO",
-    "canonicalName": "トラファルガー・ロー【プロモ】《紫》",
-    "modelCode": "P-093",
-    "signature": "promo",
-    "candidateScore": 67,
-    "confidence": 67,
-    "nameScore": 27,
-    "imageScore": null,
-    "imageStats": {
-      "max": null,
-      "median": null,
-      "min": null,
-      "pairCount": 0,
-      "hashedRecords": 0,
-      "totalRecords": 3
-    },
-    "priceStats": {
-      "min": 100,
-      "max": 900,
-      "ratio": 9
-    },
-    "maxPrice": 900,
-    "riskLevel": "high",
-    "warnings": [
-      "同一店舗の複数商品を含む（mercard 2件）",
-      "価格差 約9倍（価格は参考情報）",
-      "店舗間の画像比較データなし"
-    ],
-    "duplicateShops": [
-      {
-        "shopId": "mercard",
-        "count": 2
-      }
-    ],
-    "conditionConflict": false,
-    "records": [
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "p-093@promo+プロモションパックexvol5",
-        "identityKey": "p-093@promo+プロモションパックexvol5",
-        "name": "トラファルガー・ロー【プロモ】《紫》",
-        "modelNo": "プロモーションパックEXVol.5P-093",
-        "tags": [
-          "promo",
-          "プロモションパックexvol5"
-        ],
-        "latestPrice": 900,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20260930_706a6c.jpg"
-      },
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "p-093@promo+交流会配布",
-        "identityKey": "p-093@promo+交流会配布",
-        "name": "トラファルガー・ロー【プロモ】《紫》",
-        "modelNo": "交流会配布版P-093",
-        "tags": [
-          "promo",
-          "交流会配布"
-        ],
-        "latestPrice": 200,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20250502_8f0c96.png"
-      },
-      {
-        "shopId": "torecard",
-        "shopName": "トレカード秋葉原",
-        "sourceKey": "p-093@promo+交流会",
-        "identityKey": "p-093@promo+交流会",
-        "name": "トラファルガー・ロー 【P】【プロモ】【交流会】【紫】【P-093】",
-        "modelNo": "P-093",
-        "tags": [
-          "promo",
-          "交流会"
-        ],
-        "latestPrice": 100,
-        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/P-093.png"
       }
     ]
   },
@@ -14438,10 +14438,10 @@
     },
     "priceStats": {
       "min": 13000,
-      "max": 23000,
-      "ratio": 1.8
+      "max": 20000,
+      "ratio": 1.5
     },
-    "maxPrice": 23000,
+    "maxPrice": 20000,
     "riskLevel": "medium",
     "warnings": [
       "同一店舗の複数商品を含む（mercard 2件）",
@@ -14456,21 +14456,6 @@
     "conditionConflict": false,
     "records": [
       {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "st01-001@unopened+レカフィグ+金箔押し",
-        "identityKey": "st01-001@unopened+レカフィグ+金箔押し",
-        "name": "モンキー・D・ルフィ【L】《赤》未開封",
-        "modelNo": "金箔押し版ST01-001※レカフィグ",
-        "tags": [
-          "unopened",
-          "レカフィグ",
-          "金箔押し"
-        ],
-        "latestPrice": 23000,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20230717_60640a.jpg"
-      },
-      {
         "shopId": "torecard",
         "shopName": "トレカード秋葉原",
         "sourceKey": "st01-001@unopened+レカフィグ",
@@ -14483,6 +14468,21 @@
         ],
         "latestPrice": 20000,
         "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/ST01-001_p4.jpeg"
+      },
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "st01-001@unopened+レカフィグ+金箔押し",
+        "identityKey": "st01-001@unopened+レカフィグ+金箔押し",
+        "name": "モンキー・D・ルフィ【L】《赤》未開封",
+        "modelNo": "金箔押し版ST01-001※レカフィグ",
+        "tags": [
+          "unopened",
+          "レカフィグ",
+          "金箔押し"
+        ],
+        "latestPrice": 18000,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20230717_60640a.jpg"
       },
       {
         "shopId": "mercard",
@@ -14925,22 +14925,6 @@
     "conditionConflict": false,
     "records": [
       {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "op02-013@op08+parallel+sp+和柄sp",
-        "identityKey": "op02-013@op08+parallel+sp+和柄sp",
-        "name": "ポートガス・Ｄ・エース【SPパラレル】《赤》",
-        "modelNo": "和柄SPOP02-013『OP08』",
-        "tags": [
-          "op08",
-          "parallel",
-          "sp",
-          "和柄sp"
-        ],
-        "latestPrice": 15000,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP08/121.jpg"
-      },
-      {
         "shopId": "torecard",
         "shopName": "トレカード秋葉原",
         "sourceKey": "op02-013@parallel+sp",
@@ -14953,6 +14937,22 @@
         ],
         "latestPrice": 15000,
         "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP02-013_p3.jpeg"
+      },
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "op02-013@op08+parallel+sp+和柄sp",
+        "identityKey": "op02-013@op08+parallel+sp+和柄sp",
+        "name": "ポートガス・Ｄ・エース【SPパラレル】《赤》",
+        "modelNo": "和柄SPOP02-013『OP08』",
+        "tags": [
+          "op08",
+          "parallel",
+          "sp",
+          "和柄sp"
+        ],
+        "latestPrice": 14000,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP08/121.jpg"
       },
       {
         "shopId": "mercard",
@@ -16227,7 +16227,7 @@
           "sp",
           "和柄sp"
         ],
-        "latestPrice": 3500,
+        "latestPrice": 3000,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP08/123.jpg"
       },
       {
@@ -20162,9 +20162,9 @@
       "totalRecords": 2
     },
     "priceStats": {
-      "min": 4000,
+      "min": 3500,
       "max": 7000,
-      "ratio": 1.8
+      "ratio": 2
     },
     "maxPrice": 7000,
     "riskLevel": "low",
@@ -20201,7 +20201,7 @@
           "unopened",
           "モスバガタイアップキャンペン"
         ],
-        "latestPrice": 4000,
+        "latestPrice": 3500,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20241129_b809c7.png"
       }
     ]
@@ -22498,66 +22498,6 @@
     ]
   },
   {
-    "candidateId": "candidate_ST13-015_parallel",
-    "suggestedCanonicalId": "ST13-015_PARALLEL",
-    "canonicalName": "モンキー・D・ルフィ【パラレル】《黄》",
-    "modelCode": "ST13-015",
-    "signature": "parallel",
-    "candidateScore": 71,
-    "confidence": 71,
-    "nameScore": 29,
-    "imageScore": null,
-    "imageStats": {
-      "max": null,
-      "median": null,
-      "min": null,
-      "pairCount": 0,
-      "hashedRecords": 0,
-      "totalRecords": 2
-    },
-    "priceStats": {
-      "min": 2000,
-      "max": 2500,
-      "ratio": 1.3
-    },
-    "maxPrice": 2500,
-    "riskLevel": "low",
-    "warnings": [
-      "店舗間の画像比較データなし"
-    ],
-    "duplicateShops": [],
-    "conditionConflict": false,
-    "records": [
-      {
-        "shopId": "torecard",
-        "shopName": "トレカード秋葉原",
-        "sourceKey": "st13-015@parallel",
-        "identityKey": "st13-015@parallel",
-        "name": "モンキー・D・ルフィ 【SR】【パラレル】【アルティメットデッキ 3兄弟の絆】【黄】【ST13-015】",
-        "modelNo": "ST13-015",
-        "tags": [
-          "parallel"
-        ],
-        "latestPrice": 2500,
-        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/ST13-015_p1.jpeg"
-      },
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "st13-015@parallel+青年期",
-        "identityKey": "st13-015@parallel+青年期",
-        "name": "モンキー・D・ルフィ【パラレル】《黄》",
-        "modelNo": "『青年期』パラレル版ST13-015",
-        "tags": [
-          "parallel",
-          "青年期"
-        ],
-        "latestPrice": 2000,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20231216_bf1e1e.png"
-      }
-    ]
-  },
-  {
     "candidateId": "candidate_EB01-056_parallel_sp",
     "suggestedCanonicalId": "EB01-056_PARALLEL_SP",
     "canonicalName": "シャーロット・フランペ【SPパラレル】《黄》",
@@ -22616,6 +22556,66 @@
         ],
         "latestPrice": 1700,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP10/16.png"
+      }
+    ]
+  },
+  {
+    "candidateId": "candidate_ST13-015_parallel",
+    "suggestedCanonicalId": "ST13-015_PARALLEL",
+    "canonicalName": "モンキー・D・ルフィ【パラレル】《黄》",
+    "modelCode": "ST13-015",
+    "signature": "parallel",
+    "candidateScore": 70,
+    "confidence": 70,
+    "nameScore": 29,
+    "imageScore": null,
+    "imageStats": {
+      "max": null,
+      "median": null,
+      "min": null,
+      "pairCount": 0,
+      "hashedRecords": 0,
+      "totalRecords": 2
+    },
+    "priceStats": {
+      "min": 1500,
+      "max": 2500,
+      "ratio": 1.7
+    },
+    "maxPrice": 2500,
+    "riskLevel": "low",
+    "warnings": [
+      "店舗間の画像比較データなし"
+    ],
+    "duplicateShops": [],
+    "conditionConflict": false,
+    "records": [
+      {
+        "shopId": "torecard",
+        "shopName": "トレカード秋葉原",
+        "sourceKey": "st13-015@parallel",
+        "identityKey": "st13-015@parallel",
+        "name": "モンキー・D・ルフィ 【SR】【パラレル】【アルティメットデッキ 3兄弟の絆】【黄】【ST13-015】",
+        "modelNo": "ST13-015",
+        "tags": [
+          "parallel"
+        ],
+        "latestPrice": 2500,
+        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/ST13-015_p1.jpeg"
+      },
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "st13-015@parallel+青年期",
+        "identityKey": "st13-015@parallel+青年期",
+        "name": "モンキー・D・ルフィ【パラレル】《黄》",
+        "modelNo": "『青年期』パラレル版ST13-015",
+        "tags": [
+          "parallel",
+          "青年期"
+        ],
+        "latestPrice": 1500,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20231216_bf1e1e.png"
       }
     ]
   },
@@ -23116,8 +23116,8 @@
     "canonicalName": "モンキー・D・ルフィ【プロモ】《紫》※アフロ",
     "modelCode": "OP07-073",
     "signature": "promo",
-    "candidateScore": 66,
-    "confidence": 66,
+    "candidateScore": 65,
+    "confidence": 65,
     "nameScore": 13,
     "imageScore": null,
     "imageStats": {
@@ -23129,9 +23129,9 @@
       "totalRecords": 2
     },
     "priceStats": {
-      "min": 1300,
+      "min": 800,
       "max": 2000,
-      "ratio": 1.5
+      "ratio": 2.5
     },
     "maxPrice": 2000,
     "riskLevel": "low",
@@ -23167,7 +23167,7 @@
           "アフロ",
           "バンダイカドゲムフェスタ"
         ],
-        "latestPrice": 1300,
+        "latestPrice": 800,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20251108_aea2bc.png"
       }
     ]
