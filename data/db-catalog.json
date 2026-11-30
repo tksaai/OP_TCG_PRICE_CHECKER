@@ -1,12 +1,12 @@
 {
   "format": "op-tcg-db-catalog",
   "version": 1,
-  "generatedAt": "2026-11-29T07:31:50.831Z",
-  "syncedAt": "2026-11-29T15:27:20.565Z",
+  "generatedAt": "2026-11-29T17:55:07.492Z",
+  "syncedAt": "2026-11-30T00:01:30.321Z",
   "sourceCounts": {
     "cards": 3280,
     "manifestCards": 3280,
-    "provisionalCards": 8
+    "provisionalCards": 13
   },
   "variants": [
     {
@@ -9158,6 +9158,24 @@
       ],
       "provisional": false,
       "provisionalUniqueId": null
+    },
+    {
+      "variantKey": "EB06-001::EB06-001",
+      "cardNumber": "EB06-001",
+      "cardName": "モンキー・D・ルフィ",
+      "variantId": "EB06-001",
+      "variantType": "normal",
+      "variantIndex": 0,
+      "label": "仮DB: エクストラブースター EAST BLUE",
+      "getInfo": "エクストラブースター EAST BLUE【EB-06】",
+      "source": "provisional",
+      "sourceUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/info/EB06-001.jpg",
+      "path": "CardsWebP/Provisional/EB06/EB06-001_EB06-001.webp",
+      "fallbackPath": "CardsWebP/Provisional/EB06/EB06-001_EB06-001.webp",
+      "imageHash": null,
+      "identityTags": [],
+      "provisional": true,
+      "provisionalUniqueId": "EB06-001_EB06-001.jpg"
     },
     {
       "variantKey": "OP01-001::OP01-001",
@@ -100895,6 +100913,24 @@
       "provisionalUniqueId": "ST37-001_ST37-001.png"
     },
     {
+      "variantKey": "ST37-005::ST37-005",
+      "cardNumber": "ST37-005",
+      "cardName": "ナミ",
+      "variantId": "ST37-005",
+      "variantType": "normal",
+      "variantIndex": 0,
+      "label": "仮DB: スタートデッキ 砂漠の王女と海賊たち",
+      "getInfo": "スタートデッキ 砂漠の王女と海賊たち【ST-37】",
+      "source": "provisional",
+      "sourceUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/info/ST37-005.jpg",
+      "path": "CardsWebP/Provisional/ST37/ST37-005_ST37-005.webp",
+      "fallbackPath": "CardsWebP/Provisional/ST37/ST37-005_ST37-005.webp",
+      "imageHash": null,
+      "identityTags": [],
+      "provisional": true,
+      "provisionalUniqueId": "ST37-005_ST37-005.jpg"
+    },
+    {
       "variantKey": "ST37-006::ST37-006",
       "cardNumber": "ST37-006",
       "cardName": "ポートガス・Ｄ・エース",
@@ -100929,6 +100965,24 @@
       "identityTags": [],
       "provisional": true,
       "provisionalUniqueId": "ST37-007_ST37-007.jpg"
+    },
+    {
+      "variantKey": "ST37-013::ST37-013",
+      "cardNumber": "ST37-013",
+      "cardName": "ネフェルタリ・ビビ＆カルー",
+      "variantId": "ST37-013",
+      "variantType": "normal",
+      "variantIndex": 0,
+      "label": "仮DB: スタートデッキ 砂漠の王女と海賊たち",
+      "getInfo": "スタートデッキ 砂漠の王女と海賊たち【ST-37】",
+      "source": "provisional",
+      "sourceUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/info/ST37-013.jpg",
+      "path": "CardsWebP/Provisional/ST37/ST37-013_ST37-013.webp",
+      "fallbackPath": "CardsWebP/Provisional/ST37/ST37-013_ST37-013.webp",
+      "imageHash": null,
+      "identityTags": [],
+      "provisional": true,
+      "provisionalUniqueId": "ST37-013_ST37-013.jpg"
     },
     {
       "variantKey": "ST37-015::ST37-015",
@@ -100967,6 +101021,24 @@
       "provisionalUniqueId": "ST38-001_ST38-001.png"
     },
     {
+      "variantKey": "ST38-003::ST38-003",
+      "cardNumber": "ST38-003",
+      "cardName": "ミス・オールサンデー",
+      "variantId": "ST38-003",
+      "variantType": "normal",
+      "variantIndex": 0,
+      "label": "仮DB: スタートデッキ バロックワークス",
+      "getInfo": "スタートデッキ バロックワークス【ST-38】",
+      "source": "provisional",
+      "sourceUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/info/ST38-003.jpg",
+      "path": "CardsWebP/Provisional/ST38/ST38-003_ST38-003.webp",
+      "fallbackPath": "CardsWebP/Provisional/ST38/ST38-003_ST38-003.webp",
+      "imageHash": null,
+      "identityTags": [],
+      "provisional": true,
+      "provisionalUniqueId": "ST38-003_ST38-003.jpg"
+    },
+    {
       "variantKey": "ST38-004::ST38-004",
       "cardNumber": "ST38-004",
       "cardName": "ミス・ゴールデンウィーク(マリアンヌ)",
@@ -101001,6 +101073,24 @@
       "identityTags": [],
       "provisional": true,
       "provisionalUniqueId": "ST38-008_ST38-008.jpg"
+    },
+    {
+      "variantKey": "ST38-011::ST38-011",
+      "cardNumber": "ST38-011",
+      "cardName": "Mr.3(ギャルディーノ)",
+      "variantId": "ST38-011",
+      "variantType": "normal",
+      "variantIndex": 0,
+      "label": "仮DB: スタートデッキ バロックワークス",
+      "getInfo": "スタートデッキ バロックワークス【ST-38】",
+      "source": "provisional",
+      "sourceUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/info/ST38-011.jpg",
+      "path": "CardsWebP/Provisional/ST38/ST38-011_ST38-011.webp",
+      "fallbackPath": "CardsWebP/Provisional/ST38/ST38-011_ST38-011.webp",
+      "imageHash": null,
+      "identityTags": [],
+      "provisional": true,
+      "provisionalUniqueId": "ST38-011_ST38-011.jpg"
     },
     {
       "variantKey": "ST38-015::ST38-015",
