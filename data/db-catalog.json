@@ -1,12 +1,12 @@
 {
   "format": "op-tcg-db-catalog",
   "version": 1,
-  "generatedAt": "2026-11-30T13:47:15.033Z",
-  "syncedAt": "2026-11-30T18:59:34.640Z",
+  "generatedAt": "2026-12-01T05:50:07.558Z",
+  "syncedAt": "2026-12-01T08:29:04.879Z",
   "sourceCounts": {
     "cards": 3280,
     "manifestCards": 3280,
-    "provisionalCards": 14
+    "provisionalCards": 15
   },
   "variants": [
     {
@@ -9194,6 +9194,24 @@
       "identityTags": [],
       "provisional": true,
       "provisionalUniqueId": "EB06-007_EB06-007.png"
+    },
+    {
+      "variantKey": "EB06-017::EB06-017",
+      "cardNumber": "EB06-017",
+      "cardName": "マキノ",
+      "variantId": "EB06-017",
+      "variantType": "normal",
+      "variantIndex": 0,
+      "label": "仮DB: エクストラブースター EAST BLUE",
+      "getInfo": "エクストラブースター EAST BLUE【EB-06】",
+      "source": "provisional",
+      "sourceUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/info/EB06-017.png",
+      "path": "CardsWebP/Provisional/EB06/EB06-017_EB06-017.webp",
+      "fallbackPath": "CardsWebP/Provisional/EB06/EB06-017_EB06-017.webp",
+      "imageHash": null,
+      "identityTags": [],
+      "provisional": true,
+      "provisionalUniqueId": "EB06-017_EB06-017.png"
     },
     {
       "variantKey": "OP01-001::OP01-001",
