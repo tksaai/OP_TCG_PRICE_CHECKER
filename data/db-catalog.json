@@ -1,11 +1,11 @@
 {
   "format": "op-tcg-db-catalog",
   "version": 1,
-  "generatedAt": "2026-12-01T05:50:07.558Z",
-  "syncedAt": "2026-12-01T08:29:04.879Z",
+  "generatedAt": "2026-12-01T15:44:28.887Z",
+  "syncedAt": "2026-12-02T02:06:09.092Z",
   "sourceCounts": {
-    "cards": 3280,
-    "manifestCards": 3280,
+    "cards": 3281,
+    "manifestCards": 3281,
     "provisionalCards": 15
   },
   "variants": [
@@ -75646,6 +75646,28 @@
       "provisionalUniqueId": null
     },
     {
+      "variantKey": "OP17-048::OP17-048_p2",
+      "cardNumber": "OP17-048",
+      "cardName": "シキ",
+      "variantId": "OP17-048_p2",
+      "variantType": "alternate-art",
+      "variantIndex": 2,
+      "label": "別イラスト 3",
+      "getInfo": "フラッグシップバトル2027 1月上位記念品                                    \n                    カードリスト",
+      "source": "official",
+      "sourceUrl": "https://www.onepiece-cardgame.com/images/cardlist/card/OP17-048_p2.png?261124",
+      "path": "CardsWebP/OP17/official/OP17-048_p2.webp",
+      "fallbackPath": "",
+      "imageHash": null,
+      "identityTags": [
+        "20271月上位記念品カドリスト",
+        "flagship",
+        "別イラスト3"
+      ],
+      "provisional": false,
+      "provisionalUniqueId": null
+    },
+    {
       "variantKey": "OP17-049::OP17-049",
       "cardNumber": "OP17-049",
       "cardName": "シャーロット・リンリン",
@@ -80321,6 +80343,28 @@
       "identityTags": [
         "ブスタパック神の支配【op18",
         "別イラスト3"
+      ],
+      "provisional": false,
+      "provisionalUniqueId": null
+    },
+    {
+      "variantKey": "OP18-119::OP18-119_p3",
+      "cardNumber": "OP18-119",
+      "cardName": "シャムロック聖",
+      "variantId": "OP18-119_p3",
+      "variantType": "alternate-art",
+      "variantIndex": 3,
+      "label": "別イラスト 4",
+      "getInfo": "フラッグシップバトル2027 1月優勝記念品                                    \n                    カードリスト",
+      "source": "official",
+      "sourceUrl": "https://www.onepiece-cardgame.com/images/cardlist/card/OP18-119_p3.png?261124",
+      "path": "CardsWebP/OP18/official/OP18-119_p3.webp",
+      "fallbackPath": "",
+      "imageHash": null,
+      "identityTags": [
+        "20271月優勝記念品カドリスト",
+        "flagship",
+        "別イラスト4"
       ],
       "provisional": false,
       "provisionalUniqueId": null
@@ -85354,6 +85398,24 @@
       "source": "official",
       "sourceUrl": "https://www.onepiece-cardgame.com/images/cardlist/card/P-160.png?260929",
       "path": "CardsWebP/P/official/P-160.webp",
+      "fallbackPath": "",
+      "imageHash": null,
+      "identityTags": [],
+      "provisional": false,
+      "provisionalUniqueId": null
+    },
+    {
+      "variantKey": "P-162::P-162",
+      "cardNumber": "P-162",
+      "cardName": "Mr.プリンス",
+      "variantId": "P-162",
+      "variantType": "normal",
+      "variantIndex": 0,
+      "label": "通常",
+      "getInfo": "交流会 2027年1月開催記念品                                    \n                    カードリスト",
+      "source": "official",
+      "sourceUrl": "https://www.onepiece-cardgame.com/images/cardlist/card/P-162.png?261124",
+      "path": "CardsWebP/P/official/P-162.webp",
       "fallbackPath": "",
       "imageHash": null,
       "identityTags": [],

@@ -1,5 +1,68 @@
 [
   {
+    "candidateId": "candidate_OP10-042_unopened",
+    "suggestedCanonicalId": "OP10-042_UNOPENED",
+    "canonicalName": "ウソップ【リーダープロモ】《多色》未開封",
+    "modelCode": "OP10-042",
+    "signature": "unopened",
+    "candidateScore": 62,
+    "confidence": 62,
+    "nameScore": 7,
+    "imageScore": null,
+    "imageStats": {
+      "max": null,
+      "median": null,
+      "min": null,
+      "pairCount": 0,
+      "hashedRecords": 0,
+      "totalRecords": 2
+    },
+    "priceStats": {
+      "min": 10000,
+      "max": 200000,
+      "ratio": 20
+    },
+    "maxPrice": 200000,
+    "riskLevel": "high",
+    "warnings": [
+      "価格差 約20倍（価格は参考情報）",
+      "店舗間の画像比較データなし"
+    ],
+    "duplicateShops": [],
+    "conditionConflict": false,
+    "records": [
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "op10-042@unopened+メラメラの実争奪戦+リダプロモ",
+        "identityKey": "op10-042@unopened+メラメラの実争奪戦+リダプロモ",
+        "name": "ウソップ【リーダープロモ】《多色》未開封",
+        "modelNo": "メラメラの実争奪戦版OP10-042",
+        "tags": [
+          "unopened",
+          "メラメラの実争奪戦",
+          "リダプロモ"
+        ],
+        "latestPrice": 200000,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20260817_2c7d7c.png"
+      },
+      {
+        "shopId": "torecard",
+        "shopName": "トレカード秋葉原",
+        "sourceKey": "op10-042@unopened+プレイマット",
+        "identityKey": "op10-042@unopened+プレイマット",
+        "name": "ウソップ ナミ オフィシャルプレイマット リミテッドエディションvol.3 【プレイマット】【未開封】【OP10-042】",
+        "modelNo": "OP10-042",
+        "tags": [
+          "unopened",
+          "プレイマット"
+        ],
+        "latestPrice": 10000,
+        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/SP-017.png"
+      }
+    ]
+  },
+  {
     "candidateId": "candidate_OP11-118_comic",
     "suggestedCanonicalId": "OP11-118_COMIC",
     "canonicalName": "モンキー・D・ルフィ【コミック版パラレル】《青》",
@@ -279,7 +342,7 @@
           "leader-parallel",
           "コミック"
         ],
-        "latestPrice": 70000,
+        "latestPrice": 90000,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP17/122.png"
       },
       {
@@ -659,15 +722,15 @@
       "totalRecords": 6
     },
     "priceStats": {
-      "min": 800,
+      "min": 700,
       "max": 50000,
-      "ratio": 62.5
+      "ratio": 71.4
     },
     "maxPrice": 50000,
     "riskLevel": "high",
     "warnings": [
       "同一店舗の複数商品を含む（mercard 5件）",
-      "価格差 約62.5倍（価格は参考情報）",
+      "価格差 約71.4倍（価格は参考情報）",
       "店舗間の画像比較データなし"
     ],
     "duplicateShops": [
@@ -757,7 +820,7 @@
           "op18",
           "parallel"
         ],
-        "latestPrice": 800,
+        "latestPrice": 700,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP18/125.png"
       }
     ]
@@ -1086,7 +1149,7 @@
       {
         "shopId": "mercard",
         "shopName": "メルカード",
-        "sourceKey": "st01-006@promo",
+        "sourceKey": "st01-006@flagship+promo",
         "identityKey": "st01-006@promo",
         "name": "トニートニー・チョッパー【プロモ】《赤》",
         "modelNo": "ST01-006",
@@ -1912,15 +1975,15 @@
       "totalRecords": 4
     },
     "priceStats": {
-      "min": 4500,
+      "min": 5000,
       "max": 18000,
-      "ratio": 4
+      "ratio": 3.6
     },
     "maxPrice": 18000,
     "riskLevel": "high",
     "warnings": [
       "同一店舗の複数商品を含む（mercard 2件、torecard 2件）",
-      "価格差 約4倍（価格は参考情報）",
+      "価格差 約3.6倍（価格は参考情報）",
       "店舗間の画像比較データなし"
     ],
     "duplicateShops": [
@@ -1965,6 +2028,19 @@
         "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/EB04-007_p2.png"
       },
       {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "eb04-007@parallel",
+        "identityKey": "eb04-007@parallel",
+        "name": "ロロノア・ゾロ【パラレル】《赤》",
+        "modelNo": "EB04-007",
+        "tags": [
+          "parallel"
+        ],
+        "latestPrice": 5000,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/EB04/71.png"
+      },
+      {
         "shopId": "torecard",
         "shopName": "トレカード秋葉原",
         "sourceKey": "eb04-007@parallel",
@@ -1976,19 +2052,6 @@
         ],
         "latestPrice": 5000,
         "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/EB04-007_p1.png"
-      },
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "eb04-007@parallel",
-        "identityKey": "eb04-007@parallel",
-        "name": "ロロノア・ゾロ【パラレル】《赤》",
-        "modelNo": "EB04-007",
-        "tags": [
-          "parallel"
-        ],
-        "latestPrice": 4500,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/EB04/71.png"
       }
     ]
   },
@@ -2096,15 +2159,15 @@
       "totalRecords": 4
     },
     "priceStats": {
-      "min": 1300,
+      "min": 1600,
       "max": 15000,
-      "ratio": 11.5
+      "ratio": 9.4
     },
     "maxPrice": 15000,
     "riskLevel": "high",
     "warnings": [
       "同一店舗の複数商品を含む（mercard 2件、torecard 2件）",
-      "価格差 約11.5倍（価格は参考情報）",
+      "価格差 約9.4倍（価格は参考情報）",
       "店舗間の画像比較データなし"
     ],
     "duplicateShops": [
@@ -2171,7 +2234,7 @@
         "tags": [
           "parallel"
         ],
-        "latestPrice": 1300,
+        "latestPrice": 1600,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP16/422.png"
       }
     ]
@@ -10304,88 +10367,6 @@
     ]
   },
   {
-    "candidateId": "candidate_P-084_promo",
-    "suggestedCanonicalId": "P-084_PROMO",
-    "canonicalName": "バギー【プロモ】《青》",
-    "modelCode": "P-084",
-    "signature": "promo",
-    "candidateScore": 60,
-    "confidence": 60,
-    "nameScore": 0,
-    "imageScore": null,
-    "imageStats": {
-      "max": null,
-      "median": null,
-      "min": null,
-      "pairCount": 0,
-      "hashedRecords": 0,
-      "totalRecords": 3
-    },
-    "priceStats": {
-      "min": 10,
-      "max": 150,
-      "ratio": 15
-    },
-    "maxPrice": 150,
-    "riskLevel": "high",
-    "warnings": [
-      "同一店舗の複数商品を含む（mercard 2件）",
-      "価格差 約15倍（価格は参考情報）",
-      "店舗間の画像比較データなし"
-    ],
-    "duplicateShops": [
-      {
-        "shopId": "mercard",
-        "count": 2
-      }
-    ],
-    "conditionConflict": false,
-    "records": [
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "p-084@promo+週刊少年ジャンプwj46号",
-        "identityKey": "p-084@promo+週刊少年ジャンプwj46号",
-        "name": "バギー【プロモ】《青》",
-        "modelNo": "週刊少年ジャンプWJ46号版P-084",
-        "tags": [
-          "promo",
-          "週刊少年ジャンプwj46号"
-        ],
-        "latestPrice": 150,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20241004_c8af24.jpg"
-      },
-      {
-        "shopId": "torecard",
-        "shopName": "トレカード秋葉原",
-        "sourceKey": "p-084@promo+週刊少年ジャンプ",
-        "identityKey": "p-084@promo+週刊少年ジャンプ",
-        "name": "バギー 【P】【プロモ】【週刊少年ジャンプ】【青】【P-084】",
-        "modelNo": "P-084",
-        "tags": [
-          "promo",
-          "週刊少年ジャンプ"
-        ],
-        "latestPrice": 50,
-        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/P-084.jpeg"
-      },
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "p-084@promo+st25",
-        "identityKey": "p-084@promo+st25",
-        "name": "ノーマル仕様ST25版 バギー【プロモ】《青》",
-        "modelNo": "P-084『ST25』",
-        "tags": [
-          "promo",
-          "st25"
-        ],
-        "latestPrice": 10,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/ST25/10.png"
-      }
-    ]
-  },
-  {
     "candidateId": "candidate_ST01-011_base",
     "suggestedCanonicalId": "ST01-011_BASE",
     "canonicalName": "ブルック【C】《赤》",
@@ -10920,6 +10901,88 @@
         ],
         "latestPrice": 10,
         "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/P-105.png"
+      }
+    ]
+  },
+  {
+    "candidateId": "candidate_P-084_promo",
+    "suggestedCanonicalId": "P-084_PROMO",
+    "canonicalName": "バギー【プロモ】《青》",
+    "modelCode": "P-084",
+    "signature": "promo",
+    "candidateScore": 61,
+    "confidence": 61,
+    "nameScore": 0,
+    "imageScore": null,
+    "imageStats": {
+      "max": null,
+      "median": null,
+      "min": null,
+      "pairCount": 0,
+      "hashedRecords": 0,
+      "totalRecords": 3
+    },
+    "priceStats": {
+      "min": 10,
+      "max": 100,
+      "ratio": 10
+    },
+    "maxPrice": 100,
+    "riskLevel": "high",
+    "warnings": [
+      "同一店舗の複数商品を含む（mercard 2件）",
+      "価格差 約10倍（価格は参考情報）",
+      "店舗間の画像比較データなし"
+    ],
+    "duplicateShops": [
+      {
+        "shopId": "mercard",
+        "count": 2
+      }
+    ],
+    "conditionConflict": false,
+    "records": [
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "p-084@promo+週刊少年ジャンプwj46号",
+        "identityKey": "p-084@promo+週刊少年ジャンプwj46号",
+        "name": "バギー【プロモ】《青》",
+        "modelNo": "週刊少年ジャンプWJ46号版P-084",
+        "tags": [
+          "promo",
+          "週刊少年ジャンプwj46号"
+        ],
+        "latestPrice": 100,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20241004_c8af24.jpg"
+      },
+      {
+        "shopId": "torecard",
+        "shopName": "トレカード秋葉原",
+        "sourceKey": "p-084@promo+週刊少年ジャンプ",
+        "identityKey": "p-084@promo+週刊少年ジャンプ",
+        "name": "バギー 【P】【プロモ】【週刊少年ジャンプ】【青】【P-084】",
+        "modelNo": "P-084",
+        "tags": [
+          "promo",
+          "週刊少年ジャンプ"
+        ],
+        "latestPrice": 50,
+        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/P-084.jpeg"
+      },
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "p-084@promo+st25",
+        "identityKey": "p-084@promo+st25",
+        "name": "ノーマル仕様ST25版 バギー【プロモ】《青》",
+        "modelNo": "P-084『ST25』",
+        "tags": [
+          "promo",
+          "st25"
+        ],
+        "latestPrice": 10,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/ST25/10.png"
       }
     ]
   },
@@ -15191,10 +15254,10 @@
     },
     "priceStats": {
       "min": 7000,
-      "max": 11000,
-      "ratio": 1.6
+      "max": 12000,
+      "ratio": 1.7
     },
-    "maxPrice": 11000,
+    "maxPrice": 12000,
     "riskLevel": "medium",
     "warnings": [
       "同一店舗の複数商品を含む（mercard 2件、torecard 2件）",
@@ -15224,7 +15287,7 @@
           "promo",
           "始めようキャンペン"
         ],
-        "latestPrice": 11000,
+        "latestPrice": 12000,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20250114_31dc56.png"
       },
       {
@@ -18403,8 +18466,8 @@
     "canonicalName": "モンキー・D・ルフィ【海賊団スーパーパラレル】《黄》",
     "modelCode": "EB04-061",
     "signature": "comic",
-    "candidateScore": 75,
-    "confidence": 75,
+    "candidateScore": 76,
+    "confidence": 76,
     "nameScore": 44,
     "imageScore": null,
     "imageStats": {
@@ -18416,9 +18479,9 @@
       "totalRecords": 2
     },
     "priceStats": {
-      "min": 900000,
+      "min": 1000000,
       "max": 1100000,
-      "ratio": 1.2
+      "ratio": 1.1
     },
     "maxPrice": 1100000,
     "riskLevel": "low",
@@ -18454,7 +18517,7 @@
           "op17",
           "海賊団"
         ],
-        "latestPrice": 900000,
+        "latestPrice": 1000000,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP17/120.png"
       }
     ]
@@ -20241,9 +20304,9 @@
       "totalRecords": 2
     },
     "priceStats": {
-      "min": 3500,
+      "min": 4500,
       "max": 7000,
-      "ratio": 2
+      "ratio": 1.6
     },
     "maxPrice": 7000,
     "riskLevel": "low",
@@ -20280,7 +20343,7 @@
           "unopened",
           "モスバガタイアップキャンペン"
         ],
-        "latestPrice": 3500,
+        "latestPrice": 4500,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20241129_b809c7.png"
       }
     ]
@@ -20674,9 +20737,9 @@
       "totalRecords": 2
     },
     "priceStats": {
-      "min": 4000,
+      "min": 3500,
       "max": 6000,
-      "ratio": 1.5
+      "ratio": 1.7
     },
     "maxPrice": 6000,
     "riskLevel": "low",
@@ -20711,7 +20774,7 @@
           "オフィシャルプレイマット",
           "ヒロインズカップ"
         ],
-        "latestPrice": 4000,
+        "latestPrice": 3500,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20251026_0c4e49.png"
       }
     ]
@@ -23640,9 +23703,9 @@
       "totalRecords": 2
     },
     "priceStats": {
-      "min": 500,
+      "min": 600,
       "max": 1200,
-      "ratio": 2.4
+      "ratio": 2
     },
     "maxPrice": 1200,
     "riskLevel": "low",
@@ -23678,7 +23741,7 @@
           "promo",
           "コミックス第1巻"
         ],
-        "latestPrice": 500,
+        "latestPrice": 600,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20260424_e80ab6.jpg"
       }
     ]
@@ -24603,6 +24666,63 @@
     ]
   },
   {
+    "candidateId": "candidate_ST18-004_base",
+    "suggestedCanonicalId": "ST18-004_BASE",
+    "canonicalName": "ゾロ十郎【SR】《紫》",
+    "modelCode": "ST18-004",
+    "signature": "base",
+    "candidateScore": 65,
+    "confidence": 65,
+    "nameScore": 18,
+    "imageScore": null,
+    "imageStats": {
+      "max": null,
+      "median": null,
+      "min": null,
+      "pairCount": 0,
+      "hashedRecords": 0,
+      "totalRecords": 2
+    },
+    "priceStats": {
+      "min": 10,
+      "max": 350,
+      "ratio": 35
+    },
+    "maxPrice": 350,
+    "riskLevel": "low",
+    "warnings": [
+      "店舗間の画像比較データなし"
+    ],
+    "duplicateShops": [],
+    "conditionConflict": false,
+    "records": [
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "st18-004",
+        "identityKey": "st18-004",
+        "name": "ゾロ十郎【SR】《紫》",
+        "modelNo": "ST18-004",
+        "tags": [],
+        "latestPrice": 350,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/ST18/5.jpg"
+      },
+      {
+        "shopId": "torecard",
+        "shopName": "トレカード秋葉原",
+        "sourceKey": "st18-004@ルフィ",
+        "identityKey": "st18-004@ルフィ",
+        "name": "ゾロ十郎【SR】【スタートデッキ 紫 モンキー・D・ルフィ】【紫】【ST18-004】",
+        "modelNo": "ST18-004",
+        "tags": [
+          "ルフィ"
+        ],
+        "latestPrice": 10,
+        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/ST18-004.jpeg"
+      }
+    ]
+  },
+  {
     "candidateId": "candidate_P-094_promo",
     "suggestedCanonicalId": "P-094_PROMO",
     "canonicalName": "ロロノア・ゾロ【プロモ】《緑》",
@@ -24783,63 +24903,6 @@
         ],
         "latestPrice": 300,
         "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP01-077_p1.jpeg"
-      }
-    ]
-  },
-  {
-    "candidateId": "candidate_ST18-004_base",
-    "suggestedCanonicalId": "ST18-004_BASE",
-    "canonicalName": "ゾロ十郎【SR】《紫》",
-    "modelCode": "ST18-004",
-    "signature": "base",
-    "candidateScore": 65,
-    "confidence": 65,
-    "nameScore": 18,
-    "imageScore": null,
-    "imageStats": {
-      "max": null,
-      "median": null,
-      "min": null,
-      "pairCount": 0,
-      "hashedRecords": 0,
-      "totalRecords": 2
-    },
-    "priceStats": {
-      "min": 10,
-      "max": 300,
-      "ratio": 30
-    },
-    "maxPrice": 300,
-    "riskLevel": "low",
-    "warnings": [
-      "店舗間の画像比較データなし"
-    ],
-    "duplicateShops": [],
-    "conditionConflict": false,
-    "records": [
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "st18-004",
-        "identityKey": "st18-004",
-        "name": "ゾロ十郎【SR】《紫》",
-        "modelNo": "ST18-004",
-        "tags": [],
-        "latestPrice": 300,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/ST18/5.jpg"
-      },
-      {
-        "shopId": "torecard",
-        "shopName": "トレカード秋葉原",
-        "sourceKey": "st18-004@ルフィ",
-        "identityKey": "st18-004@ルフィ",
-        "name": "ゾロ十郎【SR】【スタートデッキ 紫 モンキー・D・ルフィ】【紫】【ST18-004】",
-        "modelNo": "ST18-004",
-        "tags": [
-          "ルフィ"
-        ],
-        "latestPrice": 10,
-        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/ST18-004.jpeg"
       }
     ]
   },
