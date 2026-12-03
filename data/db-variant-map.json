@@ -1,8 +1,8 @@
 {
   "format": "op-tcg-db-variant-map",
   "version": 1,
-  "generatedAt": "2026-12-02T02:06:09.399Z",
-  "catalogGeneratedAt": "2026-12-01T15:44:28.887Z",
+  "generatedAt": "2026-12-03T07:00:28.733Z",
+  "catalogGeneratedAt": "2026-12-03T02:25:17.011Z",
   "mappings": {
     "EB01-001::EB01-001": {
       "priceKey": "eb01-001",
@@ -13422,6 +13422,13 @@
       "confirmedBy": "image-path",
       "cardNumber": "OP17-037",
       "variantId": "OP17-037_p1"
+    },
+    "OP17-038::OP17-038": {
+      "priceKey": "op17-038",
+      "method": "normal-variant-tags",
+      "confirmedBy": "variant-tags",
+      "cardNumber": "OP17-038",
+      "variantId": "OP17-038"
     },
     "OP17-039::OP17-039": {
       "priceKey": "op17-039",

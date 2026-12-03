@@ -1,12 +1,12 @@
 {
   "format": "op-tcg-db-catalog",
   "version": 1,
-  "generatedAt": "2026-12-01T15:44:28.887Z",
-  "syncedAt": "2026-12-02T02:06:09.092Z",
+  "generatedAt": "2026-12-03T02:25:17.011Z",
+  "syncedAt": "2026-12-03T07:00:28.552Z",
   "sourceCounts": {
-    "cards": 3281,
+    "cards": 3019,
     "manifestCards": 3281,
-    "provisionalCards": 15
+    "provisionalCards": 16
   },
   "variants": [
     {
@@ -9212,6 +9212,24 @@
       "identityTags": [],
       "provisional": true,
       "provisionalUniqueId": "EB06-017_EB06-017.png"
+    },
+    {
+      "variantKey": "EB06-024::EB06-024",
+      "cardNumber": "EB06-024",
+      "cardName": "バギー",
+      "variantId": "EB06-024",
+      "variantType": "normal",
+      "variantIndex": 0,
+      "label": "仮DB: エクストラブースター EAST BLUE",
+      "getInfo": "エクストラブースター EAST BLUE【EB-06】",
+      "source": "provisional",
+      "sourceUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/info/EB06-0024.png",
+      "path": "CardsWebP/Provisional/EB06/EB06-024_EB06-0024.webp",
+      "fallbackPath": "CardsWebP/Provisional/EB06/EB06-024_EB06-0024.webp",
+      "imageHash": null,
+      "identityTags": [],
+      "provisional": true,
+      "provisionalUniqueId": "EB06-024_EB06-0024.png"
     },
     {
       "variantKey": "OP01-001::OP01-001",
