@@ -1,8 +1,8 @@
 {
   "format": "op-tcg-db-variant-map",
   "version": 1,
-  "generatedAt": "2026-12-03T19:27:33.730Z",
-  "catalogGeneratedAt": "2026-12-03T02:25:17.011Z",
+  "generatedAt": "2026-12-04T14:41:42.242Z",
+  "catalogGeneratedAt": "2026-12-04T10:41:00.535Z",
   "mappings": {
     "EB01-001::EB01-001": {
       "priceKey": "eb01-001",
@@ -2105,7 +2105,7 @@
       "variantId": "OP01-025_p1"
     },
     "OP01-025::OP01-025_p4": {
-      "priceKey": "op01-025@flagship+promo",
+      "priceKey": "op01-025@promo",
       "method": "image-path",
       "confirmedBy": "image-path",
       "cardNumber": "OP01-025",
@@ -6408,6 +6408,13 @@
       "confirmedBy": "image-path",
       "cardNumber": "OP07-002",
       "variantId": "OP07-002"
+    },
+    "OP07-005::OP07-005": {
+      "priceKey": "op07-005",
+      "method": "image-path",
+      "confirmedBy": "image-path",
+      "cardNumber": "OP07-005",
+      "variantId": "OP07-005"
     },
     "OP07-005::OP07-005_p1": {
       "priceKey": "op07-005@parallel",
@@ -15440,7 +15447,7 @@
       "variantId": "ST01-006_p4"
     },
     "ST01-006::ST01-006_p6": {
-      "priceKey": "st01-006@flagship+promo",
+      "priceKey": "st01-006@promo",
       "method": "image-path",
       "confirmedBy": "image-path",
       "cardNumber": "ST01-006",
@@ -15846,7 +15853,7 @@
       "variantId": "ST04-005"
     },
     "ST04-005::ST04-005_p2": {
-      "priceKey": "st04-005@flagship+promo",
+      "priceKey": "st04-005@promo",
       "method": "image-path",
       "confirmedBy": "image-path",
       "cardNumber": "ST04-005",

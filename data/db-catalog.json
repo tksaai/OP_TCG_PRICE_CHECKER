@@ -1,12 +1,12 @@
 {
   "format": "op-tcg-db-catalog",
   "version": 1,
-  "generatedAt": "2026-12-03T02:25:17.011Z",
-  "syncedAt": "2026-12-03T19:27:33.559Z",
+  "generatedAt": "2026-12-04T10:41:00.535Z",
+  "syncedAt": "2026-12-04T14:41:42.029Z",
   "sourceCounts": {
     "cards": 3019,
     "manifestCards": 3281,
-    "provisionalCards": 16
+    "provisionalCards": 17
   },
   "variants": [
     {
@@ -9230,6 +9230,24 @@
       "identityTags": [],
       "provisional": true,
       "provisionalUniqueId": "EB06-024_EB06-0024.png"
+    },
+    {
+      "variantKey": "EB06-033::EB06-033",
+      "cardNumber": "EB06-033",
+      "cardName": "カヤ＆メリー",
+      "variantId": "EB06-033",
+      "variantType": "normal",
+      "variantIndex": 0,
+      "label": "仮DB: エクストラブースター EAST BLUE",
+      "getInfo": "エクストラブースター EAST BLUE【EB-06】",
+      "source": "provisional",
+      "sourceUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/info/EB06-033.png",
+      "path": "CardsWebP/Provisional/EB06/EB06-033_EB06-033.webp",
+      "fallbackPath": "CardsWebP/Provisional/EB06/EB06-033_EB06-033.webp",
+      "imageHash": null,
+      "identityTags": [],
+      "provisional": true,
+      "provisionalUniqueId": "EB06-033_EB06-033.png"
     },
     {
       "variantKey": "OP01-001::OP01-001",
