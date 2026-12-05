@@ -1,12 +1,12 @@
 {
   "format": "op-tcg-db-catalog",
   "version": 1,
-  "generatedAt": "2026-12-04T22:32:49.742Z",
-  "syncedAt": "2026-12-05T00:51:57.589Z",
+  "generatedAt": "2026-12-05T11:49:02.078Z",
+  "syncedAt": "2026-12-05T15:30:12.681Z",
   "sourceCounts": {
     "cards": 3281,
     "manifestCards": 3281,
-    "provisionalCards": 19
+    "provisionalCards": 22
   },
   "variants": [
     {
@@ -9266,6 +9266,24 @@
       "identityTags": [],
       "provisional": true,
       "provisionalUniqueId": "EB06-042_EB06-042.png"
+    },
+    {
+      "variantKey": "EB06-052::EB06-052",
+      "cardNumber": "EB06-052",
+      "cardName": "ウシアーノ",
+      "variantId": "EB06-052",
+      "variantType": "normal",
+      "variantIndex": 0,
+      "label": "仮DB: エクストラブースター EAST BLUE",
+      "getInfo": "エクストラブースター EAST BLUE【EB-06】",
+      "source": "provisional",
+      "sourceUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/info/EB06-052.png",
+      "path": "CardsWebP/Provisional/EB06/EB06-052_EB06-052.webp",
+      "fallbackPath": "CardsWebP/Provisional/EB06/EB06-052_EB06-052.webp",
+      "imageHash": null,
+      "identityTags": [],
+      "provisional": true,
+      "provisionalUniqueId": "EB06-052_EB06-052.png"
     },
     {
       "variantKey": "OP01-001::OP01-001",
@@ -101119,6 +101137,24 @@
       "provisionalUniqueId": "ST37-007_ST37-007.jpg"
     },
     {
+      "variantKey": "ST37-012::ST37-012",
+      "cardNumber": "ST37-012",
+      "cardName": "チャカ＆ペル",
+      "variantId": "ST37-012",
+      "variantType": "normal",
+      "variantIndex": 0,
+      "label": "仮DB: スタートデッキ 砂漠の王女と海賊たち",
+      "getInfo": "スタートデッキ 砂漠の王女と海賊たち【ST-37】",
+      "source": "provisional",
+      "sourceUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/info/ST37-012.png",
+      "path": "CardsWebP/Provisional/ST37/ST37-012_ST37-012.webp",
+      "fallbackPath": "CardsWebP/Provisional/ST37/ST37-012_ST37-012.webp",
+      "imageHash": null,
+      "identityTags": [],
+      "provisional": true,
+      "provisionalUniqueId": "ST37-012_ST37-012.png"
+    },
+    {
       "variantKey": "ST37-013::ST37-013",
       "cardNumber": "ST37-013",
       "cardName": "ネフェルタリ・ビビ＆カルー",
@@ -101207,6 +101243,24 @@
       "identityTags": [],
       "provisional": true,
       "provisionalUniqueId": "ST38-004_ST38-004.jpg"
+    },
+    {
+      "variantKey": "ST38-005::ST38-005",
+      "cardNumber": "ST38-005",
+      "cardName": "ミス・ダブルフィンガー(ザラ)",
+      "variantId": "ST38-005",
+      "variantType": "normal",
+      "variantIndex": 0,
+      "label": "仮DB: スタートデッキ バロックワークス",
+      "getInfo": "スタートデッキ バロックワークス【ST-38】",
+      "source": "provisional",
+      "sourceUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/info/ST38-005.png",
+      "path": "CardsWebP/Provisional/ST38/ST38-005_ST38-005.webp",
+      "fallbackPath": "CardsWebP/Provisional/ST38/ST38-005_ST38-005.webp",
+      "imageHash": null,
+      "identityTags": [],
+      "provisional": true,
+      "provisionalUniqueId": "ST38-005_ST38-005.png"
     },
     {
       "variantKey": "ST38-008::ST38-008",
