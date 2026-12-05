@@ -1,12 +1,12 @@
 {
   "format": "op-tcg-db-catalog",
   "version": 1,
-  "generatedAt": "2026-12-04T10:41:00.535Z",
-  "syncedAt": "2026-12-04T14:41:42.029Z",
+  "generatedAt": "2026-12-04T22:32:49.742Z",
+  "syncedAt": "2026-12-05T00:51:57.589Z",
   "sourceCounts": {
-    "cards": 3019,
+    "cards": 3281,
     "manifestCards": 3281,
-    "provisionalCards": 17
+    "provisionalCards": 19
   },
   "variants": [
     {
@@ -9248,6 +9248,24 @@
       "identityTags": [],
       "provisional": true,
       "provisionalUniqueId": "EB06-033_EB06-033.png"
+    },
+    {
+      "variantKey": "EB06-042::EB06-042",
+      "cardNumber": "EB06-042",
+      "cardName": "ウソップ海賊団",
+      "variantId": "EB06-042",
+      "variantType": "normal",
+      "variantIndex": 0,
+      "label": "仮DB: エクストラブースター EAST BLUE",
+      "getInfo": "エクストラブースター EAST BLUE【EB-06】",
+      "source": "provisional",
+      "sourceUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/info/EB06-042.png",
+      "path": "CardsWebP/Provisional/EB06/EB06-042_EB06-042.webp",
+      "fallbackPath": "CardsWebP/Provisional/EB06/EB06-042_EB06-042.webp",
+      "imageHash": null,
+      "identityTags": [],
+      "provisional": true,
+      "provisionalUniqueId": "EB06-042_EB06-042.png"
     },
     {
       "variantKey": "OP01-001::OP01-001",
@@ -101225,6 +101243,24 @@
       "identityTags": [],
       "provisional": true,
       "provisionalUniqueId": "ST38-011_ST38-011.jpg"
+    },
+    {
+      "variantKey": "ST38-013::ST38-013",
+      "cardNumber": "ST38-013",
+      "cardName": "Mr.5(ジェム)",
+      "variantId": "ST38-013",
+      "variantType": "normal",
+      "variantIndex": 0,
+      "label": "仮DB: スタートデッキ バロックワークス",
+      "getInfo": "スタートデッキ バロックワークス【ST-38】",
+      "source": "provisional",
+      "sourceUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/info/ST38-013.jpg",
+      "path": "CardsWebP/Provisional/ST38/ST38-013_ST38-013.webp",
+      "fallbackPath": "CardsWebP/Provisional/ST38/ST38-013_ST38-013.webp",
+      "imageHash": null,
+      "identityTags": [],
+      "provisional": true,
+      "provisionalUniqueId": "ST38-013_ST38-013.jpg"
     },
     {
       "variantKey": "ST38-015::ST38-015",
