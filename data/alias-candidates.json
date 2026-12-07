@@ -722,15 +722,15 @@
       "totalRecords": 6
     },
     "priceStats": {
-      "min": 700,
+      "min": 600,
       "max": 50000,
-      "ratio": 71.4
+      "ratio": 83.3
     },
     "maxPrice": 50000,
     "riskLevel": "high",
     "warnings": [
       "同一店舗の複数商品を含む（mercard 5件）",
-      "価格差 約71.4倍（価格は参考情報）",
+      "価格差 約83.3倍（価格は参考情報）",
       "店舗間の画像比較データなし"
     ],
     "duplicateShops": [
@@ -820,7 +820,7 @@
           "op18",
           "parallel"
         ],
-        "latestPrice": 700,
+        "latestPrice": 600,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP18/125.png"
       }
     ]
@@ -1149,7 +1149,7 @@
       {
         "shopId": "mercard",
         "shopName": "メルカード",
-        "sourceKey": "st01-006@promo",
+        "sourceKey": "st01-006@flagship+promo",
         "identityKey": "st01-006@promo",
         "name": "トニートニー・チョッパー【プロモ】《赤》",
         "modelNo": "ST01-006",
@@ -4972,14 +4972,14 @@
     },
     "priceStats": {
       "min": 250,
-      "max": 2000,
-      "ratio": 8
+      "max": 2200,
+      "ratio": 8.8
     },
-    "maxPrice": 2000,
+    "maxPrice": 2200,
     "riskLevel": "high",
     "warnings": [
       "同一店舗の複数商品を含む（mercard 2件）",
-      "価格差 約8倍（価格は参考情報）",
+      "価格差 約8.8倍（価格は参考情報）",
       "店舗間の画像比較データなし"
     ],
     "duplicateShops": [
@@ -5001,7 +5001,7 @@
           "eb05",
           "leader-parallel"
         ],
-        "latestPrice": 2000,
+        "latestPrice": 2200,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/EB05/76.png"
       },
       {
@@ -6730,88 +6730,6 @@
     ]
   },
   {
-    "candidateId": "candidate_P-093_promo",
-    "suggestedCanonicalId": "P-093_PROMO",
-    "canonicalName": "トラファルガー・ロー【プロモ】《紫》",
-    "modelCode": "P-093",
-    "signature": "promo",
-    "candidateScore": 67,
-    "confidence": 67,
-    "nameScore": 27,
-    "imageScore": null,
-    "imageStats": {
-      "max": null,
-      "median": null,
-      "min": null,
-      "pairCount": 0,
-      "hashedRecords": 0,
-      "totalRecords": 3
-    },
-    "priceStats": {
-      "min": 100,
-      "max": 800,
-      "ratio": 8
-    },
-    "maxPrice": 800,
-    "riskLevel": "high",
-    "warnings": [
-      "同一店舗の複数商品を含む（mercard 2件）",
-      "価格差 約8倍（価格は参考情報）",
-      "店舗間の画像比較データなし"
-    ],
-    "duplicateShops": [
-      {
-        "shopId": "mercard",
-        "count": 2
-      }
-    ],
-    "conditionConflict": false,
-    "records": [
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "p-093@promo+プロモションパックexvol5",
-        "identityKey": "p-093@promo+プロモションパックexvol5",
-        "name": "トラファルガー・ロー【プロモ】《紫》",
-        "modelNo": "プロモーションパックEXVol.5P-093",
-        "tags": [
-          "promo",
-          "プロモションパックexvol5"
-        ],
-        "latestPrice": 800,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20260930_706a6c.jpg"
-      },
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "p-093@promo+交流会配布",
-        "identityKey": "p-093@promo+交流会配布",
-        "name": "トラファルガー・ロー【プロモ】《紫》",
-        "modelNo": "交流会配布版P-093",
-        "tags": [
-          "promo",
-          "交流会配布"
-        ],
-        "latestPrice": 350,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20250502_8f0c96.png"
-      },
-      {
-        "shopId": "torecard",
-        "shopName": "トレカード秋葉原",
-        "sourceKey": "p-093@promo+交流会",
-        "identityKey": "p-093@promo+交流会",
-        "name": "トラファルガー・ロー 【P】【プロモ】【交流会】【紫】【P-093】",
-        "modelNo": "P-093",
-        "tags": [
-          "promo",
-          "交流会"
-        ],
-        "latestPrice": 100,
-        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/P-093.png"
-      }
-    ]
-  },
-  {
     "candidateId": "candidate_OP09-061_base",
     "suggestedCanonicalId": "OP09-061_BASE",
     "canonicalName": "モンキー・Ｄ・ルフィ【L】《多色》",
@@ -6982,6 +6900,88 @@
         ],
         "latestPrice": 100,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20250606_3e80e4.png"
+      }
+    ]
+  },
+  {
+    "candidateId": "candidate_P-093_promo",
+    "suggestedCanonicalId": "P-093_PROMO",
+    "canonicalName": "トラファルガー・ロー【プロモ】《紫》",
+    "modelCode": "P-093",
+    "signature": "promo",
+    "candidateScore": 67,
+    "confidence": 67,
+    "nameScore": 27,
+    "imageScore": null,
+    "imageStats": {
+      "max": null,
+      "median": null,
+      "min": null,
+      "pairCount": 0,
+      "hashedRecords": 0,
+      "totalRecords": 3
+    },
+    "priceStats": {
+      "min": 100,
+      "max": 700,
+      "ratio": 7
+    },
+    "maxPrice": 700,
+    "riskLevel": "high",
+    "warnings": [
+      "同一店舗の複数商品を含む（mercard 2件）",
+      "価格差 約7倍（価格は参考情報）",
+      "店舗間の画像比較データなし"
+    ],
+    "duplicateShops": [
+      {
+        "shopId": "mercard",
+        "count": 2
+      }
+    ],
+    "conditionConflict": false,
+    "records": [
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "p-093@promo+プロモションパックexvol5",
+        "identityKey": "p-093@promo+プロモションパックexvol5",
+        "name": "トラファルガー・ロー【プロモ】《紫》",
+        "modelNo": "プロモーションパックEXVol.5P-093",
+        "tags": [
+          "promo",
+          "プロモションパックexvol5"
+        ],
+        "latestPrice": 700,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20260930_706a6c.jpg"
+      },
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "p-093@promo+交流会配布",
+        "identityKey": "p-093@promo+交流会配布",
+        "name": "トラファルガー・ロー【プロモ】《紫》",
+        "modelNo": "交流会配布版P-093",
+        "tags": [
+          "promo",
+          "交流会配布"
+        ],
+        "latestPrice": 350,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20250502_8f0c96.png"
+      },
+      {
+        "shopId": "torecard",
+        "shopName": "トレカード秋葉原",
+        "sourceKey": "p-093@promo+交流会",
+        "identityKey": "p-093@promo+交流会",
+        "name": "トラファルガー・ロー 【P】【プロモ】【交流会】【紫】【P-093】",
+        "modelNo": "P-093",
+        "tags": [
+          "promo",
+          "交流会"
+        ],
+        "latestPrice": 100,
+        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/P-093.png"
       }
     ]
   },
@@ -8440,7 +8440,7 @@
           "promo",
           "スタンダドバトル"
         ],
-        "latestPrice": 200,
+        "latestPrice": 150,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20250131_9f0bc4.png"
       },
       {
@@ -8464,8 +8464,8 @@
     "canonicalName": "モンキー・D・ルフィ【プロモ】《青》",
     "modelCode": "P-047",
     "signature": "promo",
-    "candidateScore": 69,
-    "confidence": 69,
+    "candidateScore": 68,
+    "confidence": 68,
     "nameScore": 29,
     "imageScore": null,
     "imageStats": {
@@ -8477,15 +8477,15 @@
       "totalRecords": 3
     },
     "priceStats": {
-      "min": 100,
+      "min": 30,
       "max": 300,
-      "ratio": 3
+      "ratio": 10
     },
     "maxPrice": 300,
     "riskLevel": "high",
     "warnings": [
       "同一店舗の複数商品を含む（mercard 2件）",
-      "価格差 約3倍（価格は参考情報）",
+      "価格差 約10倍（価格は参考情報）",
       "店舗間の画像比較データなし"
     ],
     "duplicateShops": [
@@ -8535,7 +8535,7 @@
           "promo",
           "プロモションパック4"
         ],
-        "latestPrice": 100,
+        "latestPrice": 30,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20230930_ea06e1.png"
       }
     ]
@@ -8957,7 +8957,7 @@
           "promo",
           "プロモションパック5"
         ],
-        "latestPrice": 50,
+        "latestPrice": 30,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20240406_b35db0.png"
       },
       {
@@ -10802,6 +10802,98 @@
     ]
   },
   {
+    "candidateId": "candidate_OP09-078_base",
+    "suggestedCanonicalId": "OP09-078_BASE",
+    "canonicalName": "ゴムゴムの巨人【R】《紫》",
+    "modelCode": "OP09-078",
+    "signature": "base",
+    "candidateScore": 61,
+    "confidence": 61,
+    "nameScore": 0,
+    "imageScore": null,
+    "imageStats": {
+      "max": null,
+      "median": null,
+      "min": null,
+      "pairCount": 0,
+      "hashedRecords": 0,
+      "totalRecords": 4
+    },
+    "priceStats": {
+      "min": 10,
+      "max": 100,
+      "ratio": 10
+    },
+    "maxPrice": 100,
+    "riskLevel": "high",
+    "warnings": [
+      "同一店舗の複数商品を含む（mercard 2件、torecard 2件）",
+      "価格差 約10倍（価格は参考情報）",
+      "店舗間の画像比較データなし"
+    ],
+    "duplicateShops": [
+      {
+        "shopId": "mercard",
+        "count": 2
+      },
+      {
+        "shopId": "torecard",
+        "count": 2
+      }
+    ],
+    "conditionConflict": false,
+    "records": [
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "op09-078",
+        "identityKey": "op09-078",
+        "name": "ゴムゴムの巨人【R】《紫》",
+        "modelNo": "OP09-078",
+        "tags": [],
+        "latestPrice": 100,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP09/OP09-078.jpg"
+      },
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "op09-078@st26",
+        "identityKey": "op09-078@st26",
+        "name": "ノーマル仕様ST26版 ゴムゴムの巨人【R】《紫》",
+        "modelNo": "OP09-078『ST26』",
+        "tags": [
+          "st26"
+        ],
+        "latestPrice": 50,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20250530_0c11cf.png"
+      },
+      {
+        "shopId": "torecard",
+        "shopName": "トレカード秋葉原",
+        "sourceKey": "op09-078",
+        "identityKey": "op09-078",
+        "name": "ゴムゴムの巨人 【R】【紫】【OP09-078】",
+        "modelNo": "OP09-078",
+        "tags": [],
+        "latestPrice": 10,
+        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP09-078.jpeg"
+      },
+      {
+        "shopId": "torecard",
+        "shopName": "トレカード秋葉原",
+        "sourceKey": "op09-078@ノマル",
+        "identityKey": "op09-078@ノマル",
+        "name": "ゴムゴムの巨人 【R】【ノーマル】【紫】【OP09-078】",
+        "modelNo": "OP09-078",
+        "tags": [
+          "ノマル"
+        ],
+        "latestPrice": 10,
+        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP09-078_p1.png"
+      }
+    ]
+  },
+  {
     "candidateId": "candidate_P-105_promo",
     "suggestedCanonicalId": "P-105_PROMO",
     "canonicalName": "サボ【プロモ】《黒》",
@@ -11554,6 +11646,149 @@
     ]
   },
   {
+    "candidateId": "candidate_P-101_promo",
+    "suggestedCanonicalId": "P-101_PROMO",
+    "canonicalName": "トニートニー・チョッパー【プロモ】《赤》",
+    "modelCode": "P-101",
+    "signature": "promo",
+    "candidateScore": 65,
+    "confidence": 65,
+    "nameScore": 17,
+    "imageScore": null,
+    "imageStats": {
+      "max": null,
+      "median": null,
+      "min": null,
+      "pairCount": 0,
+      "hashedRecords": 0,
+      "totalRecords": 7
+    },
+    "priceStats": {
+      "min": 10,
+      "max": 50,
+      "ratio": 5
+    },
+    "maxPrice": 50,
+    "riskLevel": "high",
+    "warnings": [
+      "同一店舗の複数商品を含む（torecard 4件、mercard 3件）",
+      "価格差 約5倍（価格は参考情報）",
+      "店舗間の画像比較データなし"
+    ],
+    "duplicateShops": [
+      {
+        "shopId": "torecard",
+        "count": 4
+      },
+      {
+        "shopId": "mercard",
+        "count": 3
+      }
+    ],
+    "conditionConflict": false,
+    "records": [
+      {
+        "shopId": "torecard",
+        "shopName": "トレカード秋葉原",
+        "sourceKey": "p-101@promo+イベント配布パック+プロモションカドセット",
+        "identityKey": "p-101@promo+イベント配布パック+プロモションカドセット",
+        "name": "トニートニー・チョッパー 【P】【プロモ】【イベント配布パック】【プロモーションカードセット】【赤】【P-101】",
+        "modelNo": "P-101",
+        "tags": [
+          "promo",
+          "イベント配布パック",
+          "プロモションカドセット"
+        ],
+        "latestPrice": 50,
+        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/P-101.png"
+      },
+      {
+        "shopId": "torecard",
+        "shopName": "トレカード秋葉原",
+        "sourceKey": "p-101@promo",
+        "identityKey": "p-101@promo",
+        "name": "トニートニー・チョッパー【プロモ】《赤》",
+        "modelNo": "P-101",
+        "tags": [
+          "promo"
+        ],
+        "latestPrice": 30,
+        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/P-101_p1.png"
+      },
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "p-101@promo",
+        "identityKey": "p-101@promo",
+        "name": "トニートニー・チョッパー【プロモ】《赤》",
+        "modelNo": "P-101",
+        "tags": [
+          "promo"
+        ],
+        "latestPrice": 30,
+        "imageUrl": "https://www.mercardop.jp/data/mercardop/product/20251107_2cf7c5.png"
+      },
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "p-101@promo+スタンダドバトル",
+        "identityKey": "p-101@promo+スタンダドバトル",
+        "name": "トニートニー・チョッパー【プロモ】《赤》",
+        "modelNo": "スタンダードバトル版P-101",
+        "tags": [
+          "promo",
+          "スタンダドバトル"
+        ],
+        "latestPrice": 30,
+        "imageUrl": "https://www.mercardop.jp/data/mercardop/product/20251107_2cf7c5.png"
+      },
+      {
+        "shopId": "torecard",
+        "shopName": "トレカード秋葉原",
+        "sourceKey": "p-101@promo+スタンダドバトル",
+        "identityKey": "p-101@promo+スタンダドバトル",
+        "name": "トニートニー・チョッパー 【P】【プロモ】【スタンダードバトル】【赤】【P-101】",
+        "modelNo": "スタンダードバトル版P-101",
+        "tags": [
+          "promo",
+          "スタンダドバトル"
+        ],
+        "latestPrice": 30,
+        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/P-101_p1.png"
+      },
+      {
+        "shopId": "torecard",
+        "shopName": "トレカード秋葉原",
+        "sourceKey": "p-101@promo+st31+スタンダドバトル",
+        "identityKey": "p-101@promo+st31+スタンダドバトル",
+        "name": "トニートニー・チョッパー 【P】【プロモ】【スタンダードバトル】【ST-31】【赤】【P-101】",
+        "modelNo": "P-101",
+        "tags": [
+          "promo",
+          "st31",
+          "スタンダドバトル"
+        ],
+        "latestPrice": 30,
+        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/P-101_p1.png"
+      },
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "p-101@promo+イベント配布パックa封入+プロモションカドセット2025年",
+        "identityKey": "p-101@promo+イベント配布パックa封入+プロモションカドセット2025年",
+        "name": "トニートニー・チョッパー【プロモ】《赤》※イベント配布パックA封入",
+        "modelNo": "プロモーションカードセット2025年版P-101",
+        "tags": [
+          "promo",
+          "イベント配布パックa封入",
+          "プロモションカドセット2025年"
+        ],
+        "latestPrice": 10,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20251007_70e808.png"
+      }
+    ]
+  },
+  {
     "candidateId": "candidate_OP01-114_promo",
     "suggestedCanonicalId": "OP01-114_PROMO",
     "canonicalName": "X・ドレーク【プロモ】《紫》",
@@ -12028,98 +12263,6 @@
         ],
         "latestPrice": 10,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20240303_996945.jpg"
-      }
-    ]
-  },
-  {
-    "candidateId": "candidate_OP09-078_base",
-    "suggestedCanonicalId": "OP09-078_BASE",
-    "canonicalName": "ゴムゴムの巨人【R】《紫》",
-    "modelCode": "OP09-078",
-    "signature": "base",
-    "candidateScore": 61,
-    "confidence": 61,
-    "nameScore": 0,
-    "imageScore": null,
-    "imageStats": {
-      "max": null,
-      "median": null,
-      "min": null,
-      "pairCount": 0,
-      "hashedRecords": 0,
-      "totalRecords": 4
-    },
-    "priceStats": {
-      "min": 10,
-      "max": 50,
-      "ratio": 5
-    },
-    "maxPrice": 50,
-    "riskLevel": "high",
-    "warnings": [
-      "同一店舗の複数商品を含む（mercard 2件、torecard 2件）",
-      "価格差 約5倍（価格は参考情報）",
-      "店舗間の画像比較データなし"
-    ],
-    "duplicateShops": [
-      {
-        "shopId": "mercard",
-        "count": 2
-      },
-      {
-        "shopId": "torecard",
-        "count": 2
-      }
-    ],
-    "conditionConflict": false,
-    "records": [
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "op09-078",
-        "identityKey": "op09-078",
-        "name": "ゴムゴムの巨人【R】《紫》",
-        "modelNo": "OP09-078",
-        "tags": [],
-        "latestPrice": 50,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP09/OP09-078.jpg"
-      },
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "op09-078@st26",
-        "identityKey": "op09-078@st26",
-        "name": "ノーマル仕様ST26版 ゴムゴムの巨人【R】《紫》",
-        "modelNo": "OP09-078『ST26』",
-        "tags": [
-          "st26"
-        ],
-        "latestPrice": 30,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20250530_0c11cf.png"
-      },
-      {
-        "shopId": "torecard",
-        "shopName": "トレカード秋葉原",
-        "sourceKey": "op09-078",
-        "identityKey": "op09-078",
-        "name": "ゴムゴムの巨人 【R】【紫】【OP09-078】",
-        "modelNo": "OP09-078",
-        "tags": [],
-        "latestPrice": 10,
-        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP09-078.jpeg"
-      },
-      {
-        "shopId": "torecard",
-        "shopName": "トレカード秋葉原",
-        "sourceKey": "op09-078@ノマル",
-        "identityKey": "op09-078@ノマル",
-        "name": "ゴムゴムの巨人 【R】【ノーマル】【紫】【OP09-078】",
-        "modelNo": "OP09-078",
-        "tags": [
-          "ノマル"
-        ],
-        "latestPrice": 10,
-        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP09-078_p1.png"
       }
     ]
   },
@@ -12779,7 +12922,7 @@
           "cs",
           "unopened"
         ],
-        "latestPrice": 1000000,
+        "latestPrice": 1200000,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20231204_786a59.png"
       },
       {
@@ -12860,7 +13003,7 @@
           "cs",
           "unopened"
         ],
-        "latestPrice": 400000,
+        "latestPrice": 450000,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20241218_84046c.png"
       },
       {
@@ -12959,7 +13102,7 @@
           "cs",
           "unopened"
         ],
-        "latestPrice": 400000,
+        "latestPrice": 450000,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20231015_95fb8d.jpg"
       },
       {
@@ -13034,6 +13177,20 @@
         "imageUrl": "https://www.mercardop.jp/data/mercardop/product/20260303_1407ee.png"
       },
       {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "op14-120@cs+unopened",
+        "identityKey": "op14-120@cs+unopened",
+        "name": "クロコダイル【プロモ】《黒》未開封",
+        "modelNo": "チャンピオンシップ版OP14-120",
+        "tags": [
+          "cs",
+          "unopened"
+        ],
+        "latestPrice": 450000,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20260303_1407ee.png"
+      },
+      {
         "shopId": "torecard",
         "shopName": "トレカード秋葉原",
         "sourceKey": "op14-120@promo+unopened",
@@ -13046,20 +13203,6 @@
         ],
         "latestPrice": 400000,
         "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP14-120_x1.png"
-      },
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "op14-120@cs+unopened",
-        "identityKey": "op14-120@cs+unopened",
-        "name": "クロコダイル【プロモ】《黒》未開封",
-        "modelNo": "チャンピオンシップ版OP14-120",
-        "tags": [
-          "cs",
-          "unopened"
-        ],
-        "latestPrice": 400000,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20260303_1407ee.png"
       },
       {
         "shopId": "torecard",
@@ -13096,9 +13239,9 @@
       "totalRecords": 4
     },
     "priceStats": {
-      "min": 350000,
+      "min": 380000,
       "max": 420000,
-      "ratio": 1.2
+      "ratio": 1.1
     },
     "maxPrice": 420000,
     "riskLevel": "medium",
@@ -13133,6 +13276,20 @@
         "imageUrl": "https://www.mercardop.jp/data/mercardop/product/20230515_38f627.jpg"
       },
       {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "op02-114@cs+unopened",
+        "identityKey": "op02-114@cs+unopened",
+        "name": "ボルサリーノ【プロモ】《黒》未開封",
+        "modelNo": "チャンピオンシップ版OP02-114",
+        "tags": [
+          "cs",
+          "unopened"
+        ],
+        "latestPrice": 400000,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20230515_38f627.jpg"
+      },
+      {
         "shopId": "torecard",
         "shopName": "トレカード秋葉原",
         "sourceKey": "op02-114@cs+unopened",
@@ -13159,20 +13316,6 @@
         ],
         "latestPrice": 380000,
         "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP02-114_p3.jpeg"
-      },
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "op02-114@cs+unopened",
-        "identityKey": "op02-114@cs+unopened",
-        "name": "ボルサリーノ【プロモ】《黒》未開封",
-        "modelNo": "チャンピオンシップ版OP02-114",
-        "tags": [
-          "cs",
-          "unopened"
-        ],
-        "latestPrice": 350000,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20230515_38f627.jpg"
       }
     ]
   },
@@ -13182,8 +13325,8 @@
     "canonicalName": "ネフェルタリ・ビビ【プロモ】《黒》未開封",
     "modelCode": "OP05-086",
     "signature": "cs+unopened",
-    "candidateScore": 67,
-    "confidence": 67,
+    "candidateScore": 68,
+    "confidence": 68,
     "nameScore": 17,
     "imageScore": null,
     "imageStats": {
@@ -13195,9 +13338,9 @@
       "totalRecords": 3
     },
     "priceStats": {
-      "min": 200000,
+      "min": 250000,
       "max": 350000,
-      "ratio": 1.8
+      "ratio": 1.4
     },
     "maxPrice": 350000,
     "riskLevel": "medium",
@@ -13228,6 +13371,20 @@
         "imageUrl": "https://www.mercardop.jp/data/mercardop/product/20240914_1f14f7.png"
       },
       {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "op05-086@cs+unopened",
+        "identityKey": "op05-086@cs+unopened",
+        "name": "ネフェルタリ・ビビ【プロモ】《黒》未開封",
+        "modelNo": "チャンピオンシップ版OP05-086",
+        "tags": [
+          "cs",
+          "unopened"
+        ],
+        "latestPrice": 250000,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20240914_1f14f7.png"
+      },
+      {
         "shopId": "torecard",
         "shopName": "トレカード秋葉原",
         "sourceKey": "op05-086@cs+unopened",
@@ -13240,20 +13397,6 @@
         ],
         "latestPrice": 250000,
         "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP05-086_p1.jpeg"
-      },
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "op05-086@cs+unopened",
-        "identityKey": "op05-086@cs+unopened",
-        "name": "ネフェルタリ・ビビ【プロモ】《黒》未開封",
-        "modelNo": "チャンピオンシップ版OP05-086",
-        "tags": [
-          "cs",
-          "unopened"
-        ],
-        "latestPrice": 200000,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20240914_1f14f7.png"
       }
     ]
   },
@@ -13337,7 +13480,7 @@
           "cs",
           "unopened"
         ],
-        "latestPrice": 150000,
+        "latestPrice": 200000,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20231015_8a1f3b.jpg"
       },
       {
@@ -13362,8 +13505,8 @@
     "canonicalName": "サボ【プロモ】《黒》未開封",
     "modelCode": "OP13-120",
     "signature": "cs+unopened",
-    "candidateScore": 65,
-    "confidence": 65,
+    "candidateScore": 66,
+    "confidence": 66,
     "nameScore": 9,
     "imageScore": null,
     "imageStats": {
@@ -13375,9 +13518,9 @@
       "totalRecords": 4
     },
     "priceStats": {
-      "min": 130000,
+      "min": 150000,
       "max": 230000,
-      "ratio": 1.8
+      "ratio": 1.5
     },
     "maxPrice": 230000,
     "riskLevel": "medium",
@@ -13426,6 +13569,20 @@
         "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP13-120_p5.png"
       },
       {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "op13-120@cs+unopened",
+        "identityKey": "op13-120@cs+unopened",
+        "name": "サボ【プロモ】《黒》未開封",
+        "modelNo": "チャンピオンシップ版OP13-120",
+        "tags": [
+          "cs",
+          "unopened"
+        ],
+        "latestPrice": 150000,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20250921_c888de.png"
+      },
+      {
         "shopId": "torecard",
         "shopName": "トレカード秋葉原",
         "sourceKey": "op13-120@cs+unopened",
@@ -13438,20 +13595,6 @@
         ],
         "latestPrice": 150000,
         "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP13-120_p5.png"
-      },
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "op13-120@cs+unopened",
-        "identityKey": "op13-120@cs+unopened",
-        "name": "サボ【プロモ】《黒》未開封",
-        "modelNo": "チャンピオンシップ版OP13-120",
-        "tags": [
-          "cs",
-          "unopened"
-        ],
-        "latestPrice": 130000,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20250921_c888de.png"
       }
     ]
   },
@@ -13668,9 +13811,9 @@
       "totalRecords": 3
     },
     "priceStats": {
-      "min": 140000,
+      "min": 150000,
       "max": 200000,
-      "ratio": 1.4
+      "ratio": 1.3
     },
     "maxPrice": 200000,
     "riskLevel": "medium",
@@ -13701,6 +13844,20 @@
         "imageUrl": "https://www.mercardop.jp/data/mercardop/product/20240914_26d6d6.png"
       },
       {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "op03-116@cs+unopened",
+        "identityKey": "op03-116@cs+unopened",
+        "name": "しらほし【プロモ】《黄》未開封",
+        "modelNo": "チャンピオンシップ版OP03-116",
+        "tags": [
+          "cs",
+          "unopened"
+        ],
+        "latestPrice": 170000,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20240914_26d6d6.png"
+      },
+      {
         "shopId": "torecard",
         "shopName": "トレカード秋葉原",
         "sourceKey": "op03-116@cs+unopened",
@@ -13713,20 +13870,6 @@
         ],
         "latestPrice": 150000,
         "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP03-116_p5.jpeg"
-      },
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "op03-116@cs+unopened",
-        "identityKey": "op03-116@cs+unopened",
-        "name": "しらほし【プロモ】《黄》未開封",
-        "modelNo": "チャンピオンシップ版OP03-116",
-        "tags": [
-          "cs",
-          "unopened"
-        ],
-        "latestPrice": 140000,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20240914_26d6d6.png"
       }
     ]
   },
@@ -13810,7 +13953,7 @@
           "cs",
           "unopened"
         ],
-        "latestPrice": 150000,
+        "latestPrice": 160000,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20240406_f85807.png"
       },
       {
@@ -13909,7 +14052,7 @@
           "cs",
           "unopened"
         ],
-        "latestPrice": 140000,
+        "latestPrice": 160000,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20240406_9d6d9e.png"
       },
       {
@@ -17102,8 +17245,8 @@
     "canonicalName": "サンジ【リーダーパラレル】《赤》",
     "modelCode": "PRB01-001",
     "signature": "leader-parallel",
-    "candidateScore": 74,
-    "confidence": 74,
+    "candidateScore": 75,
+    "confidence": 75,
     "nameScore": 42,
     "imageScore": null,
     "imageStats": {
@@ -17116,10 +17259,10 @@
     },
     "priceStats": {
       "min": 1300,
-      "max": 2000,
-      "ratio": 1.5
+      "max": 1500,
+      "ratio": 1.2
     },
-    "maxPrice": 2000,
+    "maxPrice": 1500,
     "riskLevel": "medium",
     "warnings": [
       "同一店舗の複数商品を含む（mercard 2件）",
@@ -17143,7 +17286,7 @@
         "tags": [
           "leader-parallel"
         ],
-        "latestPrice": 2000,
+        "latestPrice": 1500,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/PRB01/177.jpg"
       },
       {
@@ -17608,148 +17751,6 @@
         ],
         "latestPrice": 50,
         "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/P-064.jpeg"
-      }
-    ]
-  },
-  {
-    "candidateId": "candidate_P-101_promo",
-    "suggestedCanonicalId": "P-101_PROMO",
-    "canonicalName": "トニートニー・チョッパー【プロモ】《赤》",
-    "modelCode": "P-101",
-    "signature": "promo",
-    "candidateScore": 67,
-    "confidence": 67,
-    "nameScore": 17,
-    "imageScore": null,
-    "imageStats": {
-      "max": null,
-      "median": null,
-      "min": null,
-      "pairCount": 0,
-      "hashedRecords": 0,
-      "totalRecords": 7
-    },
-    "priceStats": {
-      "min": 30,
-      "max": 50,
-      "ratio": 1.7
-    },
-    "maxPrice": 50,
-    "riskLevel": "medium",
-    "warnings": [
-      "同一店舗の複数商品を含む（torecard 4件、mercard 3件）",
-      "店舗間の画像比較データなし"
-    ],
-    "duplicateShops": [
-      {
-        "shopId": "torecard",
-        "count": 4
-      },
-      {
-        "shopId": "mercard",
-        "count": 3
-      }
-    ],
-    "conditionConflict": false,
-    "records": [
-      {
-        "shopId": "torecard",
-        "shopName": "トレカード秋葉原",
-        "sourceKey": "p-101@promo+イベント配布パック+プロモションカドセット",
-        "identityKey": "p-101@promo+イベント配布パック+プロモションカドセット",
-        "name": "トニートニー・チョッパー 【P】【プロモ】【イベント配布パック】【プロモーションカードセット】【赤】【P-101】",
-        "modelNo": "P-101",
-        "tags": [
-          "promo",
-          "イベント配布パック",
-          "プロモションカドセット"
-        ],
-        "latestPrice": 50,
-        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/P-101.png"
-      },
-      {
-        "shopId": "torecard",
-        "shopName": "トレカード秋葉原",
-        "sourceKey": "p-101@promo",
-        "identityKey": "p-101@promo",
-        "name": "トニートニー・チョッパー【プロモ】《赤》",
-        "modelNo": "P-101",
-        "tags": [
-          "promo"
-        ],
-        "latestPrice": 30,
-        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/P-101_p1.png"
-      },
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "p-101@promo",
-        "identityKey": "p-101@promo",
-        "name": "トニートニー・チョッパー【プロモ】《赤》",
-        "modelNo": "P-101",
-        "tags": [
-          "promo"
-        ],
-        "latestPrice": 30,
-        "imageUrl": "https://www.mercardop.jp/data/mercardop/product/20251107_2cf7c5.png"
-      },
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "p-101@promo+スタンダドバトル",
-        "identityKey": "p-101@promo+スタンダドバトル",
-        "name": "トニートニー・チョッパー【プロモ】《赤》",
-        "modelNo": "スタンダードバトル版P-101",
-        "tags": [
-          "promo",
-          "スタンダドバトル"
-        ],
-        "latestPrice": 30,
-        "imageUrl": "https://www.mercardop.jp/data/mercardop/product/20251107_2cf7c5.png"
-      },
-      {
-        "shopId": "torecard",
-        "shopName": "トレカード秋葉原",
-        "sourceKey": "p-101@promo+スタンダドバトル",
-        "identityKey": "p-101@promo+スタンダドバトル",
-        "name": "トニートニー・チョッパー 【P】【プロモ】【スタンダードバトル】【赤】【P-101】",
-        "modelNo": "スタンダードバトル版P-101",
-        "tags": [
-          "promo",
-          "スタンダドバトル"
-        ],
-        "latestPrice": 30,
-        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/P-101_p1.png"
-      },
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "p-101@promo+イベント配布パックa封入+プロモションカドセット2025年",
-        "identityKey": "p-101@promo+イベント配布パックa封入+プロモションカドセット2025年",
-        "name": "トニートニー・チョッパー【プロモ】《赤》※イベント配布パックA封入",
-        "modelNo": "プロモーションカードセット2025年版P-101",
-        "tags": [
-          "promo",
-          "イベント配布パックa封入",
-          "プロモションカドセット2025年"
-        ],
-        "latestPrice": 30,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20251007_70e808.png"
-      },
-      {
-        "shopId": "torecard",
-        "shopName": "トレカード秋葉原",
-        "sourceKey": "p-101@promo+st31+スタンダドバトル",
-        "identityKey": "p-101@promo+st31+スタンダドバトル",
-        "name": "トニートニー・チョッパー 【P】【プロモ】【スタンダードバトル】【ST-31】【赤】【P-101】",
-        "modelNo": "P-101",
-        "tags": [
-          "promo",
-          "st31",
-          "スタンダドバトル"
-        ],
-        "latestPrice": 30,
-        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/P-101_p1.png"
       }
     ]
   },
@@ -19299,9 +19300,9 @@
       "totalRecords": 2
     },
     "priceStats": {
-      "min": 45000,
+      "min": 40000,
       "max": 60000,
-      "ratio": 1.3
+      "ratio": 1.5
     },
     "maxPrice": 60000,
     "riskLevel": "low",
@@ -19337,7 +19338,7 @@
           "parallel",
           "sp"
         ],
-        "latestPrice": 45000,
+        "latestPrice": 40000,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP17/135.png"
       }
     ]
