@@ -1149,7 +1149,7 @@
       {
         "shopId": "mercard",
         "shopName": "メルカード",
-        "sourceKey": "st01-006@promo",
+        "sourceKey": "st01-006@flagship+promo",
         "identityKey": "st01-006@promo",
         "name": "トニートニー・チョッパー【プロモ】《赤》",
         "modelNo": "ST01-006",
@@ -6822,88 +6822,6 @@
     ]
   },
   {
-    "candidateId": "candidate_P-097_promo",
-    "suggestedCanonicalId": "P-097_PROMO",
-    "canonicalName": "シャンクス【プロモ】《赤》",
-    "modelCode": "P-097",
-    "signature": "promo",
-    "candidateScore": 64,
-    "confidence": 64,
-    "nameScore": 15,
-    "imageScore": null,
-    "imageStats": {
-      "max": null,
-      "median": null,
-      "min": null,
-      "pairCount": 0,
-      "hashedRecords": 0,
-      "totalRecords": 3
-    },
-    "priceStats": {
-      "min": 100,
-      "max": 800,
-      "ratio": 8
-    },
-    "maxPrice": 800,
-    "riskLevel": "high",
-    "warnings": [
-      "同一店舗の複数商品を含む（mercard 2件）",
-      "価格差 約8倍（価格は参考情報）",
-      "店舗間の画像比較データなし"
-    ],
-    "duplicateShops": [
-      {
-        "shopId": "mercard",
-        "count": 2
-      }
-    ],
-    "conditionConflict": false,
-    "records": [
-      {
-        "shopId": "torecard",
-        "shopName": "トレカード秋葉原",
-        "sourceKey": "p-097@promo+交流会",
-        "identityKey": "p-097@promo+交流会",
-        "name": "シャンクス 【P】【プロモ】【交流会】【赤】【P-097】",
-        "modelNo": "P-097",
-        "tags": [
-          "promo",
-          "交流会"
-        ],
-        "latestPrice": 800,
-        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/P-097.png"
-      },
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "p-097@promo+プロモションパックexvol5",
-        "identityKey": "p-097@promo+プロモションパックexvol5",
-        "name": "シャンクス【プロモ】《赤》",
-        "modelNo": "プロモーションパックEXVol.5P-097",
-        "tags": [
-          "promo",
-          "プロモションパックexvol5"
-        ],
-        "latestPrice": 150,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20260930_93c0b2.jpg"
-      },
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "p-097@promo+テマプロモションパック新四皇",
-        "identityKey": "p-097@promo+テマプロモションパック新四皇",
-        "name": "シャンクス【プロモ】《赤》",
-        "modelNo": "テーマプロモーションパック新四皇版P-097",
-        "tags": [
-          "promo",
-          "テマプロモションパック新四皇"
-        ],
-        "latestPrice": 100,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20250606_3e80e4.png"
-      }
-    ]
-  },
-  {
     "candidateId": "candidate_P-093_promo",
     "suggestedCanonicalId": "P-093_PROMO",
     "canonicalName": "トラファルガー・ロー【プロモ】《紫》",
@@ -6966,7 +6884,7 @@
           "promo",
           "交流会配布"
         ],
-        "latestPrice": 350,
+        "latestPrice": 400,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20250502_8f0c96.png"
       },
       {
@@ -17576,6 +17494,87 @@
         ],
         "latestPrice": 500,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20250114_2d3dbc.png"
+      }
+    ]
+  },
+  {
+    "candidateId": "candidate_P-097_promo",
+    "suggestedCanonicalId": "P-097_PROMO",
+    "canonicalName": "シャンクス【プロモ】《赤》",
+    "modelCode": "P-097",
+    "signature": "promo",
+    "candidateScore": 66,
+    "confidence": 66,
+    "nameScore": 15,
+    "imageScore": null,
+    "imageStats": {
+      "max": null,
+      "median": null,
+      "min": null,
+      "pairCount": 0,
+      "hashedRecords": 0,
+      "totalRecords": 3
+    },
+    "priceStats": {
+      "min": 300,
+      "max": 800,
+      "ratio": 2.7
+    },
+    "maxPrice": 800,
+    "riskLevel": "medium",
+    "warnings": [
+      "同一店舗の複数商品を含む（mercard 2件）",
+      "店舗間の画像比較データなし"
+    ],
+    "duplicateShops": [
+      {
+        "shopId": "mercard",
+        "count": 2
+      }
+    ],
+    "conditionConflict": false,
+    "records": [
+      {
+        "shopId": "torecard",
+        "shopName": "トレカード秋葉原",
+        "sourceKey": "p-097@promo+交流会",
+        "identityKey": "p-097@promo+交流会",
+        "name": "シャンクス 【P】【プロモ】【交流会】【赤】【P-097】",
+        "modelNo": "P-097",
+        "tags": [
+          "promo",
+          "交流会"
+        ],
+        "latestPrice": 800,
+        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/P-097.png"
+      },
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "p-097@promo+テマプロモションパック新四皇",
+        "identityKey": "p-097@promo+テマプロモションパック新四皇",
+        "name": "シャンクス【プロモ】《赤》",
+        "modelNo": "テーマプロモーションパック新四皇版P-097",
+        "tags": [
+          "promo",
+          "テマプロモションパック新四皇"
+        ],
+        "latestPrice": 300,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20250606_3e80e4.png"
+      },
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "p-097@promo+プロモションパックexvol5",
+        "identityKey": "p-097@promo+プロモションパックexvol5",
+        "name": "シャンクス【プロモ】《赤》",
+        "modelNo": "プロモーションパックEXVol.5P-097",
+        "tags": [
+          "promo",
+          "プロモションパックexvol5"
+        ],
+        "latestPrice": 300,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20260930_93c0b2.jpg"
       }
     ]
   },
