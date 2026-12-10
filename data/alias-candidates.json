@@ -1149,7 +1149,7 @@
       {
         "shopId": "mercard",
         "shopName": "メルカード",
-        "sourceKey": "st01-006@promo",
+        "sourceKey": "st01-006@flagship+promo",
         "identityKey": "st01-006@promo",
         "name": "トニートニー・チョッパー【プロモ】《赤》",
         "modelNo": "ST01-006",
@@ -1576,15 +1576,15 @@
       "totalRecords": 3
     },
     "priceStats": {
-      "min": 1500,
+      "min": 1200,
       "max": 25000,
-      "ratio": 16.7
+      "ratio": 20.8
     },
     "maxPrice": 25000,
     "riskLevel": "high",
     "warnings": [
       "同一店舗の複数商品を含む（torecard 2件）",
-      "価格差 約16.7倍（価格は参考情報）",
+      "価格差 約20.8倍（価格は参考情報）",
       "店舗間の画像比較データなし"
     ],
     "duplicateShops": [
@@ -1632,7 +1632,7 @@
         "tags": [
           "parallel"
         ],
-        "latestPrice": 1500,
+        "latestPrice": 1200,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP11/153.png"
       }
     ]
@@ -7428,7 +7428,7 @@
           "ジェム",
           "プロモションカドセット2026vol2"
         ],
-        "latestPrice": 250,
+        "latestPrice": 300,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/2026/14.jpg"
       },
       {
@@ -8459,6 +8459,88 @@
     ]
   },
   {
+    "candidateId": "candidate_P-144_promo",
+    "suggestedCanonicalId": "P-144_PROMO",
+    "canonicalName": "ミス・オールサンデー【プロモ】《黒》",
+    "modelCode": "P-144",
+    "signature": "promo",
+    "candidateScore": 66,
+    "confidence": 66,
+    "nameScore": 22,
+    "imageScore": null,
+    "imageStats": {
+      "max": null,
+      "median": null,
+      "min": null,
+      "pairCount": 0,
+      "hashedRecords": 0,
+      "totalRecords": 3
+    },
+    "priceStats": {
+      "min": 30,
+      "max": 300,
+      "ratio": 10
+    },
+    "maxPrice": 300,
+    "riskLevel": "high",
+    "warnings": [
+      "同一店舗の複数商品を含む（mercard 2件）",
+      "価格差 約10倍（価格は参考情報）",
+      "店舗間の画像比較データなし"
+    ],
+    "duplicateShops": [
+      {
+        "shopId": "mercard",
+        "count": 2
+      }
+    ],
+    "conditionConflict": false,
+    "records": [
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "p-144@liveactioneditionvol2バロックワクス+promo",
+        "identityKey": "p-144@liveactioneditionvol2バロックワクス+promo",
+        "name": "ミス・オールサンデー【プロモ】《黒》",
+        "modelNo": "Live Action Edition vol.2 バロックワークス版P-144",
+        "tags": [
+          "liveactioneditionvol2バロックワクス",
+          "promo"
+        ],
+        "latestPrice": 300,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20260801_44a3e8.png"
+      },
+      {
+        "shopId": "torecard",
+        "shopName": "トレカード秋葉原",
+        "sourceKey": "p-144@promo+プロモションカドセット2026vol2",
+        "identityKey": "p-144@promo+プロモションカドセット2026vol2",
+        "name": "ミス・オールサンデー 【P】【プロモ】【プロモーションカードセット2026 Vol.2】【黒】【P-144】",
+        "modelNo": "プロモーションカードセット2026Vol.2版P-144",
+        "tags": [
+          "promo",
+          "プロモションカドセット2026vol2"
+        ],
+        "latestPrice": 50,
+        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/P-144_x1.jpg"
+      },
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "p-144@promo+プロモションカドセット2026vol2",
+        "identityKey": "p-144@promo+プロモションカドセット2026vol2",
+        "name": "ミス・オールサンデー【プロモ】《黒》 プロモーションカードセット2026Vol.2版P-144",
+        "modelNo": "プロモーションカードセット2026Vol.2版P-144",
+        "tags": [
+          "promo",
+          "プロモションカドセット2026vol2"
+        ],
+        "latestPrice": 30,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/2026/9.jpg"
+      }
+    ]
+  },
+  {
     "candidateId": "candidate_OP14-105_promo",
     "suggestedCanonicalId": "OP14-105_PROMO",
     "canonicalName": "ゴルゴン三姉妹【プロモ】《黄》",
@@ -9065,88 +9147,6 @@
         "tags": [],
         "latestPrice": 50,
         "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP13-007.png"
-      }
-    ]
-  },
-  {
-    "candidateId": "candidate_P-144_promo",
-    "suggestedCanonicalId": "P-144_PROMO",
-    "canonicalName": "ミス・オールサンデー【プロモ】《黒》",
-    "modelCode": "P-144",
-    "signature": "promo",
-    "candidateScore": 66,
-    "confidence": 66,
-    "nameScore": 22,
-    "imageScore": null,
-    "imageStats": {
-      "max": null,
-      "median": null,
-      "min": null,
-      "pairCount": 0,
-      "hashedRecords": 0,
-      "totalRecords": 3
-    },
-    "priceStats": {
-      "min": 30,
-      "max": 250,
-      "ratio": 8.3
-    },
-    "maxPrice": 250,
-    "riskLevel": "high",
-    "warnings": [
-      "同一店舗の複数商品を含む（mercard 2件）",
-      "価格差 約8.3倍（価格は参考情報）",
-      "店舗間の画像比較データなし"
-    ],
-    "duplicateShops": [
-      {
-        "shopId": "mercard",
-        "count": 2
-      }
-    ],
-    "conditionConflict": false,
-    "records": [
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "p-144@liveactioneditionvol2バロックワクス+promo",
-        "identityKey": "p-144@liveactioneditionvol2バロックワクス+promo",
-        "name": "ミス・オールサンデー【プロモ】《黒》",
-        "modelNo": "Live Action Edition vol.2 バロックワークス版P-144",
-        "tags": [
-          "liveactioneditionvol2バロックワクス",
-          "promo"
-        ],
-        "latestPrice": 250,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20260801_44a3e8.png"
-      },
-      {
-        "shopId": "torecard",
-        "shopName": "トレカード秋葉原",
-        "sourceKey": "p-144@promo+プロモションカドセット2026vol2",
-        "identityKey": "p-144@promo+プロモションカドセット2026vol2",
-        "name": "ミス・オールサンデー 【P】【プロモ】【プロモーションカードセット2026 Vol.2】【黒】【P-144】",
-        "modelNo": "プロモーションカードセット2026Vol.2版P-144",
-        "tags": [
-          "promo",
-          "プロモションカドセット2026vol2"
-        ],
-        "latestPrice": 50,
-        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/P-144_x1.jpg"
-      },
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "p-144@promo+プロモションカドセット2026vol2",
-        "identityKey": "p-144@promo+プロモションカドセット2026vol2",
-        "name": "ミス・オールサンデー【プロモ】《黒》 プロモーションカードセット2026Vol.2版P-144",
-        "modelNo": "プロモーションカードセット2026Vol.2版P-144",
-        "tags": [
-          "promo",
-          "プロモションカドセット2026vol2"
-        ],
-        "latestPrice": 30,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/2026/9.jpg"
       }
     ]
   },
@@ -14928,8 +14928,8 @@
     "canonicalName": "ジュエリー・ボニー【SPパラレル】《緑》",
     "modelCode": "ST02-007",
     "signature": "parallel+sp",
-    "candidateScore": 69,
-    "confidence": 69,
+    "candidateScore": 68,
+    "confidence": 68,
     "nameScore": 24,
     "imageScore": null,
     "imageStats": {
@@ -14941,9 +14941,9 @@
       "totalRecords": 3
     },
     "priceStats": {
-      "min": 8500,
+      "min": 8000,
       "max": 16000,
-      "ratio": 1.9
+      "ratio": 2
     },
     "maxPrice": 16000,
     "riskLevel": "medium",
@@ -14975,22 +14975,6 @@
         "imageUrl": ""
       },
       {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "st02-007@op08+parallel+sp+和柄sp",
-        "identityKey": "st02-007@op08+parallel+sp+和柄sp",
-        "name": "ジュエリー・ボニー【SPパラレル】《緑》",
-        "modelNo": "和柄SPST02-007『OP08』",
-        "tags": [
-          "op08",
-          "parallel",
-          "sp",
-          "和柄sp"
-        ],
-        "latestPrice": 9000,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP08/122.jpg"
-      },
-      {
         "shopId": "torecard",
         "shopName": "トレカード秋葉原",
         "sourceKey": "st02-007@parallel+sp",
@@ -15003,6 +14987,22 @@
         ],
         "latestPrice": 8500,
         "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/ST02-007_p2.jpeg"
+      },
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "st02-007@op08+parallel+sp+和柄sp",
+        "identityKey": "st02-007@op08+parallel+sp+和柄sp",
+        "name": "ジュエリー・ボニー【SPパラレル】《緑》",
+        "modelNo": "和柄SPST02-007『OP08』",
+        "tags": [
+          "op08",
+          "parallel",
+          "sp",
+          "和柄sp"
+        ],
+        "latestPrice": 8000,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP08/122.jpg"
       }
     ]
   },
@@ -15070,7 +15070,7 @@
           "sp",
           "和柄sp"
         ],
-        "latestPrice": 14000,
+        "latestPrice": 13000,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP08/121.jpg"
       },
       {
@@ -16287,8 +16287,8 @@
     "canonicalName": "ゲッコー・モリア【SPパラレル】《青》",
     "modelCode": "ST03-004",
     "signature": "parallel+sp",
-    "candidateScore": 68,
-    "confidence": 68,
+    "candidateScore": 67,
+    "confidence": 67,
     "nameScore": 19,
     "imageScore": null,
     "imageStats": {
@@ -16300,9 +16300,9 @@
       "totalRecords": 3
     },
     "priceStats": {
-      "min": 3000,
+      "min": 2500,
       "max": 5000,
-      "ratio": 1.7
+      "ratio": 2
     },
     "maxPrice": 5000,
     "riskLevel": "medium",
@@ -16334,22 +16334,6 @@
         "imageUrl": ""
       },
       {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "st03-004@op08+parallel+sp+和柄sp",
-        "identityKey": "st03-004@op08+parallel+sp+和柄sp",
-        "name": "ゲッコー・モリア【SPパラレル】《青》",
-        "modelNo": "和柄SPST03-004『OP08』",
-        "tags": [
-          "op08",
-          "parallel",
-          "sp",
-          "和柄sp"
-        ],
-        "latestPrice": 3000,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP08/123.jpg"
-      },
-      {
         "shopId": "torecard",
         "shopName": "トレカード秋葉原",
         "sourceKey": "st03-004@parallel+sp",
@@ -16362,6 +16346,22 @@
         ],
         "latestPrice": 3000,
         "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/ST03-004_p2.jpeg"
+      },
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "st03-004@op08+parallel+sp+和柄sp",
+        "identityKey": "st03-004@op08+parallel+sp+和柄sp",
+        "name": "ゲッコー・モリア【SPパラレル】《青》",
+        "modelNo": "和柄SPST03-004『OP08』",
+        "tags": [
+          "op08",
+          "parallel",
+          "sp",
+          "和柄sp"
+        ],
+        "latestPrice": 2500,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP08/123.jpg"
       }
     ]
   },
@@ -16934,9 +16934,9 @@
       "totalRecords": 3
     },
     "priceStats": {
-      "min": 1300,
+      "min": 1200,
       "max": 3000,
-      "ratio": 2.3
+      "ratio": 2.5
     },
     "maxPrice": 3000,
     "riskLevel": "medium",
@@ -16989,7 +16989,7 @@
         "tags": [
           "leader-parallel"
         ],
-        "latestPrice": 1300,
+        "latestPrice": 1200,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP11/122.png"
       }
     ]
@@ -17516,9 +17516,9 @@
       "totalRecords": 3
     },
     "priceStats": {
-      "min": 300,
+      "min": 400,
       "max": 800,
-      "ratio": 2.7
+      "ratio": 2
     },
     "maxPrice": 800,
     "riskLevel": "medium",
@@ -17559,7 +17559,7 @@
           "promo",
           "テマプロモションパック新四皇"
         ],
-        "latestPrice": 300,
+        "latestPrice": 400,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20250606_3e80e4.png"
       },
       {
@@ -17573,7 +17573,7 @@
           "promo",
           "プロモションパックexvol5"
         ],
-        "latestPrice": 300,
+        "latestPrice": 400,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20260930_93c0b2.jpg"
       }
     ]
@@ -21292,9 +21292,9 @@
       "totalRecords": 2
     },
     "priceStats": {
-      "min": 3000,
+      "min": 3500,
       "max": 4500,
-      "ratio": 1.5
+      "ratio": 1.3
     },
     "maxPrice": 4500,
     "riskLevel": "low",
@@ -21330,7 +21330,7 @@
           "parallel",
           "sp"
         ],
-        "latestPrice": 3000,
+        "latestPrice": 3500,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20231124_e71725.png"
       }
     ]
@@ -24061,8 +24061,8 @@
     "canonicalName": "ゴール・D・ロジャー【プロモ】《紫》",
     "modelCode": "P-107",
     "signature": "promo",
-    "candidateScore": 70,
-    "confidence": 70,
+    "candidateScore": 69,
+    "confidence": 69,
     "nameScore": 31,
     "imageScore": null,
     "imageStats": {
@@ -24075,10 +24075,10 @@
     },
     "priceStats": {
       "min": 300,
-      "max": 800,
-      "ratio": 2.7
+      "max": 900,
+      "ratio": 3
     },
-    "maxPrice": 800,
+    "maxPrice": 900,
     "riskLevel": "low",
     "warnings": [
       "店舗間の画像比較データなし"
@@ -24097,7 +24097,7 @@
           "promo",
           "交流会配布"
         ],
-        "latestPrice": 800,
+        "latestPrice": 900,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20250820_9fc2b7.png"
       },
       {
@@ -24745,9 +24745,9 @@
       "totalRecords": 2
     },
     "priceStats": {
-      "min": 30,
+      "min": 10,
       "max": 300,
-      "ratio": 10
+      "ratio": 30
     },
     "maxPrice": 300,
     "riskLevel": "low",
@@ -24782,7 +24782,7 @@
           "2022年最強ジャンプ9月号",
           "promo"
         ],
-        "latestPrice": 30,
+        "latestPrice": 10,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20220916_9bde7e.png"
       }
     ]
