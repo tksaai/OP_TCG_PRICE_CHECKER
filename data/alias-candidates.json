@@ -1149,7 +1149,7 @@
       {
         "shopId": "mercard",
         "shopName": "メルカード",
-        "sourceKey": "st01-006@promo",
+        "sourceKey": "st01-006@flagship+promo",
         "identityKey": "st01-006@promo",
         "name": "トニートニー・チョッパー【プロモ】《赤》",
         "modelNo": "ST01-006",
@@ -14750,6 +14750,21 @@
       {
         "shopId": "mercard",
         "shopName": "メルカード",
+        "sourceKey": "op01-016@eb05+parallel+sp",
+        "identityKey": "op01-016@eb05+parallel+sp",
+        "name": "ナミ【SPパラレル】《赤》",
+        "modelNo": "SPOP01-016『EB05』",
+        "tags": [
+          "eb05",
+          "parallel",
+          "sp"
+        ],
+        "latestPrice": 18000,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/EB05/69.png"
+      },
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
         "sourceKey": "op01-016@op05+parallel+sp+和柄sp",
         "identityKey": "op01-016@op05+parallel+sp+和柄sp",
         "name": "ナミ【SPパラレル】《赤》",
@@ -14762,21 +14777,6 @@
         ],
         "latestPrice": 18000,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20230909_c53b9c.png"
-      },
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "op01-016@eb05+parallel+sp",
-        "identityKey": "op01-016@eb05+parallel+sp",
-        "name": "ナミ【SPパラレル】《赤》",
-        "modelNo": "SPOP01-016『EB05』",
-        "tags": [
-          "eb05",
-          "parallel",
-          "sp"
-        ],
-        "latestPrice": 17000,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/EB05/69.png"
       },
       {
         "shopId": "mercard",

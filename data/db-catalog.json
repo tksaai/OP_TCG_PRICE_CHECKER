@@ -1,12 +1,12 @@
 {
   "format": "op-tcg-db-catalog",
   "version": 1,
-  "generatedAt": "2026-12-11T05:47:59.023Z",
-  "syncedAt": "2026-12-11T09:07:40.077Z",
+  "generatedAt": "2026-12-11T09:18:33.113Z",
+  "syncedAt": "2026-12-11T23:17:54.536Z",
   "sourceCounts": {
-    "cards": 3315,
+    "cards": 3053,
     "manifestCards": 3315,
-    "provisionalCards": 30
+    "provisionalCards": 15
   },
   "variants": [
     {
@@ -101783,26 +101783,6 @@
       "identityTags": [],
       "provisional": false,
       "provisionalUniqueId": null
-    },
-    {
-      "variantKey": "ST38-015::ST38-015_p1",
-      "cardNumber": "ST38-015",
-      "cardName": "自惚れるなよ 小物が……",
-      "variantId": "ST38-015_p1",
-      "variantType": "alternate-art",
-      "variantIndex": 1,
-      "label": "仮DB: スタートデッキ バロックワークス",
-      "getInfo": "スタートデッキ バロックワークス【ST-38】",
-      "source": "provisional",
-      "sourceUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/info/SR38-015.jpg",
-      "path": "CardsWebP/Provisional/ST38/ST38-015_SR38-015.webp",
-      "fallbackPath": "CardsWebP/Provisional/ST38/ST38-015_SR38-015.webp",
-      "imageHash": null,
-      "identityTags": [
-        "仮dbスタトデッキバロックワクス"
-      ],
-      "provisional": true,
-      "provisionalUniqueId": "ST38-015_SR38-015.jpg"
     },
     {
       "variantKey": "ST38-016::ST38-016",
