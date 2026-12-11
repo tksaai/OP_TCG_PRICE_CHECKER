@@ -1149,7 +1149,7 @@
       {
         "shopId": "mercard",
         "shopName": "メルカード",
-        "sourceKey": "st01-006@flagship+promo",
+        "sourceKey": "st01-006@promo",
         "identityKey": "st01-006@promo",
         "name": "トニートニー・チョッパー【プロモ】《赤》",
         "modelNo": "ST01-006",
@@ -7445,6 +7445,82 @@
         ],
         "latestPrice": 100,
         "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/P-149_x1.jpg"
+      }
+    ]
+  },
+  {
+    "candidateId": "candidate_ST29-001_base",
+    "suggestedCanonicalId": "ST29-001_BASE",
+    "canonicalName": "モンキー・D・ルフィ【L】《黄》",
+    "modelCode": "ST29-001",
+    "signature": "base",
+    "candidateScore": 66,
+    "confidence": 66,
+    "nameScore": 21,
+    "imageScore": null,
+    "imageStats": {
+      "max": null,
+      "median": null,
+      "min": null,
+      "pairCount": 0,
+      "hashedRecords": 0,
+      "totalRecords": 3
+    },
+    "priceStats": {
+      "min": 100,
+      "max": 500,
+      "ratio": 5
+    },
+    "maxPrice": 500,
+    "riskLevel": "high",
+    "warnings": [
+      "同一店舗の複数商品を含む（mercard 2件）",
+      "価格差 約5倍（価格は参考情報）",
+      "店舗間の画像比較データなし"
+    ],
+    "duplicateShops": [
+      {
+        "shopId": "mercard",
+        "count": 2
+      }
+    ],
+    "conditionConflict": false,
+    "records": [
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "st29-001@onepiecemagazinevol2+リダプロモ",
+        "identityKey": "st29-001@onepiecemagazinevol2+リダプロモ",
+        "name": "モンキー・Ｄ・ルフィ【リーダープロモ】《黄》",
+        "modelNo": "ONE PIECE magazine vol.2版ST29-001",
+        "tags": [
+          "onepiecemagazinevol2",
+          "リダプロモ"
+        ],
+        "latestPrice": 500,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20261209_dbf30f.png"
+      },
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "st29-001",
+        "identityKey": "st29-001",
+        "name": "モンキー・D・ルフィ【L】《黄》",
+        "modelNo": "ST29-001",
+        "tags": [],
+        "latestPrice": 150,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/info/ST29-001.jpg"
+      },
+      {
+        "shopId": "torecard",
+        "shopName": "トレカード秋葉原",
+        "sourceKey": "st29-001",
+        "identityKey": "st29-001",
+        "name": "モンキー・Ｄ・ルフィ 【リーダー】【スタートデッキ EGGHEAD】【黄】【ST29-001】",
+        "modelNo": "ST29-001",
+        "tags": [],
+        "latestPrice": 100,
+        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/ST29-001.png"
       }
     ]
   },
