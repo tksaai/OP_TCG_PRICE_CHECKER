@@ -1,8 +1,8 @@
 {
   "format": "op-tcg-db-variant-map",
   "version": 1,
-  "generatedAt": "2026-12-12T09:26:26.215Z",
-  "catalogGeneratedAt": "2026-12-12T02:35:36.027Z",
+  "generatedAt": "2026-12-12T21:58:56.645Z",
+  "catalogGeneratedAt": "2026-12-12T18:20:03.869Z",
   "mappings": {
     "EB01-001::EB01-001": {
       "priceKey": "eb01-001",
@@ -2112,7 +2112,7 @@
       "variantId": "OP01-025_p1"
     },
     "OP01-025::OP01-025_p4": {
-      "priceKey": "op01-025@promo",
+      "priceKey": "op01-025@flagship+promo",
       "method": "image-path",
       "confirmedBy": "image-path",
       "cardNumber": "OP01-025",
@@ -6943,8 +6943,8 @@
     },
     "OP07-101::OP07-101": {
       "priceKey": "op07-101",
-      "method": "normal-variant-tags",
-      "confirmedBy": "variant-tags",
+      "method": "image-path",
+      "confirmedBy": "image-path",
       "cardNumber": "OP07-101",
       "variantId": "OP07-101"
     },
@@ -8609,8 +8609,8 @@
     },
     "OP10-057::OP10-057": {
       "priceKey": "op10-057",
-      "method": "normal-variant-tags",
-      "confirmedBy": "variant-tags",
+      "method": "image-path",
+      "confirmedBy": "image-path",
       "cardNumber": "OP10-057",
       "variantId": "OP10-057"
     },
@@ -9446,6 +9446,13 @@
       "confirmedBy": "image-path",
       "cardNumber": "OP12-006",
       "variantId": "OP12-006_p1"
+    },
+    "OP12-007::OP12-007": {
+      "priceKey": "op12-007",
+      "method": "normal-variant-tags",
+      "confirmedBy": "variant-tags",
+      "cardNumber": "OP12-007",
+      "variantId": "OP12-007"
     },
     "OP12-008::OP12-008": {
       "priceKey": "op12-008",
@@ -15468,7 +15475,7 @@
       "variantId": "ST01-006_p4"
     },
     "ST01-006::ST01-006_p6": {
-      "priceKey": "st01-006@promo",
+      "priceKey": "st01-006@flagship+promo",
       "method": "image-path",
       "confirmedBy": "image-path",
       "cardNumber": "ST01-006",
@@ -15874,7 +15881,7 @@
       "variantId": "ST04-005"
     },
     "ST04-005::ST04-005_p2": {
-      "priceKey": "st04-005@promo",
+      "priceKey": "st04-005@flagship+promo",
       "method": "image-path",
       "confirmedBy": "image-path",
       "cardNumber": "ST04-005",
@@ -16474,6 +16481,13 @@
       "confirmedBy": "image-path",
       "cardNumber": "ST13-008",
       "variantId": "ST13-008_p1"
+    },
+    "ST13-009::ST13-009": {
+      "priceKey": "st13-009",
+      "method": "normal-variant-tags",
+      "confirmedBy": "variant-tags",
+      "cardNumber": "ST13-009",
+      "variantId": "ST13-009"
     },
     "ST13-009::ST13-009_p1": {
       "priceKey": "st13-009@parallel",
