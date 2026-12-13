@@ -571,7 +571,7 @@
           "25周年",
           "promo"
         ],
-        "latestPrice": 700,
+        "latestPrice": 600,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20260429_a07e1a.png"
       },
       {
@@ -1127,15 +1127,15 @@
       "totalRecords": 4
     },
     "priceStats": {
-      "min": 250,
+      "min": 150,
       "max": 30000,
-      "ratio": 120
+      "ratio": 200
     },
     "maxPrice": 30000,
     "riskLevel": "high",
     "warnings": [
       "同一店舗の複数商品を含む（mercard 3件）",
-      "価格差 約120倍（価格は参考情報）",
+      "価格差 約200倍（価格は参考情報）",
       "店舗間の画像比較データなし"
     ],
     "duplicateShops": [
@@ -1149,7 +1149,7 @@
       {
         "shopId": "mercard",
         "shopName": "メルカード",
-        "sourceKey": "st01-006@promo",
+        "sourceKey": "st01-006@flagship+promo",
         "identityKey": "st01-006@promo",
         "name": "トニートニー・チョッパー【プロモ】《赤》",
         "modelNo": "ST01-006",
@@ -1198,7 +1198,7 @@
           "25周年",
           "promo"
         ],
-        "latestPrice": 250,
+        "latestPrice": 150,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20260429_b78930.png"
       }
     ]
@@ -1826,7 +1826,7 @@
           "promo",
           "フレンドタッグ交流会"
         ],
-        "latestPrice": 2000,
+        "latestPrice": 1500,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20260412_3957a0.png"
       },
       {
@@ -1937,7 +1937,7 @@
           "promo",
           "フレンドタッグ交流会"
         ],
-        "latestPrice": 1800,
+        "latestPrice": 1200,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20260412_9f9258.png"
       },
       {
@@ -2037,7 +2037,7 @@
         "tags": [
           "parallel"
         ],
-        "latestPrice": 5000,
+        "latestPrice": 5500,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/EB04/71.png"
       },
       {
@@ -3215,6 +3215,125 @@
     ]
   },
   {
+    "candidateId": "candidate_OP13-001_promo_unopened",
+    "suggestedCanonicalId": "OP13-001_PROMO_UNOPENED",
+    "canonicalName": "モンキー・D・ルフィ【プロモ】《多色》未開封",
+    "modelCode": "OP13-001",
+    "signature": "promo+unopened",
+    "candidateScore": 65,
+    "confidence": 65,
+    "nameScore": 16,
+    "imageScore": null,
+    "imageStats": {
+      "max": null,
+      "median": null,
+      "min": null,
+      "pairCount": 0,
+      "hashedRecords": 0,
+      "totalRecords": 5
+    },
+    "priceStats": {
+      "min": 900,
+      "max": 6000,
+      "ratio": 6.7
+    },
+    "maxPrice": 6000,
+    "riskLevel": "high",
+    "warnings": [
+      "同一店舗の複数商品を含む（mercard 3件、torecard 2件）",
+      "価格差 約6.7倍（価格は参考情報）",
+      "店舗間の画像比較データなし"
+    ],
+    "duplicateShops": [
+      {
+        "shopId": "mercard",
+        "count": 3
+      },
+      {
+        "shopId": "torecard",
+        "count": 2
+      }
+    ],
+    "conditionConflict": false,
+    "records": [
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "op13-001@promo+unopened+グリュヴァン美術館+フランス語表記+海外",
+        "identityKey": "op13-001@promo+unopened+グリュヴァン美術館+フランス語表記+海外",
+        "name": "モンキー・D・ルフィ【プロモ】《多色》未開封 ※フランス語表記",
+        "modelNo": "グリュヴァン美術館版OP13-001【海外版】",
+        "tags": [
+          "promo",
+          "unopened",
+          "グリュヴァン美術館",
+          "フランス語表記",
+          "海外"
+        ],
+        "latestPrice": 6000,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20260705_5eeaae.png"
+      },
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "op13-001@promo+unopened",
+        "identityKey": "op13-001@promo+unopened",
+        "name": "モンキー・D・ルフィ【プロモ】《多色》未開封",
+        "modelNo": "OP13-001",
+        "tags": [
+          "promo",
+          "unopened"
+        ],
+        "latestPrice": 3500,
+        "imageUrl": "https://www.mercardop.jp/data/mercardop/product/20260210_33b613.jpg"
+      },
+      {
+        "shopId": "torecard",
+        "shopName": "トレカード秋葉原",
+        "sourceKey": "op13-001@promo+unopened",
+        "identityKey": "op13-001@promo+unopened",
+        "name": "モンキー・D・ルフィ【プロモ】《多色》未開封",
+        "modelNo": "OP13-001",
+        "tags": [
+          "promo",
+          "unopened"
+        ],
+        "latestPrice": 2500,
+        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP13-001_p3.png"
+      },
+      {
+        "shopId": "torecard",
+        "shopName": "トレカード秋葉原",
+        "sourceKey": "op13-001@promo+unopened+一番くじ",
+        "identityKey": "op13-001@promo+unopened+一番くじ",
+        "name": "モンキー・Ｄ・ルフィ 【未開封】【リーダー】【プロモ】【一番くじ】【赤緑】【OP13-001】",
+        "modelNo": "一番くじ版OP13-001",
+        "tags": [
+          "promo",
+          "unopened",
+          "一番くじ"
+        ],
+        "latestPrice": 1000,
+        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP13-001_p3.png"
+      },
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "op13-001@promo+unopened+一番くじ",
+        "identityKey": "op13-001@promo+unopened+一番くじ",
+        "name": "モンキー・D・ルフィ【プロモ】《多色》未開封",
+        "modelNo": "一番くじ版OP13-001",
+        "tags": [
+          "promo",
+          "unopened",
+          "一番くじ"
+        ],
+        "latestPrice": 900,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20260210_33b613.jpg"
+      }
+    ]
+  },
+  {
     "candidateId": "candidate_ST01-013_promo",
     "suggestedCanonicalId": "ST01-013_PROMO",
     "canonicalName": "ロロノア・ゾロ【プロモ】《赤》",
@@ -3425,125 +3544,6 @@
     ]
   },
   {
-    "candidateId": "candidate_OP13-001_promo_unopened",
-    "suggestedCanonicalId": "OP13-001_PROMO_UNOPENED",
-    "canonicalName": "モンキー・D・ルフィ【プロモ】《多色》未開封",
-    "modelCode": "OP13-001",
-    "signature": "promo+unopened",
-    "candidateScore": 65,
-    "confidence": 65,
-    "nameScore": 16,
-    "imageScore": null,
-    "imageStats": {
-      "max": null,
-      "median": null,
-      "min": null,
-      "pairCount": 0,
-      "hashedRecords": 0,
-      "totalRecords": 5
-    },
-    "priceStats": {
-      "min": 900,
-      "max": 5000,
-      "ratio": 5.6
-    },
-    "maxPrice": 5000,
-    "riskLevel": "high",
-    "warnings": [
-      "同一店舗の複数商品を含む（mercard 3件、torecard 2件）",
-      "価格差 約5.6倍（価格は参考情報）",
-      "店舗間の画像比較データなし"
-    ],
-    "duplicateShops": [
-      {
-        "shopId": "mercard",
-        "count": 3
-      },
-      {
-        "shopId": "torecard",
-        "count": 2
-      }
-    ],
-    "conditionConflict": false,
-    "records": [
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "op13-001@promo+unopened+グリュヴァン美術館+フランス語表記+海外",
-        "identityKey": "op13-001@promo+unopened+グリュヴァン美術館+フランス語表記+海外",
-        "name": "モンキー・D・ルフィ【プロモ】《多色》未開封 ※フランス語表記",
-        "modelNo": "グリュヴァン美術館版OP13-001【海外版】",
-        "tags": [
-          "promo",
-          "unopened",
-          "グリュヴァン美術館",
-          "フランス語表記",
-          "海外"
-        ],
-        "latestPrice": 5000,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20260705_5eeaae.png"
-      },
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "op13-001@promo+unopened",
-        "identityKey": "op13-001@promo+unopened",
-        "name": "モンキー・D・ルフィ【プロモ】《多色》未開封",
-        "modelNo": "OP13-001",
-        "tags": [
-          "promo",
-          "unopened"
-        ],
-        "latestPrice": 3500,
-        "imageUrl": "https://www.mercardop.jp/data/mercardop/product/20260210_33b613.jpg"
-      },
-      {
-        "shopId": "torecard",
-        "shopName": "トレカード秋葉原",
-        "sourceKey": "op13-001@promo+unopened",
-        "identityKey": "op13-001@promo+unopened",
-        "name": "モンキー・D・ルフィ【プロモ】《多色》未開封",
-        "modelNo": "OP13-001",
-        "tags": [
-          "promo",
-          "unopened"
-        ],
-        "latestPrice": 2500,
-        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP13-001_p3.png"
-      },
-      {
-        "shopId": "torecard",
-        "shopName": "トレカード秋葉原",
-        "sourceKey": "op13-001@promo+unopened+一番くじ",
-        "identityKey": "op13-001@promo+unopened+一番くじ",
-        "name": "モンキー・Ｄ・ルフィ 【未開封】【リーダー】【プロモ】【一番くじ】【赤緑】【OP13-001】",
-        "modelNo": "一番くじ版OP13-001",
-        "tags": [
-          "promo",
-          "unopened",
-          "一番くじ"
-        ],
-        "latestPrice": 1000,
-        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP13-001_p3.png"
-      },
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "op13-001@promo+unopened+一番くじ",
-        "identityKey": "op13-001@promo+unopened+一番くじ",
-        "name": "モンキー・D・ルフィ【プロモ】《多色》未開封",
-        "modelNo": "一番くじ版OP13-001",
-        "tags": [
-          "promo",
-          "unopened",
-          "一番くじ"
-        ],
-        "latestPrice": 900,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20260210_33b613.jpg"
-      }
-    ]
-  },
-  {
     "candidateId": "candidate_OP12-056_parallel",
     "suggestedCanonicalId": "OP12-056_PARALLEL",
     "canonicalName": "モンキー・Ｄ・ガープ【パラレル】《青》",
@@ -3661,15 +3661,15 @@
       "totalRecords": 5
     },
     "priceStats": {
-      "min": 200,
+      "min": 150,
       "max": 5000,
-      "ratio": 25
+      "ratio": 33.3
     },
     "maxPrice": 5000,
     "riskLevel": "high",
     "warnings": [
       "同一店舗の複数商品を含む（torecard 2件、mercard 3件）",
-      "価格差 約25倍（価格は参考情報）",
+      "価格差 約33.3倍（価格は参考情報）",
       "店舗間の画像比較データなし"
     ],
     "duplicateShops": [
@@ -3749,7 +3749,7 @@
           "25周年",
           "promo"
         ],
-        "latestPrice": 200,
+        "latestPrice": 150,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20260429_91a4f6.png"
       }
     ]
@@ -10858,7 +10858,7 @@
         "tags": [
           "st26"
         ],
-        "latestPrice": 50,
+        "latestPrice": 100,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20250530_0c11cf.png"
       },
       {
@@ -14536,9 +14536,9 @@
       "totalRecords": 4
     },
     "priceStats": {
-      "min": 10000,
+      "min": 11000,
       "max": 25000,
-      "ratio": 2.5
+      "ratio": 2.3
     },
     "maxPrice": 25000,
     "riskLevel": "medium",
@@ -14608,7 +14608,7 @@
           "onepiecemagazine",
           "promo"
         ],
-        "latestPrice": 10000,
+        "latestPrice": 11000,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20250907_1bfd0d.png"
       }
     ]
@@ -14651,6 +14651,21 @@
     "conditionConflict": false,
     "records": [
       {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "st01-001@unopened+レカフィグ+金箔押し",
+        "identityKey": "st01-001@unopened+レカフィグ+金箔押し",
+        "name": "モンキー・D・ルフィ【L】《赤》未開封",
+        "modelNo": "金箔押し版ST01-001※レカフィグ",
+        "tags": [
+          "unopened",
+          "レカフィグ",
+          "金箔押し"
+        ],
+        "latestPrice": 20000,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20230717_60640a.jpg"
+      },
+      {
         "shopId": "torecard",
         "shopName": "トレカード秋葉原",
         "sourceKey": "st01-001@unopened+レカフィグ",
@@ -14663,21 +14678,6 @@
         ],
         "latestPrice": 20000,
         "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/ST01-001_p4.jpeg"
-      },
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "st01-001@unopened+レカフィグ+金箔押し",
-        "identityKey": "st01-001@unopened+レカフィグ+金箔押し",
-        "name": "モンキー・D・ルフィ【L】《赤》未開封",
-        "modelNo": "金箔押し版ST01-001※レカフィグ",
-        "tags": [
-          "unopened",
-          "レカフィグ",
-          "金箔押し"
-        ],
-        "latestPrice": 18000,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20230717_60640a.jpg"
       },
       {
         "shopId": "mercard",
@@ -15386,10 +15386,10 @@
     },
     "priceStats": {
       "min": 7000,
-      "max": 12000,
-      "ratio": 1.7
+      "max": 13000,
+      "ratio": 1.9
     },
-    "maxPrice": 12000,
+    "maxPrice": 13000,
     "riskLevel": "medium",
     "warnings": [
       "同一店舗の複数商品を含む（mercard 2件、torecard 2件）",
@@ -15419,7 +15419,7 @@
           "promo",
           "始めようキャンペン"
         ],
-        "latestPrice": 12000,
+        "latestPrice": 13000,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20250114_31dc56.png"
       },
       {
@@ -18490,9 +18490,9 @@
       "totalRecords": 2
     },
     "priceStats": {
-      "min": 850000,
+      "min": 900000,
       "max": 1200000,
-      "ratio": 1.4
+      "ratio": 1.3
     },
     "maxPrice": 1200000,
     "riskLevel": "low",
@@ -18531,7 +18531,7 @@
           "sp",
           "三周年"
         ],
-        "latestPrice": 850000,
+        "latestPrice": 900000,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP11/127.png"
       }
     ]
@@ -18555,9 +18555,9 @@
       "totalRecords": 2
     },
     "priceStats": {
-      "min": 1000000,
+      "min": 1100000,
       "max": 1100000,
-      "ratio": 1.1
+      "ratio": 1
     },
     "maxPrice": 1100000,
     "riskLevel": "low",
@@ -18567,6 +18567,21 @@
     "duplicateShops": [],
     "conditionConflict": false,
     "records": [
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "eb04-061@comic+op17+海賊団",
+        "identityKey": "eb04-061@comic+op17+海賊団",
+        "name": "モンキー・D・ルフィ【海賊団スーパーパラレル】《黄》",
+        "modelNo": "海賊団スーパーパラレル版EB04-061『OP17』",
+        "tags": [
+          "comic",
+          "op17",
+          "海賊団"
+        ],
+        "latestPrice": 1100000,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP17/120.png"
+      },
       {
         "shopId": "torecard",
         "shopName": "トレカード秋葉原",
@@ -18580,21 +18595,6 @@
         ],
         "latestPrice": 1100000,
         "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/EB04-061_p3.png"
-      },
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "eb04-061@comic+op17+海賊団",
-        "identityKey": "eb04-061@comic+op17+海賊団",
-        "name": "モンキー・D・ルフィ【海賊団スーパーパラレル】《黄》",
-        "modelNo": "海賊団スーパーパラレル版EB04-061『OP17』",
-        "tags": [
-          "comic",
-          "op17",
-          "海賊団"
-        ],
-        "latestPrice": 1000000,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP17/120.png"
       }
     ]
   },
@@ -18604,8 +18604,8 @@
     "canonicalName": "モンキー・D・ルフィ『銀』【三周年SPパラレル】《紫》",
     "modelCode": "OP05-119",
     "signature": "parallel+silver+sp",
-    "candidateScore": 70,
-    "confidence": 70,
+    "candidateScore": 69,
+    "confidence": 69,
     "nameScore": 18,
     "imageScore": null,
     "imageStats": {
@@ -18618,10 +18618,10 @@
     },
     "priceStats": {
       "min": 500000,
-      "max": 500000,
-      "ratio": 1
+      "max": 550000,
+      "ratio": 1.1
     },
-    "maxPrice": 500000,
+    "maxPrice": 550000,
     "riskLevel": "low",
     "warnings": [
       "店舗間の画像比較データなし"
@@ -18643,7 +18643,7 @@
           "sp",
           "三周年"
         ],
-        "latestPrice": 500000,
+        "latestPrice": 550000,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP11/128.png"
       },
       {
@@ -21681,9 +21681,9 @@
       "totalRecords": 2
     },
     "priceStats": {
-      "min": 2000,
+      "min": 2500,
       "max": 4000,
-      "ratio": 2
+      "ratio": 1.6
     },
     "maxPrice": 4000,
     "riskLevel": "low",
@@ -21719,7 +21719,7 @@
           "parallel",
           "sp"
         ],
-        "latestPrice": 2000,
+        "latestPrice": 2500,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/EB04/65.png"
       }
     ]
@@ -24137,8 +24137,8 @@
     "canonicalName": "ゴール・D・ロジャー【プロモ】《紫》",
     "modelCode": "P-107",
     "signature": "promo",
-    "candidateScore": 69,
-    "confidence": 69,
+    "candidateScore": 70,
+    "confidence": 70,
     "nameScore": 31,
     "imageScore": null,
     "imageStats": {
@@ -24151,10 +24151,10 @@
     },
     "priceStats": {
       "min": 300,
-      "max": 900,
-      "ratio": 3
+      "max": 800,
+      "ratio": 2.7
     },
-    "maxPrice": 900,
+    "maxPrice": 800,
     "riskLevel": "low",
     "warnings": [
       "店舗間の画像比較データなし"
@@ -24173,7 +24173,7 @@
           "promo",
           "交流会配布"
         ],
-        "latestPrice": 900,
+        "latestPrice": 800,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20250820_9fc2b7.png"
       },
       {
@@ -25358,63 +25358,6 @@
     ]
   },
   {
-    "candidateId": "candidate_ST18-004_base",
-    "suggestedCanonicalId": "ST18-004_BASE",
-    "canonicalName": "ゾロ十郎【SR】《紫》",
-    "modelCode": "ST18-004",
-    "signature": "base",
-    "candidateScore": 65,
-    "confidence": 65,
-    "nameScore": 18,
-    "imageScore": null,
-    "imageStats": {
-      "max": null,
-      "median": null,
-      "min": null,
-      "pairCount": 0,
-      "hashedRecords": 0,
-      "totalRecords": 2
-    },
-    "priceStats": {
-      "min": 10,
-      "max": 150,
-      "ratio": 15
-    },
-    "maxPrice": 150,
-    "riskLevel": "low",
-    "warnings": [
-      "店舗間の画像比較データなし"
-    ],
-    "duplicateShops": [],
-    "conditionConflict": false,
-    "records": [
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "st18-004",
-        "identityKey": "st18-004",
-        "name": "ゾロ十郎【SR】《紫》",
-        "modelNo": "ST18-004",
-        "tags": [],
-        "latestPrice": 150,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/ST18/5.jpg"
-      },
-      {
-        "shopId": "torecard",
-        "shopName": "トレカード秋葉原",
-        "sourceKey": "st18-004@ルフィ",
-        "identityKey": "st18-004@ルフィ",
-        "name": "ゾロ十郎【SR】【スタートデッキ 紫 モンキー・D・ルフィ】【紫】【ST18-004】",
-        "modelNo": "ST18-004",
-        "tags": [
-          "ルフィ"
-        ],
-        "latestPrice": 10,
-        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/ST18-004.jpeg"
-      }
-    ]
-  },
-  {
     "candidateId": "candidate_OP05-073_foil",
     "suggestedCanonicalId": "OP05-073_FOIL",
     "canonicalName": "ミス・ダブルフィンガー(ザラ)【海賊旗ホイル】《紫》",
@@ -25837,6 +25780,63 @@
         ],
         "latestPrice": 10,
         "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/ST08-001.jpeg"
+      }
+    ]
+  },
+  {
+    "candidateId": "candidate_ST18-004_base",
+    "suggestedCanonicalId": "ST18-004_BASE",
+    "canonicalName": "ゾロ十郎【SR】《紫》",
+    "modelCode": "ST18-004",
+    "signature": "base",
+    "candidateScore": 65,
+    "confidence": 65,
+    "nameScore": 18,
+    "imageScore": null,
+    "imageStats": {
+      "max": null,
+      "median": null,
+      "min": null,
+      "pairCount": 0,
+      "hashedRecords": 0,
+      "totalRecords": 2
+    },
+    "priceStats": {
+      "min": 10,
+      "max": 100,
+      "ratio": 10
+    },
+    "maxPrice": 100,
+    "riskLevel": "low",
+    "warnings": [
+      "店舗間の画像比較データなし"
+    ],
+    "duplicateShops": [],
+    "conditionConflict": false,
+    "records": [
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "st18-004",
+        "identityKey": "st18-004",
+        "name": "ゾロ十郎【SR】《紫》",
+        "modelNo": "ST18-004",
+        "tags": [],
+        "latestPrice": 100,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/ST18/5.jpg"
+      },
+      {
+        "shopId": "torecard",
+        "shopName": "トレカード秋葉原",
+        "sourceKey": "st18-004@ルフィ",
+        "identityKey": "st18-004@ルフィ",
+        "name": "ゾロ十郎【SR】【スタートデッキ 紫 モンキー・D・ルフィ】【紫】【ST18-004】",
+        "modelNo": "ST18-004",
+        "tags": [
+          "ルフィ"
+        ],
+        "latestPrice": 10,
+        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/ST18-004.jpeg"
       }
     ]
   },
