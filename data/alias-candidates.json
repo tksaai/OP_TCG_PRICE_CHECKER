@@ -1020,7 +1020,7 @@
         "name": "モンキー・D・ルフィ【L】《赤》 ST21-001",
         "modelNo": "ST21-001",
         "tags": [],
-        "latestPrice": 200,
+        "latestPrice": 150,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/ST21/1.png"
       },
       {
@@ -2019,15 +2019,15 @@
       "totalRecords": 5
     },
     "priceStats": {
-      "min": 800,
+      "min": 600,
       "max": 18000,
-      "ratio": 22.5
+      "ratio": 30
     },
     "maxPrice": 18000,
     "riskLevel": "high",
     "warnings": [
       "同一店舗の複数商品を含む（mercard 3件、torecard 2件）",
-      "価格差 約22.5倍（価格は参考情報）"
+      "価格差 約30倍（価格は参考情報）"
     ],
     "duplicateShops": [
       {
@@ -2106,7 +2106,7 @@
           "promo",
           "プレミアムカドコレクション6assortvol1"
         ],
-        "latestPrice": 800,
+        "latestPrice": 600,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20251201_684acf.jpg"
       }
     ]
@@ -3233,9 +3233,9 @@
     "canonicalName": "ニコ・ロビン【プロモ】《緑》 交流会配布版ノーマル仕様P-111",
     "modelCode": "P-111",
     "signature": "promo",
-    "candidateScore": 64,
-    "confidence": 64,
-    "nameScore": 16,
+    "candidateScore": 63,
+    "confidence": 63,
+    "nameScore": 14,
     "imageScore": null,
     "imageStats": {
       "max": null,
@@ -3270,7 +3270,7 @@
         "shopName": "メルカード",
         "sourceKey": "p-111@promo+オフィシャルプレイマットナミロビン",
         "identityKey": "p-111@promo+オフィシャルプレイマットナミロビン",
-        "name": "ニコ・ロビン【プロモ】《緑》 オフィシャルプレイマット -ナミ&#038;ロビン-版P-111",
+        "name": "ニコ・ロビン【プロモ】《緑》 オフィシャルプレイマット -ナミ＆ロビン-版P-111",
         "modelNo": "オフィシャルプレイマット -ナミ&#038;ロビン-版P-111",
         "tags": [
           "promo",
@@ -5625,6 +5625,118 @@
     ]
   },
   {
+    "candidateId": "candidate_OP12-112_promo",
+    "suggestedCanonicalId": "OP12-112_PROMO",
+    "canonicalName": "ベビー5【プロモ】《黄》",
+    "modelCode": "OP12-112",
+    "signature": "promo",
+    "candidateScore": 63,
+    "confidence": 63,
+    "nameScore": 13,
+    "imageScore": null,
+    "imageStats": {
+      "max": null,
+      "median": null,
+      "min": null,
+      "pairCount": 0,
+      "hashedRecords": 0,
+      "totalRecords": 5
+    },
+    "priceStats": {
+      "min": 100,
+      "max": 1700,
+      "ratio": 17
+    },
+    "maxPrice": 1700,
+    "riskLevel": "high",
+    "warnings": [
+      "同一店舗の複数商品を含む（mercard 3件、torecard 2件）",
+      "価格差 約17倍（価格は参考情報）",
+      "店舗間の画像比較データなし"
+    ],
+    "duplicateShops": [
+      {
+        "shopId": "mercard",
+        "count": 3
+      },
+      {
+        "shopId": "torecard",
+        "count": 2
+      }
+    ],
+    "conditionConflict": false,
+    "records": [
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "op12-112@promo+ベストセレクションvol5",
+        "identityKey": "op12-112@promo+ベストセレクションvol5",
+        "name": "ベビー5【プロモ】《黄》 ベストセレクションvol.5OP12-112",
+        "modelNo": "ベストセレクションvol.5OP12-112",
+        "tags": [
+          "promo",
+          "ベストセレクションvol5"
+        ],
+        "latestPrice": 1700,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20250913_27e396.jpg"
+      },
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "op12-112@promo",
+        "identityKey": "op12-112@promo",
+        "name": "ベビー5【プロモ】《黄》",
+        "modelNo": "OP12-112",
+        "tags": [
+          "promo"
+        ],
+        "latestPrice": 500,
+        "imageUrl": "https://www.mercardop.jp/data/mercardop/product/20250901_690857.png"
+      },
+      {
+        "shopId": "torecard",
+        "shopName": "トレカード秋葉原",
+        "sourceKey": "op12-112@promo",
+        "identityKey": "op12-112@promo",
+        "name": "ベビー5【プロモ】《黄》",
+        "modelNo": "OP12-112",
+        "tags": [
+          "promo"
+        ],
+        "latestPrice": 400,
+        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP12-112_p1.png"
+      },
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "op12-112@promo+スタンダドバトル",
+        "identityKey": "op12-112@promo+スタンダドバトル",
+        "name": "ベビー5【プロモ】《黄》 スタンダードバトル版OP12-112",
+        "modelNo": "スタンダードバトル版OP12-112",
+        "tags": [
+          "promo",
+          "スタンダドバトル"
+        ],
+        "latestPrice": 250,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20250901_690857.png"
+      },
+      {
+        "shopId": "torecard",
+        "shopName": "トレカード秋葉原",
+        "sourceKey": "op12-112@promo+スタンダドバトル",
+        "identityKey": "op12-112@promo+スタンダドバトル",
+        "name": "ベビー５ 【R】【プロモ】【スタンダードバトル】【黄】【OP12-112】",
+        "modelNo": "スタンダードバトル版OP12-112",
+        "tags": [
+          "promo",
+          "スタンダドバトル"
+        ],
+        "latestPrice": 100,
+        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP12-112_p1.png"
+      }
+    ]
+  },
+  {
     "candidateId": "candidate_OP13-100_leader-parallel",
     "suggestedCanonicalId": "OP13-100_LEADER-PARALLEL",
     "canonicalName": "ジュエリー・ボニー【リーダーパラレル】《黄》 OP13-100",
@@ -6048,118 +6160,6 @@
         ],
         "latestPrice": 10,
         "imageUrl": ""
-      }
-    ]
-  },
-  {
-    "candidateId": "candidate_OP12-112_promo",
-    "suggestedCanonicalId": "OP12-112_PROMO",
-    "canonicalName": "ベビー5【プロモ】《黄》",
-    "modelCode": "OP12-112",
-    "signature": "promo",
-    "candidateScore": 63,
-    "confidence": 63,
-    "nameScore": 13,
-    "imageScore": null,
-    "imageStats": {
-      "max": null,
-      "median": null,
-      "min": null,
-      "pairCount": 0,
-      "hashedRecords": 0,
-      "totalRecords": 5
-    },
-    "priceStats": {
-      "min": 100,
-      "max": 1500,
-      "ratio": 15
-    },
-    "maxPrice": 1500,
-    "riskLevel": "high",
-    "warnings": [
-      "同一店舗の複数商品を含む（mercard 3件、torecard 2件）",
-      "価格差 約15倍（価格は参考情報）",
-      "店舗間の画像比較データなし"
-    ],
-    "duplicateShops": [
-      {
-        "shopId": "mercard",
-        "count": 3
-      },
-      {
-        "shopId": "torecard",
-        "count": 2
-      }
-    ],
-    "conditionConflict": false,
-    "records": [
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "op12-112@promo+ベストセレクションvol5",
-        "identityKey": "op12-112@promo+ベストセレクションvol5",
-        "name": "ベビー5【プロモ】《黄》 ベストセレクションvol.5OP12-112",
-        "modelNo": "ベストセレクションvol.5OP12-112",
-        "tags": [
-          "promo",
-          "ベストセレクションvol5"
-        ],
-        "latestPrice": 1500,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20250913_27e396.jpg"
-      },
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "op12-112@promo",
-        "identityKey": "op12-112@promo",
-        "name": "ベビー5【プロモ】《黄》",
-        "modelNo": "OP12-112",
-        "tags": [
-          "promo"
-        ],
-        "latestPrice": 500,
-        "imageUrl": "https://www.mercardop.jp/data/mercardop/product/20250901_690857.png"
-      },
-      {
-        "shopId": "torecard",
-        "shopName": "トレカード秋葉原",
-        "sourceKey": "op12-112@promo",
-        "identityKey": "op12-112@promo",
-        "name": "ベビー5【プロモ】《黄》",
-        "modelNo": "OP12-112",
-        "tags": [
-          "promo"
-        ],
-        "latestPrice": 400,
-        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP12-112_p1.png"
-      },
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "op12-112@promo+スタンダドバトル",
-        "identityKey": "op12-112@promo+スタンダドバトル",
-        "name": "ベビー5【プロモ】《黄》 スタンダードバトル版OP12-112",
-        "modelNo": "スタンダードバトル版OP12-112",
-        "tags": [
-          "promo",
-          "スタンダドバトル"
-        ],
-        "latestPrice": 250,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20250901_690857.png"
-      },
-      {
-        "shopId": "torecard",
-        "shopName": "トレカード秋葉原",
-        "sourceKey": "op12-112@promo+スタンダドバトル",
-        "identityKey": "op12-112@promo+スタンダドバトル",
-        "name": "ベビー５ 【R】【プロモ】【スタンダードバトル】【黄】【OP12-112】",
-        "modelNo": "スタンダードバトル版OP12-112",
-        "tags": [
-          "promo",
-          "スタンダドバトル"
-        ],
-        "latestPrice": 100,
-        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP12-112_p1.png"
       }
     ]
   },
@@ -7229,14 +7229,14 @@
     ]
   },
   {
-    "candidateId": "candidate_P-093_promo",
-    "suggestedCanonicalId": "P-093_PROMO",
-    "canonicalName": "トラファルガー・ロー【プロモ】《紫》 交流会配布版P-093",
-    "modelCode": "P-093",
+    "candidateId": "candidate_ST04-003_promo",
+    "suggestedCanonicalId": "ST04-003_PROMO",
+    "canonicalName": "カイドウ【プロモ】《紫》",
+    "modelCode": "ST04-003",
     "signature": "promo",
-    "candidateScore": 65,
-    "confidence": 65,
-    "nameScore": 17,
+    "candidateScore": 63,
+    "confidence": 63,
+    "nameScore": 13,
     "imageScore": null,
     "imageStats": {
       "max": null,
@@ -7244,23 +7244,27 @@
       "min": null,
       "pairCount": 0,
       "hashedRecords": 0,
-      "totalRecords": 3
+      "totalRecords": 5
     },
     "priceStats": {
-      "min": 100,
-      "max": 700,
-      "ratio": 7
+      "min": 10,
+      "max": 800,
+      "ratio": 80
     },
-    "maxPrice": 700,
+    "maxPrice": 800,
     "riskLevel": "high",
     "warnings": [
-      "同一店舗の複数商品を含む（mercard 2件）",
-      "価格差 約7倍（価格は参考情報）",
+      "同一店舗の複数商品を含む（mercard 3件、torecard 2件）",
+      "価格差 約80倍（価格は参考情報）",
       "店舗間の画像比較データなし"
     ],
     "duplicateShops": [
       {
         "shopId": "mercard",
+        "count": 3
+      },
+      {
+        "shopId": "torecard",
         "count": 2
       }
     ],
@@ -7269,44 +7273,70 @@
       {
         "shopId": "mercard",
         "shopName": "メルカード",
-        "sourceKey": "p-093@promo+プロモションパックexvol5",
-        "identityKey": "p-093@promo+プロモションパックexvol5",
-        "name": "トラファルガー・ロー【プロモ】《紫》 プロモーションパックEXVol.5P-093",
-        "modelNo": "プロモーションパックEXVol.5P-093",
+        "sourceKey": "st04-003@promo+プロモションパックexvol2",
+        "identityKey": "st04-003@promo+プロモションパックexvol2",
+        "name": "カイドウ【プロモ】《紫》 プロモーションパックEXVol.2 ST04-003",
+        "modelNo": "プロモーションパックEX Vol.2 ST04-003",
         "tags": [
           "promo",
-          "プロモションパックexvol5"
+          "プロモションパックexvol2"
         ],
-        "latestPrice": 700,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20260930_706a6c.jpg"
+        "latestPrice": 800,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20250419_886a19.png"
       },
       {
         "shopId": "mercard",
         "shopName": "メルカード",
-        "sourceKey": "p-093@promo+交流会配布",
-        "identityKey": "p-093@promo+交流会配布",
-        "name": "トラファルガー・ロー【プロモ】《紫》 交流会配布版P-093",
-        "modelNo": "交流会配布版P-093",
+        "sourceKey": "st04-003@promo",
+        "identityKey": "st04-003@promo",
+        "name": "カイドウ【プロモ】《紫》",
+        "modelNo": "ST04-003",
+        "tags": [
+          "promo"
+        ],
+        "latestPrice": 250,
+        "imageUrl": "https://www.mercardop.jp/data/mercardop/product/20231001_c19c1c.jpg"
+      },
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "st04-003@promo+スタンダドバトル",
+        "identityKey": "st04-003@promo+スタンダドバトル",
+        "name": "カイドウ【プロモ】《紫》 スタンダードバトル版ST04-003",
+        "modelNo": "スタンダードバトル版ST04-003",
         "tags": [
           "promo",
-          "交流会配布"
+          "スタンダドバトル"
         ],
-        "latestPrice": 400,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20250502_8f0c96.png"
+        "latestPrice": 50,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20231001_c19c1c.jpg"
       },
       {
         "shopId": "torecard",
         "shopName": "トレカード秋葉原",
-        "sourceKey": "p-093@promo+交流会",
-        "identityKey": "p-093@promo+交流会",
-        "name": "トラファルガー・ロー 【P】【プロモ】【交流会】【紫】【P-093】",
-        "modelNo": "P-093",
+        "sourceKey": "st04-003@promo",
+        "identityKey": "st04-003@promo",
+        "name": "カイドウ【プロモ】《紫》",
+        "modelNo": "ST04-003",
+        "tags": [
+          "promo"
+        ],
+        "latestPrice": 10,
+        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/ST04-003_p3.jpeg"
+      },
+      {
+        "shopId": "torecard",
+        "shopName": "トレカード秋葉原",
+        "sourceKey": "st04-003@promo+スタンダドバトル",
+        "identityKey": "st04-003@promo+スタンダドバトル",
+        "name": "カイドウ 【SR】【プロモ】【スタンダードバトル】【紫】【ST04-003】",
+        "modelNo": "スタンダードバトル版ST04-003",
         "tags": [
           "promo",
-          "交流会"
+          "スタンダドバトル"
         ],
-        "latestPrice": 100,
-        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/P-093.png"
+        "latestPrice": 10,
+        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/ST04-003_p3.jpeg"
       }
     ]
   },
@@ -7596,7 +7626,7 @@
           "ジェム",
           "プロモションカドセット2026vol2"
         ],
-        "latestPrice": 400,
+        "latestPrice": 500,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/2026/14.jpg"
       },
       {
@@ -7778,6 +7808,88 @@
         ],
         "latestPrice": 10,
         "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP06-047_p1.jpeg"
+      }
+    ]
+  },
+  {
+    "candidateId": "candidate_P-093_promo",
+    "suggestedCanonicalId": "P-093_PROMO",
+    "canonicalName": "トラファルガー・ロー【プロモ】《紫》 交流会配布版P-093",
+    "modelCode": "P-093",
+    "signature": "promo",
+    "candidateScore": 65,
+    "confidence": 65,
+    "nameScore": 17,
+    "imageScore": null,
+    "imageStats": {
+      "max": null,
+      "median": null,
+      "min": null,
+      "pairCount": 0,
+      "hashedRecords": 0,
+      "totalRecords": 3
+    },
+    "priceStats": {
+      "min": 100,
+      "max": 600,
+      "ratio": 6
+    },
+    "maxPrice": 600,
+    "riskLevel": "high",
+    "warnings": [
+      "同一店舗の複数商品を含む（mercard 2件）",
+      "価格差 約6倍（価格は参考情報）",
+      "店舗間の画像比較データなし"
+    ],
+    "duplicateShops": [
+      {
+        "shopId": "mercard",
+        "count": 2
+      }
+    ],
+    "conditionConflict": false,
+    "records": [
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "p-093@promo+プロモションパックexvol5",
+        "identityKey": "p-093@promo+プロモションパックexvol5",
+        "name": "トラファルガー・ロー【プロモ】《紫》 プロモーションパックEXVol.5P-093",
+        "modelNo": "プロモーションパックEXVol.5P-093",
+        "tags": [
+          "promo",
+          "プロモションパックexvol5"
+        ],
+        "latestPrice": 600,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20260930_706a6c.jpg"
+      },
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "p-093@promo+交流会配布",
+        "identityKey": "p-093@promo+交流会配布",
+        "name": "トラファルガー・ロー【プロモ】《紫》 交流会配布版P-093",
+        "modelNo": "交流会配布版P-093",
+        "tags": [
+          "promo",
+          "交流会配布"
+        ],
+        "latestPrice": 400,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20250502_8f0c96.png"
+      },
+      {
+        "shopId": "torecard",
+        "shopName": "トレカード秋葉原",
+        "sourceKey": "p-093@promo+交流会",
+        "identityKey": "p-093@promo+交流会",
+        "name": "トラファルガー・ロー 【P】【プロモ】【交流会】【紫】【P-093】",
+        "modelNo": "P-093",
+        "tags": [
+          "promo",
+          "交流会"
+        ],
+        "latestPrice": 100,
+        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/P-093.png"
       }
     ]
   },
@@ -8128,118 +8240,6 @@
         ],
         "latestPrice": 10,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20220916_6016b1.png"
-      }
-    ]
-  },
-  {
-    "candidateId": "candidate_ST04-003_promo",
-    "suggestedCanonicalId": "ST04-003_PROMO",
-    "canonicalName": "カイドウ【プロモ】《紫》",
-    "modelCode": "ST04-003",
-    "signature": "promo",
-    "candidateScore": 63,
-    "confidence": 63,
-    "nameScore": 13,
-    "imageScore": null,
-    "imageStats": {
-      "max": null,
-      "median": null,
-      "min": null,
-      "pairCount": 0,
-      "hashedRecords": 0,
-      "totalRecords": 5
-    },
-    "priceStats": {
-      "min": 10,
-      "max": 500,
-      "ratio": 50
-    },
-    "maxPrice": 500,
-    "riskLevel": "high",
-    "warnings": [
-      "同一店舗の複数商品を含む（mercard 3件、torecard 2件）",
-      "価格差 約50倍（価格は参考情報）",
-      "店舗間の画像比較データなし"
-    ],
-    "duplicateShops": [
-      {
-        "shopId": "mercard",
-        "count": 3
-      },
-      {
-        "shopId": "torecard",
-        "count": 2
-      }
-    ],
-    "conditionConflict": false,
-    "records": [
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "st04-003@promo+プロモションパックexvol2",
-        "identityKey": "st04-003@promo+プロモションパックexvol2",
-        "name": "カイドウ【プロモ】《紫》 プロモーションパックEXVol.2 ST04-003",
-        "modelNo": "プロモーションパックEX Vol.2 ST04-003",
-        "tags": [
-          "promo",
-          "プロモションパックexvol2"
-        ],
-        "latestPrice": 500,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20250419_886a19.png"
-      },
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "st04-003@promo",
-        "identityKey": "st04-003@promo",
-        "name": "カイドウ【プロモ】《紫》",
-        "modelNo": "ST04-003",
-        "tags": [
-          "promo"
-        ],
-        "latestPrice": 250,
-        "imageUrl": "https://www.mercardop.jp/data/mercardop/product/20231001_c19c1c.jpg"
-      },
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "st04-003@promo+スタンダドバトル",
-        "identityKey": "st04-003@promo+スタンダドバトル",
-        "name": "カイドウ【プロモ】《紫》 スタンダードバトル版ST04-003",
-        "modelNo": "スタンダードバトル版ST04-003",
-        "tags": [
-          "promo",
-          "スタンダドバトル"
-        ],
-        "latestPrice": 50,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20231001_c19c1c.jpg"
-      },
-      {
-        "shopId": "torecard",
-        "shopName": "トレカード秋葉原",
-        "sourceKey": "st04-003@promo",
-        "identityKey": "st04-003@promo",
-        "name": "カイドウ【プロモ】《紫》",
-        "modelNo": "ST04-003",
-        "tags": [
-          "promo"
-        ],
-        "latestPrice": 10,
-        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/ST04-003_p3.jpeg"
-      },
-      {
-        "shopId": "torecard",
-        "shopName": "トレカード秋葉原",
-        "sourceKey": "st04-003@promo+スタンダドバトル",
-        "identityKey": "st04-003@promo+スタンダドバトル",
-        "name": "カイドウ 【SR】【プロモ】【スタンダードバトル】【紫】【ST04-003】",
-        "modelNo": "スタンダードバトル版ST04-003",
-        "tags": [
-          "promo",
-          "スタンダドバトル"
-        ],
-        "latestPrice": 10,
-        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/ST04-003_p3.jpeg"
       }
     ]
   },

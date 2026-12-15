@@ -1,12 +1,12 @@
 {
   "format": "op-tcg-db-catalog",
   "version": 1,
-  "generatedAt": "2026-12-14T00:59:17.396Z",
-  "syncedAt": "2026-12-14T07:44:26.258Z",
+  "generatedAt": "2026-12-14T19:24:20.817Z",
+  "syncedAt": "2026-12-15T01:23:56.087Z",
   "sourceCounts": {
     "cards": 3315,
     "manifestCards": 3315,
-    "provisionalCards": 15
+    "provisionalCards": 16
   },
   "variants": [
     {
@@ -9212,6 +9212,24 @@
       "identityTags": [],
       "provisional": true,
       "provisionalUniqueId": "EB06-007_EB06-007.png"
+    },
+    {
+      "variantKey": "EB06-008::EB06-008",
+      "cardNumber": "EB06-008",
+      "cardName": "ラッキー・ルウ",
+      "variantId": "EB06-008",
+      "variantType": "normal",
+      "variantIndex": 0,
+      "label": "仮DB: エクストラブースター EAST BLUE",
+      "getInfo": "エクストラブースター EAST BLUE【EB-06】",
+      "source": "provisional",
+      "sourceUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/info/EB06-0080.png",
+      "path": "CardsWebP/Provisional/EB06/EB06-008_EB06-0080.webp",
+      "fallbackPath": "CardsWebP/Provisional/EB06/EB06-008_EB06-0080.webp",
+      "imageHash": null,
+      "identityTags": [],
+      "provisional": true,
+      "provisionalUniqueId": "EB06-008_EB06-0080.png"
     },
     {
       "variantKey": "EB06-009::EB06-009",
