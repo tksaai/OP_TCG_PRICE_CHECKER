@@ -1,12 +1,12 @@
 {
   "format": "op-tcg-db-catalog",
   "version": 1,
-  "generatedAt": "2026-12-15T12:02:48.702Z",
-  "syncedAt": "2026-12-15T13:51:09.914Z",
+  "generatedAt": "2026-12-15T15:28:00.543Z",
+  "syncedAt": "2026-12-16T02:13:19.279Z",
   "sourceCounts": {
-    "cards": 3315,
+    "cards": 3053,
     "manifestCards": 3315,
-    "provisionalCards": 16
+    "provisionalCards": 17
   },
   "variants": [
     {
@@ -9248,6 +9248,24 @@
       "identityTags": [],
       "provisional": true,
       "provisionalUniqueId": "EB06-009_EB06-009.png"
+    },
+    {
+      "variantKey": "EB06-013::EB06-013",
+      "cardNumber": "EB06-013",
+      "cardName": "アルビダ",
+      "variantId": "EB06-013",
+      "variantType": "normal",
+      "variantIndex": 0,
+      "label": "仮DB: エクストラブースター EAST BLUE",
+      "getInfo": "エクストラブースター EAST BLUE【EB-06】",
+      "source": "provisional",
+      "sourceUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/info/EB06-013.png",
+      "path": "CardsWebP/Provisional/EB06/EB06-013_EB06-013.webp",
+      "fallbackPath": "CardsWebP/Provisional/EB06/EB06-013_EB06-013.webp",
+      "imageHash": null,
+      "identityTags": [],
+      "provisional": true,
+      "provisionalUniqueId": "EB06-013_EB06-013.png"
     },
     {
       "variantKey": "EB06-016::EB06-016",
@@ -48774,7 +48792,7 @@
       "variantType": "alternate-art",
       "variantIndex": 1,
       "label": "別イラスト 2",
-      "getInfo": "スタートデッキ 緑黄 ヤマト【ST-28】",
+      "getInfo": "ブースターパック 新たなる皇帝【OP-09】",
       "source": "official",
       "sourceUrl": "",
       "path": "CardsWebP/OP09/OP09-035 (1).webp",
@@ -83738,7 +83756,7 @@
       "variantType": "normal",
       "variantIndex": 0,
       "label": "通常",
-      "getInfo": "ONE PIECE CARD THE BEST vol.2【PRB-02】",
+      "getInfo": "",
       "source": "official",
       "sourceUrl": "",
       "path": "CardsWebP/P/P-081.webp",
@@ -83819,7 +83837,7 @@
       "variantType": "normal",
       "variantIndex": 0,
       "label": "通常",
-      "getInfo": "ONE PIECE CARD THE BEST vol.2【PRB-02】",
+      "getInfo": "",
       "source": "official",
       "sourceUrl": "",
       "path": "CardsWebP/P/P-082.webp",
