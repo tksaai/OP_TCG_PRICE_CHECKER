@@ -310,15 +310,15 @@
       "totalRecords": 4
     },
     "priceStats": {
-      "min": 1300,
+      "min": 1400,
       "max": 110000,
-      "ratio": 84.6
+      "ratio": 78.6
     },
     "maxPrice": 110000,
     "riskLevel": "high",
     "warnings": [
       "同一店舗の複数商品を含む（torecard 2件、mercard 2件）",
-      "価格差 約84.6倍（価格は参考情報）",
+      "価格差 約78.6倍（価格は参考情報）",
       "店舗間の画像比較データなし"
     ],
     "duplicateShops": [
@@ -384,7 +384,7 @@
         "tags": [
           "leader-parallel"
         ],
-        "latestPrice": 1300,
+        "latestPrice": 1400,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP17/142.png"
       }
     ]
@@ -821,7 +821,7 @@
         "tags": [
           "parallel"
         ],
-        "latestPrice": 900,
+        "latestPrice": 800,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP17/163.png"
       },
       {
@@ -4866,9 +4866,9 @@
     "canonicalName": "ポートガス・Ｄエース【プロモ】《赤》",
     "modelCode": "P-028",
     "signature": "promo",
-    "candidateScore": 65,
-    "confidence": 65,
-    "nameScore": 21,
+    "candidateScore": 66,
+    "confidence": 66,
+    "nameScore": 23,
     "imageScore": null,
     "imageStats": {
       "max": null,
@@ -4879,26 +4879,25 @@
       "totalRecords": 8
     },
     "priceStats": {
-      "min": 10,
+      "min": 150,
       "max": 3000,
-      "ratio": 300
+      "ratio": 20
     },
     "maxPrice": 3000,
     "riskLevel": "high",
     "warnings": [
-      "同一店舗の複数商品を含む（torecard 4件、mercard 4件）",
-      "価格差 約300倍（価格は参考情報）",
-      "1～99円の停止・仮価格を含む可能性",
+      "同一店舗の複数商品を含む（torecard 3件、mercard 5件）",
+      "価格差 約20倍（価格は参考情報）",
       "店舗間の画像比較データなし"
     ],
     "duplicateShops": [
       {
         "shopId": "torecard",
-        "count": 4
+        "count": 3
       },
       {
         "shopId": "mercard",
-        "count": 4
+        "count": 5
       }
     ],
     "conditionConflict": false,
@@ -4972,6 +4971,20 @@
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20231111_abd4e0.png"
       },
       {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "p-028@promo+ワンピスマガジンvol16",
+        "identityKey": "p-028@promo+ワンピスマガジンvol16",
+        "name": "ポートガス・D・エース【プロモ】《赤》 ONE PIECE magazine Vol.16版P-028",
+        "modelNo": "ワンピースマガジン Vol.16版P-028",
+        "tags": [
+          "promo",
+          "ワンピスマガジンvol16"
+        ],
+        "latestPrice": 700,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20230301_c4113a.jpg"
+      },
+      {
         "shopId": "torecard",
         "shopName": "トレカード秋葉原",
         "sourceKey": "p-028@onepiecemagazine+promo",
@@ -4998,20 +5011,6 @@
         ],
         "latestPrice": 150,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20221212_8fc4b1.jpg"
-      },
-      {
-        "shopId": "torecard",
-        "shopName": "トレカード秋葉原",
-        "sourceKey": "p-028@promo+プロモションパック",
-        "identityKey": "p-028@promo+プロモションパック",
-        "name": "ポートガス・D・エース 【プロモ】【プロモーションパック】【赤】【P-028】",
-        "modelNo": "P-028",
-        "tags": [
-          "promo",
-          "プロモションパック"
-        ],
-        "latestPrice": 10,
-        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/P-028.jpeg"
       }
     ]
   },
@@ -5021,9 +5020,9 @@
     "canonicalName": "ヤマト【プロモ】《紫》",
     "modelCode": "P-046",
     "signature": "promo",
-    "candidateScore": 64,
-    "confidence": 64,
-    "nameScore": 11,
+    "candidateScore": 65,
+    "confidence": 65,
+    "nameScore": 18,
     "imageScore": null,
     "imageStats": {
       "max": null,
@@ -5072,7 +5071,7 @@
         "shopName": "メルカード",
         "sourceKey": "p-046@promo+ワンピスマガジンvol17+花魁",
         "identityKey": "p-046@promo+ワンピスマガジンvol17+花魁",
-        "name": "ヤマト【プロモ】《紫》 ワンピースマガジン Vol.17P-046※花魁",
+        "name": "ヤマト【プロモ】《紫》 ONE PIECE magazine Vol.17P-046※花魁",
         "modelNo": "ワンピースマガジン Vol.17P-046※花魁",
         "tags": [
           "promo",
@@ -5180,14 +5179,14 @@
     },
     "priceStats": {
       "min": 250,
-      "max": 2200,
-      "ratio": 8.8
+      "max": 2000,
+      "ratio": 8
     },
-    "maxPrice": 2200,
+    "maxPrice": 2000,
     "riskLevel": "high",
     "warnings": [
       "同一店舗の複数商品を含む（mercard 2件）",
-      "価格差 約8.8倍（価格は参考情報）",
+      "価格差 約8倍（価格は参考情報）",
       "店舗間の画像比較データなし"
     ],
     "duplicateShops": [
@@ -5209,7 +5208,7 @@
           "eb05",
           "leader-parallel"
         ],
-        "latestPrice": 2200,
+        "latestPrice": 2000,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/EB05/76.png"
       },
       {
@@ -6963,6 +6962,96 @@
     ]
   },
   {
+    "candidateId": "candidate_ST29-001_base",
+    "suggestedCanonicalId": "ST29-001_BASE",
+    "canonicalName": "モンキー・D・ルフィ【L】《黄》 ST29-001",
+    "modelCode": "ST29-001",
+    "signature": "base",
+    "candidateScore": 65,
+    "confidence": 65,
+    "nameScore": 16,
+    "imageScore": null,
+    "imageStats": {
+      "max": null,
+      "median": null,
+      "min": null,
+      "pairCount": 0,
+      "hashedRecords": 0,
+      "totalRecords": 4
+    },
+    "priceStats": {
+      "min": 100,
+      "max": 900,
+      "ratio": 9
+    },
+    "maxPrice": 900,
+    "riskLevel": "high",
+    "warnings": [
+      "同一店舗の複数商品を含む（mercard 3件）",
+      "価格差 約9倍（価格は参考情報）",
+      "店舗間の画像比較データなし"
+    ],
+    "duplicateShops": [
+      {
+        "shopId": "mercard",
+        "count": 3
+      }
+    ],
+    "conditionConflict": false,
+    "records": [
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "st29-001@リダプロモ+ワンピスマガジン特集ヒロインズ021",
+        "identityKey": "st29-001@リダプロモ+ワンピスマガジン特集ヒロインズ021",
+        "name": "モンキー・D・ルフィ【リーダープロモ】《黄》 ONE PIECE magazine 特集ヒロインズ021版ST29-001",
+        "modelNo": "ワンピースマガジン特集ヒロインズ021版ST29-001",
+        "tags": [
+          "リダプロモ",
+          "ワンピスマガジン特集ヒロインズ021"
+        ],
+        "latestPrice": 900,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20261209_dbf30f.png"
+      },
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "st29-001@onepiecemagazinevol2+リダプロモ",
+        "identityKey": "st29-001@onepiecemagazinevol2+リダプロモ",
+        "name": "モンキー・D・ルフィ【リーダープロモ】《黄》 ONE PIECE magazine vol.2版ST29-001",
+        "modelNo": "ONE PIECE magazine vol.2版ST29-001",
+        "tags": [
+          "onepiecemagazinevol2",
+          "リダプロモ"
+        ],
+        "latestPrice": 800,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20261209_dbf30f.png"
+      },
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "st29-001",
+        "identityKey": "st29-001",
+        "name": "モンキー・D・ルフィ【L】《黄》 ST29-001",
+        "modelNo": "ST29-001",
+        "tags": [],
+        "latestPrice": 150,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/info/ST29-001.jpg"
+      },
+      {
+        "shopId": "torecard",
+        "shopName": "トレカード秋葉原",
+        "sourceKey": "st29-001",
+        "identityKey": "st29-001",
+        "name": "モンキー・Ｄ・ルフィ 【リーダー】【スタートデッキ EGGHEAD】【黄】【ST29-001】",
+        "modelNo": "ST29-001",
+        "tags": [],
+        "latestPrice": 100,
+        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/ST29-001.png"
+      }
+    ]
+  },
+  {
     "candidateId": "candidate_P-045_promo",
     "suggestedCanonicalId": "P-045_PROMO",
     "canonicalName": "ロロノア・ゾロ【プロモ】《紫》",
@@ -7057,82 +7146,6 @@
         ],
         "latestPrice": 100,
         "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/P-045.jpeg"
-      }
-    ]
-  },
-  {
-    "candidateId": "candidate_ST29-001_base",
-    "suggestedCanonicalId": "ST29-001_BASE",
-    "canonicalName": "モンキー・D・ルフィ【L】《黄》 ST29-001",
-    "modelCode": "ST29-001",
-    "signature": "base",
-    "candidateScore": 65,
-    "confidence": 65,
-    "nameScore": 17,
-    "imageScore": null,
-    "imageStats": {
-      "max": null,
-      "median": null,
-      "min": null,
-      "pairCount": 0,
-      "hashedRecords": 0,
-      "totalRecords": 3
-    },
-    "priceStats": {
-      "min": 100,
-      "max": 800,
-      "ratio": 8
-    },
-    "maxPrice": 800,
-    "riskLevel": "high",
-    "warnings": [
-      "同一店舗の複数商品を含む（mercard 2件）",
-      "価格差 約8倍（価格は参考情報）",
-      "店舗間の画像比較データなし"
-    ],
-    "duplicateShops": [
-      {
-        "shopId": "mercard",
-        "count": 2
-      }
-    ],
-    "conditionConflict": false,
-    "records": [
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "st29-001@onepiecemagazinevol2+リダプロモ",
-        "identityKey": "st29-001@onepiecemagazinevol2+リダプロモ",
-        "name": "モンキー・D・ルフィ【リーダープロモ】《黄》 ONE PIECE magazine vol.2版ST29-001",
-        "modelNo": "ONE PIECE magazine vol.2版ST29-001",
-        "tags": [
-          "onepiecemagazinevol2",
-          "リダプロモ"
-        ],
-        "latestPrice": 800,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20261209_dbf30f.png"
-      },
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "st29-001",
-        "identityKey": "st29-001",
-        "name": "モンキー・D・ルフィ【L】《黄》 ST29-001",
-        "modelNo": "ST29-001",
-        "tags": [],
-        "latestPrice": 150,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/info/ST29-001.jpg"
-      },
-      {
-        "shopId": "torecard",
-        "shopName": "トレカード秋葉原",
-        "sourceKey": "st29-001",
-        "identityKey": "st29-001",
-        "name": "モンキー・Ｄ・ルフィ 【リーダー】【スタートデッキ EGGHEAD】【黄】【ST29-001】",
-        "modelNo": "ST29-001",
-        "tags": [],
-        "latestPrice": 100,
-        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/ST29-001.png"
       }
     ]
   },
@@ -10220,98 +10233,6 @@
     ]
   },
   {
-    "candidateId": "candidate_OP17-045_base",
-    "suggestedCanonicalId": "OP17-045_BASE",
-    "canonicalName": "凶【UC】《青》 OP17-045",
-    "modelCode": "OP17-045",
-    "signature": "base",
-    "candidateScore": 60,
-    "confidence": 60,
-    "nameScore": 0,
-    "imageScore": null,
-    "imageStats": {
-      "max": null,
-      "median": null,
-      "min": null,
-      "pairCount": 0,
-      "hashedRecords": 0,
-      "totalRecords": 4
-    },
-    "priceStats": {
-      "min": 10,
-      "max": 200,
-      "ratio": 20
-    },
-    "maxPrice": 200,
-    "riskLevel": "high",
-    "warnings": [
-      "同一店舗の複数商品を含む（mercard 2件、torecard 2件）",
-      "価格差 約20倍（価格は参考情報）",
-      "店舗間の画像比較データなし"
-    ],
-    "duplicateShops": [
-      {
-        "shopId": "mercard",
-        "count": 2
-      },
-      {
-        "shopId": "torecard",
-        "count": 2
-      }
-    ],
-    "conditionConflict": false,
-    "records": [
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "op17-045@パンダマン",
-        "identityKey": "op17-045@パンダマン",
-        "name": "凶【パンダマン】《青》 OP17-045",
-        "modelNo": "パンダマン版OP17-045",
-        "tags": [
-          "パンダマン"
-        ],
-        "latestPrice": 200,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP17/166.png"
-      },
-      {
-        "shopId": "torecard",
-        "shopName": "トレカード秋葉原",
-        "sourceKey": "op17-045@パンダマン",
-        "identityKey": "op17-045@パンダマン",
-        "name": "凶 【パンダマン仕様】【UC】【青】【OP17-045】",
-        "modelNo": "パンダマン版OP17-045",
-        "tags": [
-          "パンダマン"
-        ],
-        "latestPrice": 100,
-        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP17-045_p1.png"
-      },
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "op17-045",
-        "identityKey": "op17-045",
-        "name": "凶【UC】《青》 OP17-045",
-        "modelNo": "OP17-045",
-        "tags": [],
-        "latestPrice": 10,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP17/45.png"
-      },
-      {
-        "shopId": "torecard",
-        "shopName": "トレカード秋葉原",
-        "sourceKey": "op17-045",
-        "identityKey": "op17-045",
-        "name": "凶 【UC】【青】【OP17-045】",
-        "modelNo": "OP17-045",
-        "tags": [],
-        "latestPrice": 10,
-        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP17-045.png"
-      }
-    ]
-  },
-  {
     "candidateId": "candidate_P-069_promo",
     "suggestedCanonicalId": "P-069_PROMO",
     "canonicalName": "コアラ【プロモ】《赤》",
@@ -10971,6 +10892,98 @@
         ],
         "latestPrice": 10,
         "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP01-016_p8.png"
+      }
+    ]
+  },
+  {
+    "candidateId": "candidate_OP17-045_base",
+    "suggestedCanonicalId": "OP17-045_BASE",
+    "canonicalName": "凶【UC】《青》 OP17-045",
+    "modelCode": "OP17-045",
+    "signature": "base",
+    "candidateScore": 60,
+    "confidence": 60,
+    "nameScore": 0,
+    "imageScore": null,
+    "imageStats": {
+      "max": null,
+      "median": null,
+      "min": null,
+      "pairCount": 0,
+      "hashedRecords": 0,
+      "totalRecords": 4
+    },
+    "priceStats": {
+      "min": 10,
+      "max": 150,
+      "ratio": 15
+    },
+    "maxPrice": 150,
+    "riskLevel": "high",
+    "warnings": [
+      "同一店舗の複数商品を含む（mercard 2件、torecard 2件）",
+      "価格差 約15倍（価格は参考情報）",
+      "店舗間の画像比較データなし"
+    ],
+    "duplicateShops": [
+      {
+        "shopId": "mercard",
+        "count": 2
+      },
+      {
+        "shopId": "torecard",
+        "count": 2
+      }
+    ],
+    "conditionConflict": false,
+    "records": [
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "op17-045@パンダマン",
+        "identityKey": "op17-045@パンダマン",
+        "name": "凶【パンダマン】《青》 OP17-045",
+        "modelNo": "パンダマン版OP17-045",
+        "tags": [
+          "パンダマン"
+        ],
+        "latestPrice": 150,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP17/166.png"
+      },
+      {
+        "shopId": "torecard",
+        "shopName": "トレカード秋葉原",
+        "sourceKey": "op17-045@パンダマン",
+        "identityKey": "op17-045@パンダマン",
+        "name": "凶 【パンダマン仕様】【UC】【青】【OP17-045】",
+        "modelNo": "パンダマン版OP17-045",
+        "tags": [
+          "パンダマン"
+        ],
+        "latestPrice": 100,
+        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP17-045_p1.png"
+      },
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "op17-045",
+        "identityKey": "op17-045",
+        "name": "凶【UC】《青》 OP17-045",
+        "modelNo": "OP17-045",
+        "tags": [],
+        "latestPrice": 10,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP17/45.png"
+      },
+      {
+        "shopId": "torecard",
+        "shopName": "トレカード秋葉原",
+        "sourceKey": "op17-045",
+        "identityKey": "op17-045",
+        "name": "凶 【UC】【青】【OP17-045】",
+        "modelNo": "OP17-045",
+        "tags": [],
+        "latestPrice": 10,
+        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP17-045.png"
       }
     ]
   },
@@ -15997,8 +16010,8 @@
     "canonicalName": "ボア・ハンコック【リーダーパラレル】《多色》 OP14-041",
     "modelCode": "OP14-041",
     "signature": "leader-parallel",
-    "candidateScore": 78,
-    "confidence": 78,
+    "candidateScore": 79,
+    "confidence": 79,
     "nameScore": 59,
     "imageScore": null,
     "imageStats": {
@@ -16010,9 +16023,9 @@
       "totalRecords": 3
     },
     "priceStats": {
-      "min": 6500,
+      "min": 7000,
       "max": 9000,
-      "ratio": 1.4
+      "ratio": 1.3
     },
     "maxPrice": 9000,
     "riskLevel": "medium",
@@ -16052,7 +16065,7 @@
           "eb05",
           "leader-parallel"
         ],
-        "latestPrice": 7500,
+        "latestPrice": 8000,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/EB05/79.png"
       },
       {
@@ -16065,7 +16078,7 @@
         "tags": [
           "leader-parallel"
         ],
-        "latestPrice": 6500,
+        "latestPrice": 7000,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP14/11.png"
       }
     ]
@@ -17592,7 +17605,7 @@
           "eb05",
           "leader-parallel"
         ],
-        "latestPrice": 2200,
+        "latestPrice": 2000,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/EB05/74.png"
       },
       {
@@ -17827,21 +17840,6 @@
       {
         "shopId": "mercard",
         "shopName": "メルカード",
-        "sourceKey": "op07-073@promo+アフロ+バンダイカドゲムフェスタ",
-        "identityKey": "op07-073@promo+アフロ+バンダイカドゲムフェスタ",
-        "name": "モンキー・D・ルフィ【プロモ】《紫》※アフロ",
-        "modelNo": "バンダイカードゲームフェスタ版OP07-073",
-        "tags": [
-          "promo",
-          "アフロ",
-          "バンダイカドゲムフェスタ"
-        ],
-        "latestPrice": 800,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20251108_aea2bc.png"
-      },
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
         "sourceKey": "op07-073@promo+アフロバンダイカドゲムフェスタ+バンダイカドゲムフェスタ",
         "identityKey": "op07-073@promo+アフロバンダイカドゲムフェスタ+バンダイカドゲムフェスタ",
         "name": "モンキー・D・ルフィ【プロモ】《紫》※アフロ バンダイカードゲームフェスタ版OP07-073",
@@ -17849,6 +17847,21 @@
         "tags": [
           "promo",
           "アフロバンダイカドゲムフェスタ",
+          "バンダイカドゲムフェスタ"
+        ],
+        "latestPrice": 1000,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20251108_aea2bc.png"
+      },
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "op07-073@promo+アフロ+バンダイカドゲムフェスタ",
+        "identityKey": "op07-073@promo+アフロ+バンダイカドゲムフェスタ",
+        "name": "モンキー・D・ルフィ【プロモ】《紫》※アフロ",
+        "modelNo": "バンダイカードゲームフェスタ版OP07-073",
+        "tags": [
+          "promo",
+          "アフロ",
           "バンダイカドゲムフェスタ"
         ],
         "latestPrice": 800,
@@ -18231,9 +18244,9 @@
       "totalRecords": 3
     },
     "priceStats": {
-      "min": 350,
+      "min": 300,
       "max": 800,
-      "ratio": 2.3
+      "ratio": 2.7
     },
     "maxPrice": 800,
     "riskLevel": "medium",
@@ -18274,7 +18287,7 @@
           "promo",
           "テマプロモションパック新四皇"
         ],
-        "latestPrice": 350,
+        "latestPrice": 300,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20250606_3e80e4.png"
       },
       {
@@ -18288,7 +18301,7 @@
           "promo",
           "プロモションパックexvol5"
         ],
-        "latestPrice": 350,
+        "latestPrice": 300,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20260930_93c0b2.jpg"
       }
     ]
@@ -20474,9 +20487,9 @@
       "totalRecords": 2
     },
     "priceStats": {
-      "min": 10000,
+      "min": 8500,
       "max": 16000,
-      "ratio": 1.6
+      "ratio": 1.9
     },
     "maxPrice": 16000,
     "riskLevel": "low",
@@ -20512,7 +20525,7 @@
           "parallel",
           "sp"
         ],
-        "latestPrice": 10000,
+        "latestPrice": 8500,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP17/138.png"
       }
     ]
@@ -20724,9 +20737,9 @@
       "totalRecords": 2
     },
     "priceStats": {
-      "min": 8000,
+      "min": 8500,
       "max": 12000,
-      "ratio": 1.5
+      "ratio": 1.4
     },
     "maxPrice": 12000,
     "riskLevel": "low",
@@ -20762,7 +20775,7 @@
           "parallel",
           "sp"
         ],
-        "latestPrice": 8000,
+        "latestPrice": 8500,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP17/137.png"
       }
     ]
@@ -24668,8 +24681,8 @@
     "canonicalName": "ゴール・D・ロジャー【プロモ】《紫》 交流会配布版P-107",
     "modelCode": "P-107",
     "signature": "promo",
-    "candidateScore": 74,
-    "confidence": 74,
+    "candidateScore": 73,
+    "confidence": 73,
     "nameScore": 47,
     "imageScore": null,
     "imageStats": {
@@ -24682,10 +24695,10 @@
     },
     "priceStats": {
       "min": 300,
-      "max": 800,
-      "ratio": 2.7
+      "max": 900,
+      "ratio": 3
     },
-    "maxPrice": 800,
+    "maxPrice": 900,
     "riskLevel": "low",
     "warnings": [
       "店舗間の画像比較データなし"
@@ -24704,7 +24717,7 @@
           "promo",
           "交流会配布"
         ],
-        "latestPrice": 800,
+        "latestPrice": 900,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20250820_9fc2b7.png"
       },
       {
