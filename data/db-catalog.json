@@ -1,12 +1,12 @@
 {
   "format": "op-tcg-db-catalog",
   "version": 1,
-  "generatedAt": "2026-12-16T19:29:26.358Z",
-  "syncedAt": "2026-12-16T23:57:46.694Z",
+  "generatedAt": "2026-12-17T09:56:18.820Z",
+  "syncedAt": "2026-12-17T12:52:58.924Z",
   "sourceCounts": {
     "cards": 3315,
     "manifestCards": 3315,
-    "provisionalCards": 17
+    "provisionalCards": 19
   },
   "variants": [
     {
@@ -9340,6 +9340,24 @@
       "provisionalUniqueId": "EB06-024_EB06-0024.png"
     },
     {
+      "variantKey": "EB06-025::EB06-025",
+      "cardNumber": "EB06-025",
+      "cardName": "はっちゃん",
+      "variantId": "EB06-025",
+      "variantType": "normal",
+      "variantIndex": 0,
+      "label": "仮DB: エクストラブースター EAST BLUE",
+      "getInfo": "エクストラブースター EAST BLUE【EB-06】",
+      "source": "provisional",
+      "sourceUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/info/EB06-0025.png",
+      "path": "CardsWebP/Provisional/EB06/EB06-025_EB06-0025.webp",
+      "fallbackPath": "CardsWebP/Provisional/EB06/EB06-025_EB06-0025.webp",
+      "imageHash": null,
+      "identityTags": [],
+      "provisional": true,
+      "provisionalUniqueId": "EB06-025_EB06-0025.png"
+    },
+    {
       "variantKey": "EB06-033::EB06-033",
       "cardNumber": "EB06-033",
       "cardName": "カヤ＆メリー",
@@ -9356,6 +9374,24 @@
       "identityTags": [],
       "provisional": true,
       "provisionalUniqueId": "EB06-033_EB06-033.png"
+    },
+    {
+      "variantKey": "EB06-034::EB06-034",
+      "cardNumber": "EB06-034",
+      "cardName": "クロッカス",
+      "variantId": "EB06-034",
+      "variantType": "normal",
+      "variantIndex": 0,
+      "label": "仮DB: エクストラブースター EAST BLUE",
+      "getInfo": "エクストラブースター EAST BLUE【EB-06】",
+      "source": "provisional",
+      "sourceUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/info/EB06-0034.png",
+      "path": "CardsWebP/Provisional/EB06/EB06-034_EB06-0034.webp",
+      "fallbackPath": "CardsWebP/Provisional/EB06/EB06-034_EB06-0034.webp",
+      "imageHash": null,
+      "identityTags": [],
+      "provisional": true,
+      "provisionalUniqueId": "EB06-034_EB06-0034.png"
     },
     {
       "variantKey": "EB06-037::EB06-037",
