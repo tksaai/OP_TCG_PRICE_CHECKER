@@ -123,7 +123,7 @@
         "tags": [
           "comic"
         ],
-        "latestPrice": 100000,
+        "latestPrice": 110000,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP11/126.png"
       },
       {
@@ -2770,15 +2770,15 @@
       "totalRecords": 4
     },
     "priceStats": {
-      "min": 400,
+      "min": 350,
       "max": 10000,
-      "ratio": 25
+      "ratio": 28.6
     },
     "maxPrice": 10000,
     "riskLevel": "high",
     "warnings": [
       "同一店舗の複数商品を含む（torecard 2件、mercard 2件）",
-      "価格差 約25倍（価格は参考情報）",
+      "価格差 約28.6倍（価格は参考情報）",
       "店舗間の画像比較データなし"
     ],
     "duplicateShops": [
@@ -2844,7 +2844,7 @@
         "tags": [
           "parallel"
         ],
-        "latestPrice": 400,
+        "latestPrice": 350,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP17/155.png"
       }
     ]
@@ -4396,19 +4396,6 @@
         "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/ST03-008_p4.jpeg"
       },
       {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "st03-008@cs",
-        "identityKey": "st03-008@promo",
-        "name": "トラファルガー・ロー【プロモ】《青》未開封 チャンピオンシップ版ST03-008",
-        "modelNo": "ST03-008",
-        "tags": [
-          "promo"
-        ],
-        "latestPrice": 1500,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20230929_99883b.png"
-      },
-      {
         "shopId": "torecard",
         "shopName": "トレカード秋葉原",
         "sourceKey": "st03-008@promo+プロモションカドセット",
@@ -4421,6 +4408,19 @@
         ],
         "latestPrice": 1200,
         "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/ST03-008_p4.jpeg"
+      },
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "st03-008@cs",
+        "identityKey": "st03-008@promo",
+        "name": "トラファルガー・ロー【プロモ】《青》未開封 チャンピオンシップ版ST03-008",
+        "modelNo": "ST03-008",
+        "tags": [
+          "promo"
+        ],
+        "latestPrice": 1000,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20230929_99883b.png"
       },
       {
         "shopId": "mercard",
@@ -5094,6 +5094,68 @@
         ],
         "latestPrice": 600,
         "imageUrl": ""
+      }
+    ]
+  },
+  {
+    "candidateId": "candidate_P-096_promo",
+    "suggestedCanonicalId": "P-096_PROMO",
+    "canonicalName": "少女【プロモ】《青》 ONE PIECE magazine別冊 Focus on ONE PIECE FAN LETTER版P-096",
+    "modelCode": "P-096",
+    "signature": "promo",
+    "candidateScore": 71,
+    "confidence": 71,
+    "nameScore": 41,
+    "imageScore": null,
+    "imageStats": {
+      "max": null,
+      "median": null,
+      "min": null,
+      "pairCount": 0,
+      "hashedRecords": 0,
+      "totalRecords": 2
+    },
+    "priceStats": {
+      "min": 500,
+      "max": 2500,
+      "ratio": 5
+    },
+    "maxPrice": 2500,
+    "riskLevel": "high",
+    "warnings": [
+      "価格差 約5倍（価格は参考情報）",
+      "店舗間の画像比較データなし"
+    ],
+    "duplicateShops": [],
+    "conditionConflict": false,
+    "records": [
+      {
+        "shopId": "torecard",
+        "shopName": "トレカード秋葉原",
+        "sourceKey": "p-096@onepiecemagazine別冊focuson〝onepiecefanletter〟付録+promo",
+        "identityKey": "p-096@onepiecemagazine別冊focuson〝onepiecefanletter〟付録+promo",
+        "name": "少女 【P】【プロモ】【ONE PIECE magazine別冊 Focus on〝ONE PIECE FAN LETTER〟付録】【青】【P-096】",
+        "modelNo": "P-096",
+        "tags": [
+          "onepiecemagazine別冊focuson〝onepiecefanletter〟付録",
+          "promo"
+        ],
+        "latestPrice": 2500,
+        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/P-096.png"
+      },
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "p-096@onepiecemagazine別冊focusononepiecefanletter+promo",
+        "identityKey": "p-096@onepiecemagazine別冊focusononepiecefanletter+promo",
+        "name": "少女【プロモ】《青》 ONE PIECE magazine別冊 Focus on ONE PIECE FAN LETTER版P-096",
+        "modelNo": "ONE PIECE magazine別冊 Focus on ONE PIECE FAN LETTER版P-096",
+        "tags": [
+          "onepiecemagazine別冊focusononepiecefanletter",
+          "promo"
+        ],
+        "latestPrice": 500,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20250604_a69b2a.png"
       }
     ]
   },
@@ -7035,7 +7097,7 @@
         "name": "モンキー・D・ルフィ【L】《黄》 ST29-001",
         "modelNo": "ST29-001",
         "tags": [],
-        "latestPrice": 150,
+        "latestPrice": 100,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/info/ST29-001.jpg"
       },
       {
@@ -8590,7 +8652,7 @@
           "promo",
           "スタンダドバトル"
         ],
-        "latestPrice": 150,
+        "latestPrice": 100,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20250502_4b6dac.png"
       },
       {
@@ -14241,7 +14303,7 @@
         "tags": [
           "cs"
         ],
-        "latestPrice": 120000,
+        "latestPrice": 150000,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20230930_e78699.png"
       },
       {
@@ -14557,9 +14619,9 @@
       "totalRecords": 3
     },
     "priceStats": {
-      "min": 100000,
+      "min": 120000,
       "max": 170000,
-      "ratio": 1.7
+      "ratio": 1.4
     },
     "maxPrice": 170000,
     "riskLevel": "medium",
@@ -14614,7 +14676,7 @@
           "comic",
           "prb02"
         ],
-        "latestPrice": 100000,
+        "latestPrice": 120000,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/PRB02/101.png"
       }
     ]
@@ -18035,8 +18097,8 @@
     "canonicalName": "レベッカ【リーダーパラレル】《青》 OP15-039",
     "modelCode": "OP15-039",
     "signature": "leader-parallel",
-    "candidateScore": 78,
-    "confidence": 78,
+    "candidateScore": 79,
+    "confidence": 79,
     "nameScore": 64,
     "imageScore": null,
     "imageStats": {
@@ -18048,11 +18110,11 @@
       "totalRecords": 3
     },
     "priceStats": {
-      "min": 500,
-      "max": 1200,
-      "ratio": 2.4
+      "min": 800,
+      "max": 1400,
+      "ratio": 1.8
     },
-    "maxPrice": 1200,
+    "maxPrice": 1400,
     "riskLevel": "medium",
     "warnings": [
       "同一店舗の複数商品を含む（mercard 2件）",
@@ -18077,7 +18139,7 @@
           "eb05",
           "leader-parallel"
         ],
-        "latestPrice": 1200,
+        "latestPrice": 1400,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/EB05/78.png"
       },
       {
@@ -18103,7 +18165,7 @@
         "tags": [
           "leader-parallel"
         ],
-        "latestPrice": 500,
+        "latestPrice": 800,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP15/135.png"
       }
     ]
@@ -19157,9 +19219,9 @@
       "totalRecords": 2
     },
     "priceStats": {
-      "min": 900000,
+      "min": 1000000,
       "max": 1200000,
-      "ratio": 1.3
+      "ratio": 1.2
     },
     "maxPrice": 1200000,
     "riskLevel": "low",
@@ -19198,7 +19260,7 @@
           "sp",
           "三周年"
         ],
-        "latestPrice": 900000,
+        "latestPrice": 1000000,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP11/127.png"
       }
     ]
@@ -19285,10 +19347,10 @@
     },
     "priceStats": {
       "min": 500000,
-      "max": 550000,
-      "ratio": 1.1
+      "max": 600000,
+      "ratio": 1.2
     },
-    "maxPrice": 550000,
+    "maxPrice": 600000,
     "riskLevel": "low",
     "warnings": [
       "店舗間の画像比較データなし"
@@ -19310,7 +19372,7 @@
           "sp",
           "三周年"
         ],
-        "latestPrice": 550000,
+        "latestPrice": 600000,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP11/128.png"
       },
       {
@@ -19415,9 +19477,9 @@
       "totalRecords": 2
     },
     "priceStats": {
-      "min": 170000,
+      "min": 180000,
       "max": 180000,
-      "ratio": 1.1
+      "ratio": 1
     },
     "maxPrice": 180000,
     "riskLevel": "low",
@@ -19427,21 +19489,6 @@
     "duplicateShops": [],
     "conditionConflict": false,
     "records": [
-      {
-        "shopId": "torecard",
-        "shopName": "トレカード秋葉原",
-        "sourceKey": "op09-093@gold+parallel+sp",
-        "identityKey": "op09-093@gold+parallel+sp",
-        "name": "マーシャル・D・ティーチ 【金】【SR】【SP】【パラレル】【黒】【OP09-093】",
-        "modelNo": "OP09-093",
-        "tags": [
-          "gold",
-          "parallel",
-          "sp"
-        ],
-        "latestPrice": 180000,
-        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP09-093_p5.png"
-      },
       {
         "shopId": "mercard",
         "shopName": "メルカード",
@@ -19456,8 +19503,23 @@
           "sp",
           "三周年"
         ],
-        "latestPrice": 170000,
+        "latestPrice": 180000,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP12/121.png"
+      },
+      {
+        "shopId": "torecard",
+        "shopName": "トレカード秋葉原",
+        "sourceKey": "op09-093@gold+parallel+sp",
+        "identityKey": "op09-093@gold+parallel+sp",
+        "name": "マーシャル・D・ティーチ 【金】【SR】【SP】【パラレル】【黒】【OP09-093】",
+        "modelNo": "OP09-093",
+        "tags": [
+          "gold",
+          "parallel",
+          "sp"
+        ],
+        "latestPrice": 180000,
+        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP09-093_p5.png"
       }
     ]
   },
@@ -19480,9 +19542,9 @@
       "totalRecords": 2
     },
     "priceStats": {
-      "min": 120000,
+      "min": 130000,
       "max": 140000,
-      "ratio": 1.2
+      "ratio": 1.1
     },
     "maxPrice": 140000,
     "riskLevel": "low",
@@ -19521,7 +19583,7 @@
           "sp",
           "三周年"
         ],
-        "latestPrice": 120000,
+        "latestPrice": 130000,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP14/35.png"
       }
     ]
@@ -19605,9 +19667,9 @@
       "totalRecords": 2
     },
     "priceStats": {
-      "min": 90000,
+      "min": 100000,
       "max": 100000,
-      "ratio": 1.1
+      "ratio": 1
     },
     "maxPrice": 100000,
     "riskLevel": "low",
@@ -19617,21 +19679,6 @@
     "duplicateShops": [],
     "conditionConflict": false,
     "records": [
-      {
-        "shopId": "torecard",
-        "shopName": "トレカード秋葉原",
-        "sourceKey": "op09-093@parallel+silver+sp",
-        "identityKey": "op09-093@parallel+silver+sp",
-        "name": "マーシャル・D・ティーチ 【銀】【SR】【SP】【パラレル】【黒】【OP09-093】",
-        "modelNo": "OP09-093",
-        "tags": [
-          "parallel",
-          "silver",
-          "sp"
-        ],
-        "latestPrice": 100000,
-        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP09-093_p4.png"
-      },
       {
         "shopId": "mercard",
         "shopName": "メルカード",
@@ -19646,8 +19693,23 @@
           "sp",
           "三周年"
         ],
-        "latestPrice": 90000,
+        "latestPrice": 100000,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP12/122.png"
+      },
+      {
+        "shopId": "torecard",
+        "shopName": "トレカード秋葉原",
+        "sourceKey": "op09-093@parallel+silver+sp",
+        "identityKey": "op09-093@parallel+silver+sp",
+        "name": "マーシャル・D・ティーチ 【銀】【SR】【SP】【パラレル】【黒】【OP09-093】",
+        "modelNo": "OP09-093",
+        "tags": [
+          "parallel",
+          "silver",
+          "sp"
+        ],
+        "latestPrice": 100000,
+        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP09-093_p4.png"
       }
     ]
   },
@@ -19657,8 +19719,8 @@
     "canonicalName": "シャンクス『金』【三周年SPパラレル】《赤》 SPOP09-004『OP13』",
     "modelCode": "OP09-004",
     "signature": "gold+parallel+sp",
-    "candidateScore": 68,
-    "confidence": 68,
+    "candidateScore": 69,
+    "confidence": 69,
     "nameScore": 17,
     "imageScore": null,
     "imageStats": {
@@ -19670,9 +19732,9 @@
       "totalRecords": 2
     },
     "priceStats": {
-      "min": 65000,
+      "min": 70000,
       "max": 80000,
-      "ratio": 1.2
+      "ratio": 1.1
     },
     "maxPrice": 80000,
     "riskLevel": "low",
@@ -19711,7 +19773,7 @@
           "sp",
           "三周年"
         ],
-        "latestPrice": 65000,
+        "latestPrice": 70000,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP13/7.png"
       }
     ]
@@ -19722,8 +19784,8 @@
     "canonicalName": "シャーロット・リンリン【コミック版パラレル】《黄》 OP17-112",
     "modelCode": "OP17-112",
     "signature": "comic",
-    "candidateScore": 68,
-    "confidence": 68,
+    "candidateScore": 69,
+    "confidence": 69,
     "nameScore": 17,
     "imageScore": null,
     "imageStats": {
@@ -19735,9 +19797,9 @@
       "totalRecords": 2
     },
     "priceStats": {
-      "min": 60000,
+      "min": 65000,
       "max": 75000,
-      "ratio": 1.3
+      "ratio": 1.2
     },
     "maxPrice": 75000,
     "riskLevel": "low",
@@ -19771,7 +19833,7 @@
           "comic",
           "コミック"
         ],
-        "latestPrice": 60000,
+        "latestPrice": 65000,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP17/126.png"
       }
     ]
@@ -19782,8 +19844,8 @@
     "canonicalName": "ボア・ハンコック【SPパラレル】《青》 SPOP01-078『OP04』",
     "modelCode": "OP01-078",
     "signature": "parallel+sp",
-    "candidateScore": 76,
-    "confidence": 76,
+    "candidateScore": 77,
+    "confidence": 77,
     "nameScore": 50,
     "imageScore": null,
     "imageStats": {
@@ -19795,9 +19857,9 @@
       "totalRecords": 2
     },
     "priceStats": {
-      "min": 50000,
+      "min": 60000,
       "max": 70000,
-      "ratio": 1.4
+      "ratio": 1.2
     },
     "maxPrice": 70000,
     "riskLevel": "low",
@@ -19833,7 +19895,7 @@
           "parallel",
           "sp"
         ],
-        "latestPrice": 50000,
+        "latestPrice": 60000,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP04/OP04-S002.jpg"
       }
     ]
@@ -19844,8 +19906,8 @@
     "canonicalName": "エドワード・ニューゲート【コミック版パラレル】《赤》 OP17-005",
     "modelCode": "OP17-005",
     "signature": "comic",
-    "candidateScore": 69,
-    "confidence": 69,
+    "candidateScore": 70,
+    "confidence": 70,
     "nameScore": 21,
     "imageScore": null,
     "imageStats": {
@@ -19857,9 +19919,9 @@
       "totalRecords": 2
     },
     "priceStats": {
-      "min": 60000,
+      "min": 65000,
       "max": 70000,
-      "ratio": 1.2
+      "ratio": 1.1
     },
     "maxPrice": 70000,
     "riskLevel": "low",
@@ -19893,33 +19955,33 @@
           "comic",
           "コミック"
         ],
-        "latestPrice": 60000,
+        "latestPrice": 65000,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP17/123.png"
       }
     ]
   },
   {
-    "candidateId": "candidate_OP17-062_comic",
-    "suggestedCanonicalId": "OP17-062_COMIC",
-    "canonicalName": "カイドウ【コミック版パラレル】《紫》 OP17-062",
-    "modelCode": "OP17-062",
-    "signature": "comic",
-    "candidateScore": 67,
-    "confidence": 67,
-    "nameScore": 10,
+    "candidateId": "candidate_PRB02-006_parallel_sp",
+    "suggestedCanonicalId": "PRB02-006_PARALLEL_SP",
+    "canonicalName": "ロロノア・ゾロ【SPパラレル】《緑》 SPPRB02-006『EB04』",
+    "modelCode": "PRB02-006",
+    "signature": "parallel+sp",
+    "candidateScore": 77,
+    "confidence": 77,
+    "nameScore": 53,
     "imageScore": null,
     "imageStats": {
       "max": null,
       "median": null,
       "min": null,
       "pairCount": 0,
-      "hashedRecords": 0,
+      "hashedRecords": 1,
       "totalRecords": 2
     },
     "priceStats": {
-      "min": 60000,
+      "min": 55000,
       "max": 65000,
-      "ratio": 1.1
+      "ratio": 1.2
     },
     "maxPrice": 65000,
     "riskLevel": "low",
@@ -19930,31 +19992,33 @@
     "conditionConflict": false,
     "records": [
       {
-        "shopId": "torecard",
-        "shopName": "トレカード秋葉原",
-        "sourceKey": "op17-062@comic",
-        "identityKey": "op17-062@comic",
-        "name": "カイドウ 【SR】【スーパーパラレル】【紫】【OP17-062】",
-        "modelNo": "OP17-062",
-        "tags": [
-          "comic"
-        ],
-        "latestPrice": 65000,
-        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP17-062_p2.png"
-      },
-      {
         "shopId": "mercard",
         "shopName": "メルカード",
-        "sourceKey": "op17-062@comic+コミック",
-        "identityKey": "op17-062@comic+コミック",
-        "name": "カイドウ【コミック版パラレル】《紫》 OP17-062",
-        "modelNo": "コミックパラレル版OP17-062",
+        "sourceKey": "prb02-006@eb04+parallel+sp",
+        "identityKey": "prb02-006@eb04+parallel+sp",
+        "name": "ロロノア・ゾロ【SPパラレル】《緑》 SPPRB02-006『EB04』",
+        "modelNo": "SPPRB02-006『EB04』",
         "tags": [
-          "comic",
-          "コミック"
+          "eb04",
+          "parallel",
+          "sp"
         ],
-        "latestPrice": 60000,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP17/125.png"
+        "latestPrice": 65000,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/EB04/64.png"
+      },
+      {
+        "shopId": "torecard",
+        "shopName": "トレカード秋葉原",
+        "sourceKey": "prb02-006@parallel+sp",
+        "identityKey": "prb02-006@parallel+sp",
+        "name": "ロロノア・ゾロ 【SP】【パラレル】【緑】【PRB02-006】",
+        "modelNo": "PRB02-006",
+        "tags": [
+          "parallel",
+          "sp"
+        ],
+        "latestPrice": 55000,
+        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/PRB02-006_p2.png"
       }
     ]
   },
@@ -19964,8 +20028,8 @@
     "canonicalName": "バギー『銀』【三周年SPパラレル】《青》 SPOP09-051『OP14』",
     "modelCode": "OP09-051",
     "signature": "parallel+silver+sp",
-    "candidateScore": 67,
-    "confidence": 67,
+    "candidateScore": 68,
+    "confidence": 68,
     "nameScore": 14,
     "imageScore": null,
     "imageStats": {
@@ -19977,9 +20041,9 @@
       "totalRecords": 2
     },
     "priceStats": {
-      "min": 50000,
+      "min": 60000,
       "max": 65000,
-      "ratio": 1.3
+      "ratio": 1.1
     },
     "maxPrice": 65000,
     "riskLevel": "low",
@@ -20018,8 +20082,68 @@
           "sp",
           "三周年"
         ],
-        "latestPrice": 50000,
+        "latestPrice": 60000,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP14/36.png"
+      }
+    ]
+  },
+  {
+    "candidateId": "candidate_OP17-062_comic",
+    "suggestedCanonicalId": "OP17-062_COMIC",
+    "canonicalName": "カイドウ【コミック版パラレル】《紫》 OP17-062",
+    "modelCode": "OP17-062",
+    "signature": "comic",
+    "candidateScore": 67,
+    "confidence": 67,
+    "nameScore": 10,
+    "imageScore": null,
+    "imageStats": {
+      "max": null,
+      "median": null,
+      "min": null,
+      "pairCount": 0,
+      "hashedRecords": 0,
+      "totalRecords": 2
+    },
+    "priceStats": {
+      "min": 65000,
+      "max": 65000,
+      "ratio": 1
+    },
+    "maxPrice": 65000,
+    "riskLevel": "low",
+    "warnings": [
+      "店舗間の画像比較データなし"
+    ],
+    "duplicateShops": [],
+    "conditionConflict": false,
+    "records": [
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "op17-062@comic+コミック",
+        "identityKey": "op17-062@comic+コミック",
+        "name": "カイドウ【コミック版パラレル】《紫》 OP17-062",
+        "modelNo": "コミックパラレル版OP17-062",
+        "tags": [
+          "comic",
+          "コミック"
+        ],
+        "latestPrice": 65000,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP17/125.png"
+      },
+      {
+        "shopId": "torecard",
+        "shopName": "トレカード秋葉原",
+        "sourceKey": "op17-062@comic",
+        "identityKey": "op17-062@comic",
+        "name": "カイドウ 【SR】【スーパーパラレル】【紫】【OP17-062】",
+        "modelNo": "OP17-062",
+        "tags": [
+          "comic"
+        ],
+        "latestPrice": 65000,
+        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP17-062_p2.png"
       }
     ]
   },
@@ -20086,75 +20210,13 @@
     ]
   },
   {
-    "candidateId": "candidate_PRB02-006_parallel_sp",
-    "suggestedCanonicalId": "PRB02-006_PARALLEL_SP",
-    "canonicalName": "ロロノア・ゾロ【SPパラレル】《緑》 SPPRB02-006『EB04』",
-    "modelCode": "PRB02-006",
-    "signature": "parallel+sp",
-    "candidateScore": 78,
-    "confidence": 78,
-    "nameScore": 53,
-    "imageScore": null,
-    "imageStats": {
-      "max": null,
-      "median": null,
-      "min": null,
-      "pairCount": 0,
-      "hashedRecords": 1,
-      "totalRecords": 2
-    },
-    "priceStats": {
-      "min": 55000,
-      "max": 60000,
-      "ratio": 1.1
-    },
-    "maxPrice": 60000,
-    "riskLevel": "low",
-    "warnings": [
-      "店舗間の画像比較データなし"
-    ],
-    "duplicateShops": [],
-    "conditionConflict": false,
-    "records": [
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "prb02-006@eb04+parallel+sp",
-        "identityKey": "prb02-006@eb04+parallel+sp",
-        "name": "ロロノア・ゾロ【SPパラレル】《緑》 SPPRB02-006『EB04』",
-        "modelNo": "SPPRB02-006『EB04』",
-        "tags": [
-          "eb04",
-          "parallel",
-          "sp"
-        ],
-        "latestPrice": 60000,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/EB04/64.png"
-      },
-      {
-        "shopId": "torecard",
-        "shopName": "トレカード秋葉原",
-        "sourceKey": "prb02-006@parallel+sp",
-        "identityKey": "prb02-006@parallel+sp",
-        "name": "ロロノア・ゾロ 【SP】【パラレル】【緑】【PRB02-006】",
-        "modelNo": "PRB02-006",
-        "tags": [
-          "parallel",
-          "sp"
-        ],
-        "latestPrice": 55000,
-        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/PRB02-006_p2.png"
-      }
-    ]
-  },
-  {
     "candidateId": "candidate_OP09-004_parallel_silver_sp",
     "suggestedCanonicalId": "OP09-004_PARALLEL_SILVER_SP",
     "canonicalName": "シャンクス『銀』【三周年SPパラレル】《赤》 SPOP09-004『OP13』",
     "modelCode": "OP09-004",
     "signature": "parallel+silver+sp",
-    "candidateScore": 68,
-    "confidence": 68,
+    "candidateScore": 69,
+    "confidence": 69,
     "nameScore": 17,
     "imageScore": null,
     "imageStats": {
@@ -20166,9 +20228,9 @@
       "totalRecords": 2
     },
     "priceStats": {
-      "min": 35000,
+      "min": 45000,
       "max": 45000,
-      "ratio": 1.3
+      "ratio": 1
     },
     "maxPrice": 45000,
     "riskLevel": "low",
@@ -20178,21 +20240,6 @@
     "duplicateShops": [],
     "conditionConflict": false,
     "records": [
-      {
-        "shopId": "torecard",
-        "shopName": "トレカード秋葉原",
-        "sourceKey": "op09-004@parallel+silver+sp",
-        "identityKey": "op09-004@parallel+silver+sp",
-        "name": "シャンクス 【銀】【SR】【SP】【パラレル】【赤】【OP09-004】",
-        "modelNo": "OP09-004",
-        "tags": [
-          "parallel",
-          "silver",
-          "sp"
-        ],
-        "latestPrice": 45000,
-        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP09-004_p6.png"
-      },
       {
         "shopId": "mercard",
         "shopName": "メルカード",
@@ -20207,8 +20254,23 @@
           "sp",
           "三周年"
         ],
-        "latestPrice": 35000,
+        "latestPrice": 45000,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP13/8.png"
+      },
+      {
+        "shopId": "torecard",
+        "shopName": "トレカード秋葉原",
+        "sourceKey": "op09-004@parallel+silver+sp",
+        "identityKey": "op09-004@parallel+silver+sp",
+        "name": "シャンクス 【銀】【SR】【SP】【パラレル】【赤】【OP09-004】",
+        "modelNo": "OP09-004",
+        "tags": [
+          "parallel",
+          "silver",
+          "sp"
+        ],
+        "latestPrice": 45000,
+        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP09-004_p6.png"
       }
     ]
   },
@@ -23378,67 +23440,6 @@
         ],
         "latestPrice": 1500,
         "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/P-007.jpeg"
-      }
-    ]
-  },
-  {
-    "candidateId": "candidate_P-096_promo",
-    "suggestedCanonicalId": "P-096_PROMO",
-    "canonicalName": "少女【プロモ】《青》 ONE PIECE magazine別冊 Focus on ONE PIECE FAN LETTER版P-096",
-    "modelCode": "P-096",
-    "signature": "promo",
-    "candidateScore": 71,
-    "confidence": 71,
-    "nameScore": 41,
-    "imageScore": null,
-    "imageStats": {
-      "max": null,
-      "median": null,
-      "min": null,
-      "pairCount": 0,
-      "hashedRecords": 0,
-      "totalRecords": 2
-    },
-    "priceStats": {
-      "min": 600,
-      "max": 2500,
-      "ratio": 4.2
-    },
-    "maxPrice": 2500,
-    "riskLevel": "low",
-    "warnings": [
-      "店舗間の画像比較データなし"
-    ],
-    "duplicateShops": [],
-    "conditionConflict": false,
-    "records": [
-      {
-        "shopId": "torecard",
-        "shopName": "トレカード秋葉原",
-        "sourceKey": "p-096@onepiecemagazine別冊focuson〝onepiecefanletter〟付録+promo",
-        "identityKey": "p-096@onepiecemagazine別冊focuson〝onepiecefanletter〟付録+promo",
-        "name": "少女 【P】【プロモ】【ONE PIECE magazine別冊 Focus on〝ONE PIECE FAN LETTER〟付録】【青】【P-096】",
-        "modelNo": "P-096",
-        "tags": [
-          "onepiecemagazine別冊focuson〝onepiecefanletter〟付録",
-          "promo"
-        ],
-        "latestPrice": 2500,
-        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/P-096.png"
-      },
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "p-096@onepiecemagazine別冊focusononepiecefanletter+promo",
-        "identityKey": "p-096@onepiecemagazine別冊focusononepiecefanletter+promo",
-        "name": "少女【プロモ】《青》 ONE PIECE magazine別冊 Focus on ONE PIECE FAN LETTER版P-096",
-        "modelNo": "ONE PIECE magazine別冊 Focus on ONE PIECE FAN LETTER版P-096",
-        "tags": [
-          "onepiecemagazine別冊focusononepiecefanletter",
-          "promo"
-        ],
-        "latestPrice": 600,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20250604_a69b2a.png"
       }
     ]
   },
