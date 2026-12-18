@@ -4879,15 +4879,15 @@
       "totalRecords": 8
     },
     "priceStats": {
-      "min": 150,
+      "min": 100,
       "max": 3000,
-      "ratio": 20
+      "ratio": 30
     },
     "maxPrice": 3000,
     "riskLevel": "high",
     "warnings": [
       "同一店舗の複数商品を含む（torecard 3件、mercard 5件）",
-      "価格差 約20倍（価格は参考情報）",
+      "価格差 約30倍（価格は参考情報）",
       "店舗間の画像比較データなし"
     ],
     "duplicateShops": [
@@ -5009,7 +5009,7 @@
           "promo",
           "プロモションパック2"
         ],
-        "latestPrice": 150,
+        "latestPrice": 100,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20221212_8fc4b1.jpg"
       }
     ]
@@ -7043,14 +7043,14 @@
     },
     "priceStats": {
       "min": 100,
-      "max": 900,
-      "ratio": 9
+      "max": 1000,
+      "ratio": 10
     },
-    "maxPrice": 900,
+    "maxPrice": 1000,
     "riskLevel": "high",
     "warnings": [
       "同一店舗の複数商品を含む（mercard 3件）",
-      "価格差 約9倍（価格は参考情報）",
+      "価格差 約10倍（価格は参考情報）",
       "店舗間の画像比較データなし"
     ],
     "duplicateShops": [
@@ -7072,7 +7072,7 @@
           "リダプロモ",
           "ワンピスマガジン特集ヒロインズ021"
         ],
-        "latestPrice": 900,
+        "latestPrice": 1000,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20261209_dbf30f.png"
       },
       {
