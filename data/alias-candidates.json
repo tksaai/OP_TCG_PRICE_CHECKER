@@ -10135,7 +10135,7 @@
           "promo",
           "プロモションパックexvol1"
         ],
-        "latestPrice": 50,
+        "latestPrice": 150,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20240420_97b499.png"
       },
       {
@@ -16597,7 +16597,7 @@
           "sp",
           "和柄sp"
         ],
-        "latestPrice": 6500,
+        "latestPrice": 6000,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20230909_5b1496.png"
       },
       {
@@ -17178,20 +17178,6 @@
     "conditionConflict": false,
     "records": [
       {
-        "shopId": "torecard",
-        "shopName": "トレカード秋葉原",
-        "sourceKey": "op04-119@parallel+sp",
-        "identityKey": "op04-119@parallel+sp",
-        "name": "ドンキホーテ・ロシナンテ 【シークレット】【SP】【パラレル】【緑】【OP04-119】",
-        "modelNo": "OP04-119",
-        "tags": [
-          "parallel",
-          "sp"
-        ],
-        "latestPrice": 4500,
-        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP04-119_p2.jpeg"
-      },
-      {
         "shopId": "mercard",
         "shopName": "メルカード",
         "sourceKey": "op04-119@op09+parallel+sp+和柄sp",
@@ -17204,8 +17190,22 @@
           "sp",
           "和柄sp"
         ],
-        "latestPrice": 3500,
+        "latestPrice": 4500,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP09/12.jpg"
+      },
+      {
+        "shopId": "torecard",
+        "shopName": "トレカード秋葉原",
+        "sourceKey": "op04-119@parallel+sp",
+        "identityKey": "op04-119@parallel+sp",
+        "name": "ドンキホーテ・ロシナンテ 【シークレット】【SP】【パラレル】【緑】【OP04-119】",
+        "modelNo": "OP04-119",
+        "tags": [
+          "parallel",
+          "sp"
+        ],
+        "latestPrice": 4500,
+        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP04-119_p2.jpeg"
       },
       {
         "shopId": "mercard",
@@ -17412,8 +17412,8 @@
     "canonicalName": "キャロット【SPパラレル】《緑》",
     "modelCode": "OP08-023",
     "signature": "parallel+prb02+sp",
-    "candidateScore": 66,
-    "confidence": 66,
+    "candidateScore": 65,
+    "confidence": 65,
     "nameScore": 11,
     "imageScore": null,
     "imageStats": {
@@ -17425,9 +17425,9 @@
       "totalRecords": 4
     },
     "priceStats": {
-      "min": 2200,
+      "min": 2000,
       "max": 4000,
-      "ratio": 1.8
+      "ratio": 2
     },
     "maxPrice": 4000,
     "riskLevel": "medium",
@@ -17504,7 +17504,7 @@
           "prb02",
           "sp"
         ],
-        "latestPrice": 2200,
+        "latestPrice": 2000,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/PRB02/103.png"
       }
     ]
@@ -20474,8 +20474,8 @@
     "canonicalName": "シャンクス【SPパラレル】《緑》 SPOP13-028『OP17』",
     "modelCode": "OP13-028",
     "signature": "parallel+sp",
-    "candidateScore": 76,
-    "confidence": 76,
+    "candidateScore": 75,
+    "confidence": 75,
     "nameScore": 50,
     "imageScore": null,
     "imageStats": {
@@ -20487,9 +20487,9 @@
       "totalRecords": 2
     },
     "priceStats": {
-      "min": 11000,
+      "min": 10000,
       "max": 17000,
-      "ratio": 1.5
+      "ratio": 1.7
     },
     "maxPrice": 17000,
     "riskLevel": "low",
@@ -20525,7 +20525,7 @@
           "parallel",
           "sp"
         ],
-        "latestPrice": 11000,
+        "latestPrice": 10000,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP17/136.png"
       }
     ]

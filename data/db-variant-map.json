@@ -1,8 +1,8 @@
 {
   "format": "op-tcg-db-variant-map",
   "version": 1,
-  "generatedAt": "2026-12-18T21:52:30.659Z",
-  "catalogGeneratedAt": "2026-12-18T19:47:18.318Z",
+  "generatedAt": "2026-12-19T11:54:30.527Z",
+  "catalogGeneratedAt": "2026-12-19T09:18:00.849Z",
   "mappings": {
     "EB01-001::EB01-001": {
       "priceKey": "eb01-001",
@@ -17769,6 +17769,41 @@
       "confirmedBy": "variant-tags",
       "cardNumber": "ST36-005",
       "variantId": "ST36-005"
+    },
+    "ST37-001::ST37-001": {
+      "priceKey": "st37-001",
+      "method": "normal-variant-tags",
+      "confirmedBy": "variant-tags",
+      "cardNumber": "ST37-001",
+      "variantId": "ST37-001"
+    },
+    "ST37-007::ST37-007": {
+      "priceKey": "st37-007",
+      "method": "normal-variant-tags",
+      "confirmedBy": "variant-tags",
+      "cardNumber": "ST37-007",
+      "variantId": "ST37-007"
+    },
+    "ST37-013::ST37-013": {
+      "priceKey": "st37-013",
+      "method": "normal-variant-tags",
+      "confirmedBy": "variant-tags",
+      "cardNumber": "ST37-013",
+      "variantId": "ST37-013"
+    },
+    "ST38-003::ST38-003": {
+      "priceKey": "st38-003",
+      "method": "normal-variant-tags",
+      "confirmedBy": "variant-tags",
+      "cardNumber": "ST38-003",
+      "variantId": "ST38-003"
+    },
+    "ST38-016::ST38-016": {
+      "priceKey": "st38-016",
+      "method": "normal-variant-tags",
+      "confirmedBy": "variant-tags",
+      "cardNumber": "ST38-016",
+      "variantId": "ST38-016"
     }
   }
 }
