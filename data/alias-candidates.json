@@ -310,15 +310,15 @@
       "totalRecords": 4
     },
     "priceStats": {
-      "min": 1400,
+      "min": 1300,
       "max": 110000,
-      "ratio": 78.6
+      "ratio": 84.6
     },
     "maxPrice": 110000,
     "riskLevel": "high",
     "warnings": [
       "同一店舗の複数商品を含む（torecard 2件、mercard 2件）",
-      "価格差 約78.6倍（価格は参考情報）",
+      "価格差 約84.6倍（価格は参考情報）",
       "店舗間の画像比較データなし"
     ],
     "duplicateShops": [
@@ -358,7 +358,7 @@
           "leader-parallel",
           "コミック"
         ],
-        "latestPrice": 80000,
+        "latestPrice": 75000,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP17/122.png"
       },
       {
@@ -384,7 +384,7 @@
         "tags": [
           "leader-parallel"
         ],
-        "latestPrice": 1400,
+        "latestPrice": 1300,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP17/142.png"
       }
     ]
@@ -782,7 +782,7 @@
           "parallel",
           "箔押し"
         ],
-        "latestPrice": 25000,
+        "latestPrice": 22000,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP18/124.png"
       },
       {
@@ -1020,7 +1020,7 @@
         "name": "モンキー・D・ルフィ【L】《赤》 ST21-001",
         "modelNo": "ST21-001",
         "tags": [],
-        "latestPrice": 150,
+        "latestPrice": 50,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/ST21/1.png"
       },
       {
@@ -5503,82 +5503,6 @@
     ]
   },
   {
-    "candidateId": "candidate_OP16-042_base",
-    "suggestedCanonicalId": "OP16-042_BASE",
-    "canonicalName": "インペルダウンの囚人【R】《青》 OP16-042",
-    "modelCode": "OP16-042",
-    "signature": "base",
-    "candidateScore": 66,
-    "confidence": 66,
-    "nameScore": 24,
-    "imageScore": null,
-    "imageStats": {
-      "max": null,
-      "median": null,
-      "min": null,
-      "pairCount": 0,
-      "hashedRecords": 1,
-      "totalRecords": 3
-    },
-    "priceStats": {
-      "min": 10,
-      "max": 1800,
-      "ratio": 180
-    },
-    "maxPrice": 1800,
-    "riskLevel": "high",
-    "warnings": [
-      "同一店舗の複数商品を含む（mercard 2件）",
-      "価格差 約180倍（価格は参考情報）",
-      "1～99円の停止・仮価格を含む可能性",
-      "店舗間の画像比較データなし"
-    ],
-    "duplicateShops": [
-      {
-        "shopId": "mercard",
-        "count": 2
-      }
-    ],
-    "conditionConflict": false,
-    "records": [
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "op16-042@トレジャレア",
-        "identityKey": "op16-042@トレジャレア",
-        "name": "インペルダウンの囚人【TR】《青》 トレジャーレア版OP16-042",
-        "modelNo": "トレジャーレア版OP16-042",
-        "tags": [
-          "トレジャレア"
-        ],
-        "latestPrice": 1800,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP16/120.png"
-      },
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "op16-042",
-        "identityKey": "op16-042",
-        "name": "インペルダウンの囚人【R】《青》 OP16-042",
-        "modelNo": "OP16-042",
-        "tags": [],
-        "latestPrice": 10,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP16/42.png"
-      },
-      {
-        "shopId": "torecard",
-        "shopName": "トレカード秋葉原",
-        "sourceKey": "op16-042",
-        "identityKey": "op16-042",
-        "name": "インペルダウンの囚人 【R】【青】【OP16-042】",
-        "modelNo": "OP16-042",
-        "tags": [],
-        "latestPrice": 10,
-        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP16-042.png"
-      }
-    ]
-  },
-  {
     "candidateId": "candidate_OP06-022_base",
     "suggestedCanonicalId": "OP06-022_BASE",
     "canonicalName": "ヤマト【L】《多色》",
@@ -5682,6 +5606,82 @@
         "tags": [],
         "latestPrice": 10,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20231119_62499f.png"
+      }
+    ]
+  },
+  {
+    "candidateId": "candidate_OP16-042_base",
+    "suggestedCanonicalId": "OP16-042_BASE",
+    "canonicalName": "インペルダウンの囚人【R】《青》 OP16-042",
+    "modelCode": "OP16-042",
+    "signature": "base",
+    "candidateScore": 66,
+    "confidence": 66,
+    "nameScore": 24,
+    "imageScore": null,
+    "imageStats": {
+      "max": null,
+      "median": null,
+      "min": null,
+      "pairCount": 0,
+      "hashedRecords": 1,
+      "totalRecords": 3
+    },
+    "priceStats": {
+      "min": 10,
+      "max": 1700,
+      "ratio": 170
+    },
+    "maxPrice": 1700,
+    "riskLevel": "high",
+    "warnings": [
+      "同一店舗の複数商品を含む（mercard 2件）",
+      "価格差 約170倍（価格は参考情報）",
+      "1～99円の停止・仮価格を含む可能性",
+      "店舗間の画像比較データなし"
+    ],
+    "duplicateShops": [
+      {
+        "shopId": "mercard",
+        "count": 2
+      }
+    ],
+    "conditionConflict": false,
+    "records": [
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "op16-042@トレジャレア",
+        "identityKey": "op16-042@トレジャレア",
+        "name": "インペルダウンの囚人【TR】《青》 トレジャーレア版OP16-042",
+        "modelNo": "トレジャーレア版OP16-042",
+        "tags": [
+          "トレジャレア"
+        ],
+        "latestPrice": 1700,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP16/120.png"
+      },
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "op16-042",
+        "identityKey": "op16-042",
+        "name": "インペルダウンの囚人【R】《青》 OP16-042",
+        "modelNo": "OP16-042",
+        "tags": [],
+        "latestPrice": 10,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP16/42.png"
+      },
+      {
+        "shopId": "torecard",
+        "shopName": "トレカード秋葉原",
+        "sourceKey": "op16-042",
+        "identityKey": "op16-042",
+        "name": "インペルダウンの囚人 【R】【青】【OP16-042】",
+        "modelNo": "OP16-042",
+        "tags": [],
+        "latestPrice": 10,
+        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP16-042.png"
       }
     ]
   },
@@ -8182,8 +8182,8 @@
     "canonicalName": "ジュエリー・ボニー【プロモ】《緑》",
     "modelCode": "ST02-007",
     "signature": "promo",
-    "candidateScore": 67,
-    "confidence": 67,
+    "candidateScore": 66,
+    "confidence": 66,
     "nameScore": 22,
     "imageScore": null,
     "imageStats": {
@@ -8195,15 +8195,15 @@
       "totalRecords": 5
     },
     "priceStats": {
-      "min": 100,
+      "min": 50,
       "max": 500,
-      "ratio": 5
+      "ratio": 10
     },
     "maxPrice": 500,
     "riskLevel": "high",
     "warnings": [
       "同一店舗の複数商品を含む（torecard 3件、mercard 2件）",
-      "価格差 約5倍（価格は参考情報）",
+      "価格差 約10倍（価格は参考情報）",
       "店舗間の画像比較データなし"
     ],
     "duplicateShops": [
@@ -8259,20 +8259,6 @@
         "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/ST02-007_p1.jpeg"
       },
       {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "st02-007@promo+スタンダドバトル",
-        "identityKey": "st02-007@promo+スタンダドバトル",
-        "name": "ジュエリー・ボニー【プロモ】《緑》 スタンダードバトル版ST02-007",
-        "modelNo": "スタンダードバトル版ST02-007",
-        "tags": [
-          "promo",
-          "スタンダドバトル"
-        ],
-        "latestPrice": 100,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20221209_4d301e.jpg"
-      },
-      {
         "shopId": "torecard",
         "shopName": "トレカード秋葉原",
         "sourceKey": "st02-007@promo+プロモションカドセット2026",
@@ -8285,6 +8271,20 @@
         ],
         "latestPrice": 100,
         "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/ST02-007_p5.png"
+      },
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "st02-007@promo+スタンダドバトル",
+        "identityKey": "st02-007@promo+スタンダドバトル",
+        "name": "ジュエリー・ボニー【プロモ】《緑》 スタンダードバトル版ST02-007",
+        "modelNo": "スタンダードバトル版ST02-007",
+        "tags": [
+          "promo",
+          "スタンダドバトル"
+        ],
+        "latestPrice": 50,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20221209_4d301e.jpg"
       }
     ]
   },
@@ -15383,21 +15383,6 @@
       {
         "shopId": "mercard",
         "shopName": "メルカード",
-        "sourceKey": "op01-016@eb05+parallel+sp",
-        "identityKey": "op01-016@eb05+parallel+sp",
-        "name": "ナミ【SPパラレル】《赤》 SPOP01-016『EB05』",
-        "modelNo": "SPOP01-016『EB05』",
-        "tags": [
-          "eb05",
-          "parallel",
-          "sp"
-        ],
-        "latestPrice": 18000,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/EB05/69.png"
-      },
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
         "sourceKey": "op01-016@op05+parallel+sp+和柄sp",
         "identityKey": "op01-016@op05+parallel+sp+和柄sp",
         "name": "ナミ【SPパラレル】《赤》 和柄SPOP01-016『OP05』",
@@ -15410,6 +15395,21 @@
         ],
         "latestPrice": 18000,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20230909_c53b9c.png"
+      },
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "op01-016@eb05+parallel+sp",
+        "identityKey": "op01-016@eb05+parallel+sp",
+        "name": "ナミ【SPパラレル】《赤》 SPOP01-016『EB05』",
+        "modelNo": "SPOP01-016『EB05』",
+        "tags": [
+          "eb05",
+          "parallel",
+          "sp"
+        ],
+        "latestPrice": 17000,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/EB05/69.png"
       },
       {
         "shopId": "mercard",
@@ -16154,8 +16154,8 @@
     "canonicalName": "ボア・ハンコック【リーダーパラレル】《多色》 OP14-041",
     "modelCode": "OP14-041",
     "signature": "leader-parallel",
-    "candidateScore": 79,
-    "confidence": 79,
+    "candidateScore": 78,
+    "confidence": 78,
     "nameScore": 59,
     "imageScore": null,
     "imageStats": {
@@ -16167,9 +16167,9 @@
       "totalRecords": 3
     },
     "priceStats": {
-      "min": 7000,
+      "min": 6500,
       "max": 9000,
-      "ratio": 1.3
+      "ratio": 1.4
     },
     "maxPrice": 9000,
     "riskLevel": "medium",
@@ -16209,7 +16209,7 @@
           "eb05",
           "leader-parallel"
         ],
-        "latestPrice": 8000,
+        "latestPrice": 7500,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/EB05/79.png"
       },
       {
@@ -16222,7 +16222,7 @@
         "tags": [
           "leader-parallel"
         ],
-        "latestPrice": 7000,
+        "latestPrice": 6500,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP14/11.png"
       }
     ]
@@ -17307,85 +17307,6 @@
     ]
   },
   {
-    "candidateId": "candidate_OP11-041_leader-parallel",
-    "suggestedCanonicalId": "OP11-041_LEADER-PARALLEL",
-    "canonicalName": "ナミ【リーダーパラレル】《多色》 OP11-041",
-    "modelCode": "OP11-041",
-    "signature": "leader-parallel",
-    "candidateScore": 77,
-    "confidence": 77,
-    "nameScore": 53,
-    "imageScore": null,
-    "imageStats": {
-      "max": null,
-      "median": null,
-      "min": null,
-      "pairCount": 0,
-      "hashedRecords": 1,
-      "totalRecords": 3
-    },
-    "priceStats": {
-      "min": 3000,
-      "max": 4000,
-      "ratio": 1.3
-    },
-    "maxPrice": 4000,
-    "riskLevel": "medium",
-    "warnings": [
-      "同一店舗の複数商品を含む（mercard 2件）",
-      "店舗間の画像比較データなし"
-    ],
-    "duplicateShops": [
-      {
-        "shopId": "mercard",
-        "count": 2
-      }
-    ],
-    "conditionConflict": false,
-    "records": [
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "op11-041@eb05+leader-parallel",
-        "identityKey": "op11-041@eb05+leader-parallel",
-        "name": "ナミ【リーダーパラレル】《多色》 OP11-041『EB05』",
-        "modelNo": "OP11-041『EB05』",
-        "tags": [
-          "eb05",
-          "leader-parallel"
-        ],
-        "latestPrice": 4000,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/EB05/75.png"
-      },
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "op11-041@leader-parallel",
-        "identityKey": "op11-041@leader-parallel",
-        "name": "ナミ【リーダーパラレル】《多色》 OP11-041",
-        "modelNo": "OP11-041",
-        "tags": [
-          "leader-parallel"
-        ],
-        "latestPrice": 3500,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP11/124.png"
-      },
-      {
-        "shopId": "torecard",
-        "shopName": "トレカード秋葉原",
-        "sourceKey": "op11-041@leader-parallel",
-        "identityKey": "op11-041@leader-parallel",
-        "name": "ナミ 【リーダーパラレル】【青】【黄】【OP11-041】",
-        "modelNo": "OP11-041",
-        "tags": [
-          "leader-parallel"
-        ],
-        "latestPrice": 3000,
-        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP11-041_p1.png"
-      }
-    ]
-  },
-  {
     "candidateId": "candidate_OP06-047_parallel_prb02_sp",
     "suggestedCanonicalId": "OP06-047_PARALLEL_PRB02_SP",
     "canonicalName": "シャーロット・プリン【SPパラレル】《青》",
@@ -17588,6 +17509,85 @@
         ],
         "latestPrice": 2000,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/PRB02/103.png"
+      }
+    ]
+  },
+  {
+    "candidateId": "candidate_OP11-041_leader-parallel",
+    "suggestedCanonicalId": "OP11-041_LEADER-PARALLEL",
+    "canonicalName": "ナミ【リーダーパラレル】《多色》 OP11-041",
+    "modelCode": "OP11-041",
+    "signature": "leader-parallel",
+    "candidateScore": 78,
+    "confidence": 78,
+    "nameScore": 53,
+    "imageScore": null,
+    "imageStats": {
+      "max": null,
+      "median": null,
+      "min": null,
+      "pairCount": 0,
+      "hashedRecords": 1,
+      "totalRecords": 3
+    },
+    "priceStats": {
+      "min": 3000,
+      "max": 3500,
+      "ratio": 1.2
+    },
+    "maxPrice": 3500,
+    "riskLevel": "medium",
+    "warnings": [
+      "同一店舗の複数商品を含む（mercard 2件）",
+      "店舗間の画像比較データなし"
+    ],
+    "duplicateShops": [
+      {
+        "shopId": "mercard",
+        "count": 2
+      }
+    ],
+    "conditionConflict": false,
+    "records": [
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "op11-041@leader-parallel",
+        "identityKey": "op11-041@leader-parallel",
+        "name": "ナミ【リーダーパラレル】《多色》 OP11-041",
+        "modelNo": "OP11-041",
+        "tags": [
+          "leader-parallel"
+        ],
+        "latestPrice": 3500,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP11/124.png"
+      },
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "op11-041@eb05+leader-parallel",
+        "identityKey": "op11-041@eb05+leader-parallel",
+        "name": "ナミ【リーダーパラレル】《多色》 OP11-041『EB05』",
+        "modelNo": "OP11-041『EB05』",
+        "tags": [
+          "eb05",
+          "leader-parallel"
+        ],
+        "latestPrice": 3500,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/EB05/75.png"
+      },
+      {
+        "shopId": "torecard",
+        "shopName": "トレカード秋葉原",
+        "sourceKey": "op11-041@leader-parallel",
+        "identityKey": "op11-041@leader-parallel",
+        "name": "ナミ 【リーダーパラレル】【青】【黄】【OP11-041】",
+        "modelNo": "OP11-041",
+        "tags": [
+          "leader-parallel"
+        ],
+        "latestPrice": 3000,
+        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP11-041_p1.png"
       }
     ]
   },
@@ -23713,9 +23713,9 @@
       "totalRecords": 2
     },
     "priceStats": {
-      "min": 1200,
+      "min": 1000,
       "max": 2000,
-      "ratio": 1.7
+      "ratio": 2
     },
     "maxPrice": 2000,
     "riskLevel": "low",
@@ -23749,7 +23749,7 @@
           "parallel",
           "青年期"
         ],
-        "latestPrice": 1200,
+        "latestPrice": 1000,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20231216_c6f71a.png"
       }
     ]
