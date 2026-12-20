@@ -1,12 +1,12 @@
 {
   "format": "op-tcg-db-catalog",
   "version": 1,
-  "generatedAt": "2026-12-19T19:08:29.653Z",
-  "syncedAt": "2026-12-19T21:10:45.602Z",
+  "generatedAt": "2026-12-20T05:07:03.156Z",
+  "syncedAt": "2026-12-20T12:00:14.828Z",
   "sourceCounts": {
     "cards": 3315,
     "manifestCards": 3315,
-    "provisionalCards": 27
+    "provisionalCards": 28
   },
   "variants": [
     {
@@ -9338,6 +9338,24 @@
       "identityTags": [],
       "provisional": true,
       "provisionalUniqueId": "EB06-017_EB06-017.png"
+    },
+    {
+      "variantKey": "EB06-018::EB06-018",
+      "cardNumber": "EB06-018",
+      "cardName": "リム",
+      "variantId": "EB06-018",
+      "variantType": "normal",
+      "variantIndex": 0,
+      "label": "仮DB: エクストラブースター EAST BLUE",
+      "getInfo": "エクストラブースター EAST BLUE【EB-06】",
+      "source": "provisional",
+      "sourceUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/info/EB06-018.png",
+      "path": "CardsWebP/Provisional/EB06/EB06-018_EB06-018.webp",
+      "fallbackPath": "CardsWebP/Provisional/EB06/EB06-018_EB06-018.webp",
+      "imageHash": null,
+      "identityTags": [],
+      "provisional": true,
+      "provisionalUniqueId": "EB06-018_EB06-018.png"
     },
     {
       "variantKey": "EB06-022::EB06-022",

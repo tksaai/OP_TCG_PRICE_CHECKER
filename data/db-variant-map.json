@@ -1,8 +1,8 @@
 {
   "format": "op-tcg-db-variant-map",
   "version": 1,
-  "generatedAt": "2026-12-19T21:10:45.834Z",
-  "catalogGeneratedAt": "2026-12-19T19:08:29.653Z",
+  "generatedAt": "2026-12-20T12:00:15.055Z",
+  "catalogGeneratedAt": "2026-12-20T05:07:03.156Z",
   "mappings": {
     "EB01-001::EB01-001": {
       "priceKey": "eb01-001",
@@ -1039,6 +1039,13 @@
       "confirmedBy": "image-path",
       "cardNumber": "EB03-035",
       "variantId": "EB03-035"
+    },
+    "EB03-037::EB03-037": {
+      "priceKey": "eb03-037",
+      "method": "image-path",
+      "confirmedBy": "image-path",
+      "cardNumber": "EB03-037",
+      "variantId": "EB03-037"
     },
     "EB03-041::EB03-041": {
       "priceKey": "eb03-041",
