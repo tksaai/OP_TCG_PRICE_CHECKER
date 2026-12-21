@@ -3772,15 +3772,15 @@
       "totalRecords": 4
     },
     "priceStats": {
-      "min": 250,
+      "min": 200,
       "max": 5000,
-      "ratio": 20
+      "ratio": 25
     },
     "maxPrice": 5000,
     "riskLevel": "high",
     "warnings": [
       "同一店舗の複数商品を含む（torecard 2件、mercard 2件）",
-      "価格差 約20倍（価格は参考情報）",
+      "価格差 約25倍（価格は参考情報）",
       "店舗間の画像比較データなし"
     ],
     "duplicateShops": [
@@ -3847,7 +3847,7 @@
         "tags": [
           "parallel"
         ],
-        "latestPrice": 250,
+        "latestPrice": 200,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP12/137.png"
       }
     ]
@@ -5240,15 +5240,15 @@
       "totalRecords": 3
     },
     "priceStats": {
-      "min": 250,
+      "min": 200,
       "max": 2000,
-      "ratio": 8
+      "ratio": 10
     },
     "maxPrice": 2000,
     "riskLevel": "high",
     "warnings": [
       "同一店舗の複数商品を含む（mercard 2件）",
-      "価格差 約8倍（価格は参考情報）",
+      "価格差 約10倍（価格は参考情報）",
       "店舗間の画像比較データなし"
     ],
     "duplicateShops": [
@@ -5296,7 +5296,7 @@
         "tags": [
           "leader-parallel"
         ],
-        "latestPrice": 250,
+        "latestPrice": 200,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/EB03/EB03-001_p1.png"
       }
     ]
@@ -7043,14 +7043,14 @@
     },
     "priceStats": {
       "min": 100,
-      "max": 1000,
-      "ratio": 10
+      "max": 900,
+      "ratio": 9
     },
-    "maxPrice": 1000,
+    "maxPrice": 900,
     "riskLevel": "high",
     "warnings": [
       "同一店舗の複数商品を含む（mercard 3件）",
-      "価格差 約10倍（価格は参考情報）",
+      "価格差 約9倍（価格は参考情報）",
       "店舗間の画像比較データなし"
     ],
     "duplicateShops": [
@@ -7072,7 +7072,7 @@
           "リダプロモ",
           "ワンピスマガジン特集ヒロインズ021"
         ],
-        "latestPrice": 1000,
+        "latestPrice": 900,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20261209_dbf30f.png"
       },
       {
@@ -7322,15 +7322,15 @@
       "totalRecords": 3
     },
     "priceStats": {
-      "min": 250,
+      "min": 200,
       "max": 800,
-      "ratio": 3.2
+      "ratio": 4
     },
     "maxPrice": 800,
     "riskLevel": "high",
     "warnings": [
       "同一店舗の複数商品を含む（mercard 2件）",
-      "価格差 約3.2倍（価格は参考情報）",
+      "価格差 約4倍（価格は参考情報）",
       "店舗間の画像比較データなし"
     ],
     "duplicateShops": [
@@ -7380,7 +7380,7 @@
           "promo",
           "プロモションパックexvol5"
         ],
-        "latestPrice": 250,
+        "latestPrice": 200,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20260930_93c0b2.jpg"
       }
     ]
@@ -7715,91 +7715,6 @@
         ],
         "latestPrice": 100,
         "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/20240909_70e1e5.jpg"
-      }
-    ]
-  },
-  {
-    "candidateId": "candidate_P-149_promo",
-    "suggestedCanonicalId": "P-149_PROMO",
-    "canonicalName": "Mr.5(ジェム)【プロモ】《黒》 プロモーションカードセット2026Vol.2版P-149",
-    "modelCode": "P-149",
-    "signature": "promo",
-    "candidateScore": 67,
-    "confidence": 67,
-    "nameScore": 23,
-    "imageScore": null,
-    "imageStats": {
-      "max": null,
-      "median": null,
-      "min": null,
-      "pairCount": 0,
-      "hashedRecords": 0,
-      "totalRecords": 3
-    },
-    "priceStats": {
-      "min": 100,
-      "max": 600,
-      "ratio": 6
-    },
-    "maxPrice": 600,
-    "riskLevel": "high",
-    "warnings": [
-      "同一店舗の複数商品を含む（mercard 2件）",
-      "価格差 約6倍（価格は参考情報）",
-      "店舗間の画像比較データなし"
-    ],
-    "duplicateShops": [
-      {
-        "shopId": "mercard",
-        "count": 2
-      }
-    ],
-    "conditionConflict": false,
-    "records": [
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "p-149@liveactioneditionvol2バロックワクス+promo+ジェム",
-        "identityKey": "p-149@liveactioneditionvol2バロックワクス+promo+ジェム",
-        "name": "Mr.5(ジェム)【プロモ】《黒》 Live Action Edition vol.2 バロックワークス版P-149",
-        "modelNo": "Live Action Edition vol.2 バロックワークス版P-149",
-        "tags": [
-          "liveactioneditionvol2バロックワクス",
-          "promo",
-          "ジェム"
-        ],
-        "latestPrice": 600,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20260801_82c050.png"
-      },
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "p-149@promo+ジェム+プロモションカドセット2026vol2",
-        "identityKey": "p-149@promo+ジェム+プロモションカドセット2026vol2",
-        "name": "Mr.5(ジェム)【プロモ】《黒》 プロモーションカードセット2026Vol.2版P-149",
-        "modelNo": "プロモーションカードセット2026Vol.2版P-149",
-        "tags": [
-          "promo",
-          "ジェム",
-          "プロモションカドセット2026vol2"
-        ],
-        "latestPrice": 300,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/2026/14.jpg"
-      },
-      {
-        "shopId": "torecard",
-        "shopName": "トレカード秋葉原",
-        "sourceKey": "p-149@promo+ジェム+プロモションカドセット2026vol2",
-        "identityKey": "p-149@promo+ジェム+プロモションカドセット2026vol2",
-        "name": "Mr.5(ジェム) 【P】【プロモ】【プロモーションカードセット2026 Vol.2】【黒】【P-149】",
-        "modelNo": "プロモーションカードセット2026Vol.2版P-149",
-        "tags": [
-          "promo",
-          "ジェム",
-          "プロモションカドセット2026vol2"
-        ],
-        "latestPrice": 100,
-        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/P-149_x1.jpg"
       }
     ]
   },
@@ -8173,6 +8088,91 @@
         ],
         "latestPrice": 10,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20240811_168a13.jpg"
+      }
+    ]
+  },
+  {
+    "candidateId": "candidate_P-149_promo",
+    "suggestedCanonicalId": "P-149_PROMO",
+    "canonicalName": "Mr.5(ジェム)【プロモ】《黒》 プロモーションカードセット2026Vol.2版P-149",
+    "modelCode": "P-149",
+    "signature": "promo",
+    "candidateScore": 67,
+    "confidence": 67,
+    "nameScore": 23,
+    "imageScore": null,
+    "imageStats": {
+      "max": null,
+      "median": null,
+      "min": null,
+      "pairCount": 0,
+      "hashedRecords": 0,
+      "totalRecords": 3
+    },
+    "priceStats": {
+      "min": 100,
+      "max": 500,
+      "ratio": 5
+    },
+    "maxPrice": 500,
+    "riskLevel": "high",
+    "warnings": [
+      "同一店舗の複数商品を含む（mercard 2件）",
+      "価格差 約5倍（価格は参考情報）",
+      "店舗間の画像比較データなし"
+    ],
+    "duplicateShops": [
+      {
+        "shopId": "mercard",
+        "count": 2
+      }
+    ],
+    "conditionConflict": false,
+    "records": [
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "p-149@liveactioneditionvol2バロックワクス+promo+ジェム",
+        "identityKey": "p-149@liveactioneditionvol2バロックワクス+promo+ジェム",
+        "name": "Mr.5(ジェム)【プロモ】《黒》 Live Action Edition vol.2 バロックワークス版P-149",
+        "modelNo": "Live Action Edition vol.2 バロックワークス版P-149",
+        "tags": [
+          "liveactioneditionvol2バロックワクス",
+          "promo",
+          "ジェム"
+        ],
+        "latestPrice": 500,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20260801_82c050.png"
+      },
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "p-149@promo+ジェム+プロモションカドセット2026vol2",
+        "identityKey": "p-149@promo+ジェム+プロモションカドセット2026vol2",
+        "name": "Mr.5(ジェム)【プロモ】《黒》 プロモーションカードセット2026Vol.2版P-149",
+        "modelNo": "プロモーションカードセット2026Vol.2版P-149",
+        "tags": [
+          "promo",
+          "ジェム",
+          "プロモションカドセット2026vol2"
+        ],
+        "latestPrice": 300,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/2026/14.jpg"
+      },
+      {
+        "shopId": "torecard",
+        "shopName": "トレカード秋葉原",
+        "sourceKey": "p-149@promo+ジェム+プロモションカドセット2026vol2",
+        "identityKey": "p-149@promo+ジェム+プロモションカドセット2026vol2",
+        "name": "Mr.5(ジェム) 【P】【プロモ】【プロモーションカードセット2026 Vol.2】【黒】【P-149】",
+        "modelNo": "プロモーションカードセット2026Vol.2版P-149",
+        "tags": [
+          "promo",
+          "ジェム",
+          "プロモションカドセット2026vol2"
+        ],
+        "latestPrice": 100,
+        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/P-149_x1.jpg"
       }
     ]
   },
@@ -8931,88 +8931,6 @@
     ]
   },
   {
-    "candidateId": "candidate_P-144_promo",
-    "suggestedCanonicalId": "P-144_PROMO",
-    "canonicalName": "ミス・オールサンデー【プロモ】《黒》 プロモーションカードセット2026Vol.2版P-144",
-    "modelCode": "P-144",
-    "signature": "promo",
-    "candidateScore": 67,
-    "confidence": 67,
-    "nameScore": 25,
-    "imageScore": null,
-    "imageStats": {
-      "max": null,
-      "median": null,
-      "min": null,
-      "pairCount": 0,
-      "hashedRecords": 0,
-      "totalRecords": 3
-    },
-    "priceStats": {
-      "min": 50,
-      "max": 300,
-      "ratio": 6
-    },
-    "maxPrice": 300,
-    "riskLevel": "high",
-    "warnings": [
-      "同一店舗の複数商品を含む（mercard 2件）",
-      "価格差 約6倍（価格は参考情報）",
-      "店舗間の画像比較データなし"
-    ],
-    "duplicateShops": [
-      {
-        "shopId": "mercard",
-        "count": 2
-      }
-    ],
-    "conditionConflict": false,
-    "records": [
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "p-144@liveactioneditionvol2バロックワクス+promo",
-        "identityKey": "p-144@liveactioneditionvol2バロックワクス+promo",
-        "name": "ミス・オールサンデー【プロモ】《黒》 Live Action Edition vol.2 バロックワークス版P-144",
-        "modelNo": "Live Action Edition vol.2 バロックワークス版P-144",
-        "tags": [
-          "liveactioneditionvol2バロックワクス",
-          "promo"
-        ],
-        "latestPrice": 300,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20260801_44a3e8.png"
-      },
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "p-144@promo+プロモションカドセット2026vol2",
-        "identityKey": "p-144@promo+プロモションカドセット2026vol2",
-        "name": "ミス・オールサンデー【プロモ】《黒》 プロモーションカードセット2026Vol.2版P-144",
-        "modelNo": "プロモーションカードセット2026Vol.2版P-144",
-        "tags": [
-          "promo",
-          "プロモションカドセット2026vol2"
-        ],
-        "latestPrice": 50,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/2026/9.jpg"
-      },
-      {
-        "shopId": "torecard",
-        "shopName": "トレカード秋葉原",
-        "sourceKey": "p-144@promo+プロモションカドセット2026vol2",
-        "identityKey": "p-144@promo+プロモションカドセット2026vol2",
-        "name": "ミス・オールサンデー 【P】【プロモ】【プロモーションカードセット2026 Vol.2】【黒】【P-144】",
-        "modelNo": "プロモーションカードセット2026Vol.2版P-144",
-        "tags": [
-          "promo",
-          "プロモションカドセット2026vol2"
-        ],
-        "latestPrice": 50,
-        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/P-144_x1.jpg"
-      }
-    ]
-  },
-  {
     "candidateId": "candidate_P-100_promo",
     "suggestedCanonicalId": "P-100_PROMO",
     "canonicalName": "マーシャル・D・ティーチ【プロモ】《黒》 テーマプロモーションパック新四皇版P-100",
@@ -9685,7 +9603,7 @@
           "promo",
           "プロモションパック5"
         ],
-        "latestPrice": 30,
+        "latestPrice": 50,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20240406_b35db0.png"
       },
       {
@@ -9799,6 +9717,88 @@
         ],
         "latestPrice": 10,
         "imageUrl": ""
+      }
+    ]
+  },
+  {
+    "candidateId": "candidate_P-144_promo",
+    "suggestedCanonicalId": "P-144_PROMO",
+    "canonicalName": "ミス・オールサンデー【プロモ】《黒》 プロモーションカードセット2026Vol.2版P-144",
+    "modelCode": "P-144",
+    "signature": "promo",
+    "candidateScore": 67,
+    "confidence": 67,
+    "nameScore": 25,
+    "imageScore": null,
+    "imageStats": {
+      "max": null,
+      "median": null,
+      "min": null,
+      "pairCount": 0,
+      "hashedRecords": 0,
+      "totalRecords": 3
+    },
+    "priceStats": {
+      "min": 50,
+      "max": 250,
+      "ratio": 5
+    },
+    "maxPrice": 250,
+    "riskLevel": "high",
+    "warnings": [
+      "同一店舗の複数商品を含む（mercard 2件）",
+      "価格差 約5倍（価格は参考情報）",
+      "店舗間の画像比較データなし"
+    ],
+    "duplicateShops": [
+      {
+        "shopId": "mercard",
+        "count": 2
+      }
+    ],
+    "conditionConflict": false,
+    "records": [
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "p-144@liveactioneditionvol2バロックワクス+promo",
+        "identityKey": "p-144@liveactioneditionvol2バロックワクス+promo",
+        "name": "ミス・オールサンデー【プロモ】《黒》 Live Action Edition vol.2 バロックワークス版P-144",
+        "modelNo": "Live Action Edition vol.2 バロックワークス版P-144",
+        "tags": [
+          "liveactioneditionvol2バロックワクス",
+          "promo"
+        ],
+        "latestPrice": 250,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20260801_44a3e8.png"
+      },
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "p-144@promo+プロモションカドセット2026vol2",
+        "identityKey": "p-144@promo+プロモションカドセット2026vol2",
+        "name": "ミス・オールサンデー【プロモ】《黒》 プロモーションカードセット2026Vol.2版P-144",
+        "modelNo": "プロモーションカードセット2026Vol.2版P-144",
+        "tags": [
+          "promo",
+          "プロモションカドセット2026vol2"
+        ],
+        "latestPrice": 50,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/2026/9.jpg"
+      },
+      {
+        "shopId": "torecard",
+        "shopName": "トレカード秋葉原",
+        "sourceKey": "p-144@promo+プロモションカドセット2026vol2",
+        "identityKey": "p-144@promo+プロモションカドセット2026vol2",
+        "name": "ミス・オールサンデー 【P】【プロモ】【プロモーションカードセット2026 Vol.2】【黒】【P-144】",
+        "modelNo": "プロモーションカードセット2026Vol.2版P-144",
+        "tags": [
+          "promo",
+          "プロモションカドセット2026vol2"
+        ],
+        "latestPrice": 50,
+        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/P-144_x1.jpg"
       }
     ]
   },
@@ -20413,8 +20413,8 @@
     "canonicalName": "ゼウス【SPパラレル】《黄》 SPOP11-106『EB04』",
     "modelCode": "OP11-106",
     "signature": "parallel+sp",
-    "candidateScore": 76,
-    "confidence": 76,
+    "candidateScore": 75,
+    "confidence": 75,
     "nameScore": 47,
     "imageScore": null,
     "imageStats": {
@@ -20426,9 +20426,9 @@
       "totalRecords": 2
     },
     "priceStats": {
-      "min": 20000,
+      "min": 18000,
       "max": 24000,
-      "ratio": 1.2
+      "ratio": 1.3
     },
     "maxPrice": 24000,
     "riskLevel": "low",
@@ -20464,7 +20464,7 @@
           "parallel",
           "sp"
         ],
-        "latestPrice": 20000,
+        "latestPrice": 18000,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/EB04/68.png"
       }
     ]
@@ -21465,6 +21465,68 @@
     ]
   },
   {
+    "candidateId": "candidate_OP03-008_parallel_sp",
+    "suggestedCanonicalId": "OP03-008_PARALLEL_SP",
+    "canonicalName": "バギー【SPパラレル】《赤》 SPOP03-008『OP06』",
+    "modelCode": "OP03-008",
+    "signature": "parallel+sp",
+    "candidateScore": 73,
+    "confidence": 73,
+    "nameScore": 35,
+    "imageScore": null,
+    "imageStats": {
+      "max": null,
+      "median": null,
+      "min": null,
+      "pairCount": 0,
+      "hashedRecords": 0,
+      "totalRecords": 2
+    },
+    "priceStats": {
+      "min": 5000,
+      "max": 6000,
+      "ratio": 1.2
+    },
+    "maxPrice": 6000,
+    "riskLevel": "low",
+    "warnings": [
+      "店舗間の画像比較データなし"
+    ],
+    "duplicateShops": [],
+    "conditionConflict": false,
+    "records": [
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "op03-008@op06+parallel+sp",
+        "identityKey": "op03-008@op06+parallel+sp",
+        "name": "バギー【SPパラレル】《赤》 SPOP03-008『OP06』",
+        "modelNo": "SPOP03-008『OP06』",
+        "tags": [
+          "op06",
+          "parallel",
+          "sp"
+        ],
+        "latestPrice": 6000,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20231124_7913e1.png"
+      },
+      {
+        "shopId": "torecard",
+        "shopName": "トレカード秋葉原",
+        "sourceKey": "op03-008@parallel+sp",
+        "identityKey": "op03-008@parallel+sp",
+        "name": "バギー 【UC】【SP】【パラレル】【赤】【OP03-008】",
+        "modelNo": "OP03-008",
+        "tags": [
+          "parallel",
+          "sp"
+        ],
+        "latestPrice": 5000,
+        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP03-008_p1.jpeg"
+      }
+    ]
+  },
+  {
     "candidateId": "candidate_ST03-009_wanted",
     "suggestedCanonicalId": "ST03-009_WANTED",
     "canonicalName": "WANTEDドンキホーテ・ドフラミンゴ【SR】《青》 SPST03-009『OP03』手配書",
@@ -21956,68 +22018,6 @@
     ]
   },
   {
-    "candidateId": "candidate_OP03-008_parallel_sp",
-    "suggestedCanonicalId": "OP03-008_PARALLEL_SP",
-    "canonicalName": "バギー【SPパラレル】《赤》 SPOP03-008『OP06』",
-    "modelCode": "OP03-008",
-    "signature": "parallel+sp",
-    "candidateScore": 73,
-    "confidence": 73,
-    "nameScore": 35,
-    "imageScore": null,
-    "imageStats": {
-      "max": null,
-      "median": null,
-      "min": null,
-      "pairCount": 0,
-      "hashedRecords": 0,
-      "totalRecords": 2
-    },
-    "priceStats": {
-      "min": 4000,
-      "max": 5000,
-      "ratio": 1.3
-    },
-    "maxPrice": 5000,
-    "riskLevel": "low",
-    "warnings": [
-      "店舗間の画像比較データなし"
-    ],
-    "duplicateShops": [],
-    "conditionConflict": false,
-    "records": [
-      {
-        "shopId": "torecard",
-        "shopName": "トレカード秋葉原",
-        "sourceKey": "op03-008@parallel+sp",
-        "identityKey": "op03-008@parallel+sp",
-        "name": "バギー 【UC】【SP】【パラレル】【赤】【OP03-008】",
-        "modelNo": "OP03-008",
-        "tags": [
-          "parallel",
-          "sp"
-        ],
-        "latestPrice": 5000,
-        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP03-008_p1.jpeg"
-      },
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "op03-008@op06+parallel+sp",
-        "identityKey": "op03-008@op06+parallel+sp",
-        "name": "バギー【SPパラレル】《赤》 SPOP03-008『OP06』",
-        "modelNo": "SPOP03-008『OP06』",
-        "tags": [
-          "op06",
-          "parallel",
-          "sp"
-        ],
-        "latestPrice": 4000,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20231124_7913e1.png"
-      }
-    ]
-  },
-  {
     "candidateId": "candidate_ST18-001_parallel_sp",
     "suggestedCanonicalId": "ST18-001_PARALLEL_SP",
     "canonicalName": "ウソ八【SPパラレル】《紫》 SPST18-001『OP10』",
@@ -22394,6 +22394,68 @@
     ]
   },
   {
+    "candidateId": "candidate_OP09-037_parallel_sp",
+    "suggestedCanonicalId": "OP09-037_PARALLEL_SP",
+    "canonicalName": "リム【SPパラレル】《緑》 SPOP09-037『OP12』",
+    "modelCode": "OP09-037",
+    "signature": "parallel+sp",
+    "candidateScore": 77,
+    "confidence": 77,
+    "nameScore": 50,
+    "imageScore": null,
+    "imageStats": {
+      "max": null,
+      "median": null,
+      "min": null,
+      "pairCount": 0,
+      "hashedRecords": 0,
+      "totalRecords": 2
+    },
+    "priceStats": {
+      "min": 3500,
+      "max": 4000,
+      "ratio": 1.1
+    },
+    "maxPrice": 4000,
+    "riskLevel": "low",
+    "warnings": [
+      "店舗間の画像比較データなし"
+    ],
+    "duplicateShops": [],
+    "conditionConflict": false,
+    "records": [
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "op09-037@op12+parallel+sp",
+        "identityKey": "op09-037@op12+parallel+sp",
+        "name": "リム【SPパラレル】《緑》 SPOP09-037『OP12』",
+        "modelNo": "SPOP09-037『OP12』",
+        "tags": [
+          "op12",
+          "parallel",
+          "sp"
+        ],
+        "latestPrice": 4000,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP12/124.png"
+      },
+      {
+        "shopId": "torecard",
+        "shopName": "トレカード秋葉原",
+        "sourceKey": "op09-037@parallel+sp",
+        "identityKey": "op09-037@parallel+sp",
+        "name": "リム 【SR】【SP】【パラレル】【緑】【OP09-037】",
+        "modelNo": "OP09-037",
+        "tags": [
+          "parallel",
+          "sp"
+        ],
+        "latestPrice": 3500,
+        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP09-037_p2.png"
+      }
+    ]
+  },
+  {
     "candidateId": "candidate_OP10-030_parallel_sp",
     "suggestedCanonicalId": "OP10-030_PARALLEL_SP",
     "canonicalName": "スモーカー【SPパラレル】《緑》 SPOP10-030『OP13』",
@@ -22452,6 +22514,68 @@
         ],
         "latestPrice": 2500,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP13/14.png"
+      }
+    ]
+  },
+  {
+    "candidateId": "candidate_OP09-005_parallel_sp",
+    "suggestedCanonicalId": "OP09-005_PARALLEL_SP",
+    "canonicalName": "シルバーズ・レイリー【SPパラレル】《赤》 SPOP09-005『OP11』",
+    "modelCode": "OP09-005",
+    "signature": "parallel+sp",
+    "candidateScore": 70,
+    "confidence": 70,
+    "nameScore": 22,
+    "imageScore": null,
+    "imageStats": {
+      "max": null,
+      "median": null,
+      "min": null,
+      "pairCount": 0,
+      "hashedRecords": 0,
+      "totalRecords": 2
+    },
+    "priceStats": {
+      "min": 3500,
+      "max": 4000,
+      "ratio": 1.1
+    },
+    "maxPrice": 4000,
+    "riskLevel": "low",
+    "warnings": [
+      "店舗間の画像比較データなし"
+    ],
+    "duplicateShops": [],
+    "conditionConflict": false,
+    "records": [
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "op09-005@op11+parallel+sp",
+        "identityKey": "op09-005@op11+parallel+sp",
+        "name": "シルバーズ・レイリー【SPパラレル】《赤》 SPOP09-005『OP11』",
+        "modelNo": "SPOP09-005『OP11』",
+        "tags": [
+          "op11",
+          "parallel",
+          "sp"
+        ],
+        "latestPrice": 4000,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP11/129.png"
+      },
+      {
+        "shopId": "torecard",
+        "shopName": "トレカード秋葉原",
+        "sourceKey": "op09-005@parallel+sp",
+        "identityKey": "op09-005@parallel+sp",
+        "name": "シルバーズ・レイリー 【R】【SP】【パラレル】【赤】【OP09-005】",
+        "modelNo": "OP09-005",
+        "tags": [
+          "parallel",
+          "sp"
+        ],
+        "latestPrice": 3500,
+        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP09-005_p1.png"
       }
     ]
   },
@@ -22642,68 +22766,6 @@
     ]
   },
   {
-    "candidateId": "candidate_OP09-037_parallel_sp",
-    "suggestedCanonicalId": "OP09-037_PARALLEL_SP",
-    "canonicalName": "リム【SPパラレル】《緑》 SPOP09-037『OP12』",
-    "modelCode": "OP09-037",
-    "signature": "parallel+sp",
-    "candidateScore": 77,
-    "confidence": 77,
-    "nameScore": 50,
-    "imageScore": null,
-    "imageStats": {
-      "max": null,
-      "median": null,
-      "min": null,
-      "pairCount": 0,
-      "hashedRecords": 0,
-      "totalRecords": 2
-    },
-    "priceStats": {
-      "min": 3000,
-      "max": 3500,
-      "ratio": 1.2
-    },
-    "maxPrice": 3500,
-    "riskLevel": "low",
-    "warnings": [
-      "店舗間の画像比較データなし"
-    ],
-    "duplicateShops": [],
-    "conditionConflict": false,
-    "records": [
-      {
-        "shopId": "torecard",
-        "shopName": "トレカード秋葉原",
-        "sourceKey": "op09-037@parallel+sp",
-        "identityKey": "op09-037@parallel+sp",
-        "name": "リム 【SR】【SP】【パラレル】【緑】【OP09-037】",
-        "modelNo": "OP09-037",
-        "tags": [
-          "parallel",
-          "sp"
-        ],
-        "latestPrice": 3500,
-        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP09-037_p2.png"
-      },
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "op09-037@op12+parallel+sp",
-        "identityKey": "op09-037@op12+parallel+sp",
-        "name": "リム【SPパラレル】《緑》 SPOP09-037『OP12』",
-        "modelNo": "SPOP09-037『OP12』",
-        "tags": [
-          "op12",
-          "parallel",
-          "sp"
-        ],
-        "latestPrice": 3000,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP12/124.png"
-      }
-    ]
-  },
-  {
     "candidateId": "candidate_OP07-111_parallel_sp",
     "suggestedCanonicalId": "OP07-111_PARALLEL_SP",
     "canonicalName": "リリス【SPパラレル】《黄》 SPOP07-111『OP13』",
@@ -22762,68 +22824,6 @@
         ],
         "latestPrice": 2800,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP13/18.png"
-      }
-    ]
-  },
-  {
-    "candidateId": "candidate_OP09-005_parallel_sp",
-    "suggestedCanonicalId": "OP09-005_PARALLEL_SP",
-    "canonicalName": "シルバーズ・レイリー【SPパラレル】《赤》 SPOP09-005『OP11』",
-    "modelCode": "OP09-005",
-    "signature": "parallel+sp",
-    "candidateScore": 70,
-    "confidence": 70,
-    "nameScore": 22,
-    "imageScore": null,
-    "imageStats": {
-      "max": null,
-      "median": null,
-      "min": null,
-      "pairCount": 0,
-      "hashedRecords": 0,
-      "totalRecords": 2
-    },
-    "priceStats": {
-      "min": 3500,
-      "max": 3500,
-      "ratio": 1
-    },
-    "maxPrice": 3500,
-    "riskLevel": "low",
-    "warnings": [
-      "店舗間の画像比較データなし"
-    ],
-    "duplicateShops": [],
-    "conditionConflict": false,
-    "records": [
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "op09-005@op11+parallel+sp",
-        "identityKey": "op09-005@op11+parallel+sp",
-        "name": "シルバーズ・レイリー【SPパラレル】《赤》 SPOP09-005『OP11』",
-        "modelNo": "SPOP09-005『OP11』",
-        "tags": [
-          "op11",
-          "parallel",
-          "sp"
-        ],
-        "latestPrice": 3500,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP11/129.png"
-      },
-      {
-        "shopId": "torecard",
-        "shopName": "トレカード秋葉原",
-        "sourceKey": "op09-005@parallel+sp",
-        "identityKey": "op09-005@parallel+sp",
-        "name": "シルバーズ・レイリー 【R】【SP】【パラレル】【赤】【OP09-005】",
-        "modelNo": "OP09-005",
-        "tags": [
-          "parallel",
-          "sp"
-        ],
-        "latestPrice": 3500,
-        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP09-005_p1.png"
       }
     ]
   },
@@ -24250,8 +24250,8 @@
     "canonicalName": "トニートニー・チョッパー【プロモ】《赤》 「CHOPPER&#8217;s (チョッパーズ)」コミックス第1巻版EB02-003",
     "modelCode": "EB02-003",
     "signature": "promo",
-    "candidateScore": 73,
-    "confidence": 73,
+    "candidateScore": 72,
+    "confidence": 72,
     "nameScore": 43,
     "imageScore": null,
     "imageStats": {
@@ -24263,9 +24263,9 @@
       "totalRecords": 2
     },
     "priceStats": {
-      "min": 400,
+      "min": 300,
       "max": 1200,
-      "ratio": 3
+      "ratio": 4
     },
     "maxPrice": 1200,
     "riskLevel": "low",
@@ -24301,7 +24301,7 @@
           "promo",
           "コミックス第1巻"
         ],
-        "latestPrice": 400,
+        "latestPrice": 300,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20260424_e80ab6.jpg"
       }
     ]
