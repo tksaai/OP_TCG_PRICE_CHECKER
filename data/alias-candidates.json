@@ -24068,8 +24068,8 @@
     "canonicalName": "ダグラス・バレット【プロモ】《紫》※JUDGE 公認ジャッジ版OP13-068",
     "modelCode": "OP13-068",
     "signature": "judge",
-    "candidateScore": 69,
-    "confidence": 69,
+    "candidateScore": 70,
+    "confidence": 70,
     "nameScore": 22,
     "imageScore": null,
     "imageStats": {
@@ -24081,9 +24081,9 @@
       "totalRecords": 2
     },
     "priceStats": {
-      "min": 800,
+      "min": 1200,
       "max": 1300,
-      "ratio": 1.6
+      "ratio": 1.1
     },
     "maxPrice": 1300,
     "riskLevel": "low",
@@ -24117,7 +24117,7 @@
         "tags": [
           "judge"
         ],
-        "latestPrice": 800,
+        "latestPrice": 1200,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20260417_eb06ba.png"
       }
     ]
@@ -24245,6 +24245,67 @@
     ]
   },
   {
+    "candidateId": "candidate_P-107_promo",
+    "suggestedCanonicalId": "P-107_PROMO",
+    "canonicalName": "ゴール・D・ロジャー【プロモ】《紫》 交流会配布版P-107",
+    "modelCode": "P-107",
+    "signature": "promo",
+    "candidateScore": 73,
+    "confidence": 73,
+    "nameScore": 47,
+    "imageScore": null,
+    "imageStats": {
+      "max": null,
+      "median": null,
+      "min": null,
+      "pairCount": 0,
+      "hashedRecords": 0,
+      "totalRecords": 2
+    },
+    "priceStats": {
+      "min": 300,
+      "max": 1200,
+      "ratio": 4
+    },
+    "maxPrice": 1200,
+    "riskLevel": "low",
+    "warnings": [
+      "店舗間の画像比較データなし"
+    ],
+    "duplicateShops": [],
+    "conditionConflict": false,
+    "records": [
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "p-107@promo+交流会配布",
+        "identityKey": "p-107@promo+交流会配布",
+        "name": "ゴール・D・ロジャー【プロモ】《紫》 交流会配布版P-107",
+        "modelNo": "交流会配布版P-107",
+        "tags": [
+          "promo",
+          "交流会配布"
+        ],
+        "latestPrice": 1200,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20250820_9fc2b7.png"
+      },
+      {
+        "shopId": "torecard",
+        "shopName": "トレカード秋葉原",
+        "sourceKey": "p-107@promo+交流会",
+        "identityKey": "p-107@promo+交流会",
+        "name": "ゴール・D・ロジャー 【P】【プロモ】【交流会】【紫】【P-107】",
+        "modelNo": "P-107",
+        "tags": [
+          "promo",
+          "交流会"
+        ],
+        "latestPrice": 300,
+        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/P-107.png"
+      }
+    ]
+  },
+  {
     "candidateId": "candidate_EB02-003_promo",
     "suggestedCanonicalId": "EB02-003_PROMO",
     "canonicalName": "トニートニー・チョッパー【プロモ】《赤》 「CHOPPER&#8217;s (チョッパーズ)」コミックス第1巻版EB02-003",
@@ -24364,67 +24425,6 @@
         ],
         "latestPrice": 100,
         "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/P-109.png"
-      }
-    ]
-  },
-  {
-    "candidateId": "candidate_P-107_promo",
-    "suggestedCanonicalId": "P-107_PROMO",
-    "canonicalName": "ゴール・D・ロジャー【プロモ】《紫》 交流会配布版P-107",
-    "modelCode": "P-107",
-    "signature": "promo",
-    "candidateScore": 73,
-    "confidence": 73,
-    "nameScore": 47,
-    "imageScore": null,
-    "imageStats": {
-      "max": null,
-      "median": null,
-      "min": null,
-      "pairCount": 0,
-      "hashedRecords": 0,
-      "totalRecords": 2
-    },
-    "priceStats": {
-      "min": 300,
-      "max": 1100,
-      "ratio": 3.7
-    },
-    "maxPrice": 1100,
-    "riskLevel": "low",
-    "warnings": [
-      "店舗間の画像比較データなし"
-    ],
-    "duplicateShops": [],
-    "conditionConflict": false,
-    "records": [
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "p-107@promo+交流会配布",
-        "identityKey": "p-107@promo+交流会配布",
-        "name": "ゴール・D・ロジャー【プロモ】《紫》 交流会配布版P-107",
-        "modelNo": "交流会配布版P-107",
-        "tags": [
-          "promo",
-          "交流会配布"
-        ],
-        "latestPrice": 1100,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20250820_9fc2b7.png"
-      },
-      {
-        "shopId": "torecard",
-        "shopName": "トレカード秋葉原",
-        "sourceKey": "p-107@promo+交流会",
-        "identityKey": "p-107@promo+交流会",
-        "name": "ゴール・D・ロジャー 【P】【プロモ】【交流会】【紫】【P-107】",
-        "modelNo": "P-107",
-        "tags": [
-          "promo",
-          "交流会"
-        ],
-        "latestPrice": 300,
-        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/P-107.png"
       }
     ]
   },
