@@ -14999,10 +14999,10 @@
     },
     "priceStats": {
       "min": 12000,
-      "max": 35000,
-      "ratio": 2.9
+      "max": 30000,
+      "ratio": 2.5
     },
-    "maxPrice": 35000,
+    "maxPrice": 30000,
     "riskLevel": "medium",
     "warnings": [
       "同一店舗の複数商品を含む（mercard 2件）",
@@ -15029,7 +15029,7 @@
           "sp",
           "和柄sp"
         ],
-        "latestPrice": 35000,
+        "latestPrice": 30000,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP09/16.jpg"
       },
       {
@@ -21298,9 +21298,9 @@
       "totalRecords": 2
     },
     "priceStats": {
-      "min": 5500,
+      "min": 5000,
       "max": 6000,
-      "ratio": 1.1
+      "ratio": 1.2
     },
     "maxPrice": 6000,
     "riskLevel": "low",
@@ -21336,7 +21336,7 @@
           "parallel",
           "sp"
         ],
-        "latestPrice": 5500,
+        "latestPrice": 5000,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/EB04/66.png"
       }
     ]

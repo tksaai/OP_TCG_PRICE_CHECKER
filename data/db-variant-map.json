@@ -1,8 +1,8 @@
 {
   "format": "op-tcg-db-variant-map",
   "version": 1,
-  "generatedAt": "2026-12-22T22:57:39.959Z",
-  "catalogGeneratedAt": "2026-12-22T19:22:53.964Z",
+  "generatedAt": "2026-12-23T13:36:43.821Z",
+  "catalogGeneratedAt": "2026-12-23T10:09:05.133Z",
   "mappings": {
     "EB01-001::EB01-001": {
       "priceKey": "eb01-001",
@@ -17811,6 +17811,13 @@
       "confirmedBy": "variant-tags",
       "cardNumber": "ST37-007",
       "variantId": "ST37-007"
+    },
+    "ST37-009::ST37-009": {
+      "priceKey": "st37-009",
+      "method": "normal-variant-tags",
+      "confirmedBy": "variant-tags",
+      "cardNumber": "ST37-009",
+      "variantId": "ST37-009"
     },
     "ST37-013::ST37-013": {
       "priceKey": "st37-013",
