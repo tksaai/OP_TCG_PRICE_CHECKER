@@ -821,7 +821,7 @@
         "tags": [
           "parallel"
         ],
-        "latestPrice": 800,
+        "latestPrice": 900,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP17/163.png"
       },
       {
@@ -1175,20 +1175,6 @@
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20220916_ce1662.jpg"
       },
       {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "st01-006@promo+プロモションカドセット",
-        "identityKey": "st01-006@promo+プロモションカドセット",
-        "name": "トニートニー・チョッパー【プロモ】《赤》 プロモーションカードセットST01-006",
-        "modelNo": "プロモーションカードセット(3)版ST01-006",
-        "tags": [
-          "promo",
-          "プロモションカドセット"
-        ],
-        "latestPrice": 8000,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20231111_5aa212.png"
-      },
-      {
         "shopId": "torecard",
         "shopName": "トレカード秋葉原",
         "sourceKey": "st01-006@promo+プロモションカドセット",
@@ -1201,6 +1187,20 @@
         ],
         "latestPrice": 8000,
         "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/ST01-006_p7.jpeg"
+      },
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "st01-006@promo+プロモションカドセット",
+        "identityKey": "st01-006@promo+プロモションカドセット",
+        "name": "トニートニー・チョッパー【プロモ】《赤》 プロモーションカードセットST01-006",
+        "modelNo": "プロモーションカードセット(3)版ST01-006",
+        "tags": [
+          "promo",
+          "プロモションカドセット"
+        ],
+        "latestPrice": 6000,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20231111_5aa212.png"
       },
       {
         "shopId": "mercard",
@@ -2019,15 +2019,15 @@
       "totalRecords": 5
     },
     "priceStats": {
-      "min": 600,
+      "min": 500,
       "max": 18000,
-      "ratio": 30
+      "ratio": 36
     },
     "maxPrice": 18000,
     "riskLevel": "high",
     "warnings": [
       "同一店舗の複数商品を含む（mercard 3件、torecard 2件）",
-      "価格差 約30倍（価格は参考情報）"
+      "価格差 約36倍（価格は参考情報）"
     ],
     "duplicateShops": [
       {
@@ -2106,7 +2106,7 @@
           "promo",
           "プレミアムカドコレクション6assortvol1"
         ],
-        "latestPrice": 600,
+        "latestPrice": 500,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20251201_684acf.jpg"
       }
     ]
@@ -5099,68 +5099,6 @@
     ]
   },
   {
-    "candidateId": "candidate_P-096_promo",
-    "suggestedCanonicalId": "P-096_PROMO",
-    "canonicalName": "少女【プロモ】《青》 ONE PIECE magazine別冊 Focus on ONE PIECE FAN LETTER版P-096",
-    "modelCode": "P-096",
-    "signature": "promo",
-    "candidateScore": 71,
-    "confidence": 71,
-    "nameScore": 41,
-    "imageScore": null,
-    "imageStats": {
-      "max": null,
-      "median": null,
-      "min": null,
-      "pairCount": 0,
-      "hashedRecords": 0,
-      "totalRecords": 2
-    },
-    "priceStats": {
-      "min": 500,
-      "max": 2500,
-      "ratio": 5
-    },
-    "maxPrice": 2500,
-    "riskLevel": "high",
-    "warnings": [
-      "価格差 約5倍（価格は参考情報）",
-      "店舗間の画像比較データなし"
-    ],
-    "duplicateShops": [],
-    "conditionConflict": false,
-    "records": [
-      {
-        "shopId": "torecard",
-        "shopName": "トレカード秋葉原",
-        "sourceKey": "p-096@onepiecemagazine別冊focuson〝onepiecefanletter〟付録+promo",
-        "identityKey": "p-096@onepiecemagazine別冊focuson〝onepiecefanletter〟付録+promo",
-        "name": "少女 【P】【プロモ】【ONE PIECE magazine別冊 Focus on〝ONE PIECE FAN LETTER〟付録】【青】【P-096】",
-        "modelNo": "P-096",
-        "tags": [
-          "onepiecemagazine別冊focuson〝onepiecefanletter〟付録",
-          "promo"
-        ],
-        "latestPrice": 2500,
-        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/P-096.png"
-      },
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "p-096@onepiecemagazine別冊focusononepiecefanletter+promo",
-        "identityKey": "p-096@onepiecemagazine別冊focusononepiecefanletter+promo",
-        "name": "少女【プロモ】《青》 ONE PIECE magazine別冊 Focus on ONE PIECE FAN LETTER版P-096",
-        "modelNo": "ONE PIECE magazine別冊 Focus on ONE PIECE FAN LETTER版P-096",
-        "tags": [
-          "onepiecemagazine別冊focusononepiecefanletter",
-          "promo"
-        ],
-        "latestPrice": 500,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20250604_a69b2a.png"
-      }
-    ]
-  },
-  {
     "candidateId": "candidate_P-115_promo",
     "suggestedCanonicalId": "P-115_PROMO",
     "canonicalName": "ボア・ハンコック【プロモ】《黄》 2026年Vジャンプ1月特大号P-115",
@@ -7025,96 +6963,6 @@
     ]
   },
   {
-    "candidateId": "candidate_ST29-001_base",
-    "suggestedCanonicalId": "ST29-001_BASE",
-    "canonicalName": "モンキー・D・ルフィ【L】《黄》 ST29-001",
-    "modelCode": "ST29-001",
-    "signature": "base",
-    "candidateScore": 65,
-    "confidence": 65,
-    "nameScore": 16,
-    "imageScore": null,
-    "imageStats": {
-      "max": null,
-      "median": null,
-      "min": null,
-      "pairCount": 0,
-      "hashedRecords": 0,
-      "totalRecords": 4
-    },
-    "priceStats": {
-      "min": 100,
-      "max": 900,
-      "ratio": 9
-    },
-    "maxPrice": 900,
-    "riskLevel": "high",
-    "warnings": [
-      "同一店舗の複数商品を含む（mercard 3件）",
-      "価格差 約9倍（価格は参考情報）",
-      "店舗間の画像比較データなし"
-    ],
-    "duplicateShops": [
-      {
-        "shopId": "mercard",
-        "count": 3
-      }
-    ],
-    "conditionConflict": false,
-    "records": [
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "st29-001@リダプロモ+ワンピスマガジン特集ヒロインズ021",
-        "identityKey": "st29-001@リダプロモ+ワンピスマガジン特集ヒロインズ021",
-        "name": "モンキー・D・ルフィ【リーダープロモ】《黄》 ONE PIECE magazine 特集ヒロインズ021版ST29-001",
-        "modelNo": "ワンピースマガジン特集ヒロインズ021版ST29-001",
-        "tags": [
-          "リダプロモ",
-          "ワンピスマガジン特集ヒロインズ021"
-        ],
-        "latestPrice": 900,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20261209_dbf30f.png"
-      },
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "st29-001@onepiecemagazinevol2+リダプロモ",
-        "identityKey": "st29-001@onepiecemagazinevol2+リダプロモ",
-        "name": "モンキー・D・ルフィ【リーダープロモ】《黄》 ONE PIECE magazine vol.2版ST29-001",
-        "modelNo": "ONE PIECE magazine vol.2版ST29-001",
-        "tags": [
-          "onepiecemagazinevol2",
-          "リダプロモ"
-        ],
-        "latestPrice": 800,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20261209_dbf30f.png"
-      },
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "st29-001",
-        "identityKey": "st29-001",
-        "name": "モンキー・D・ルフィ【L】《黄》 ST29-001",
-        "modelNo": "ST29-001",
-        "tags": [],
-        "latestPrice": 100,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/info/ST29-001.jpg"
-      },
-      {
-        "shopId": "torecard",
-        "shopName": "トレカード秋葉原",
-        "sourceKey": "st29-001",
-        "identityKey": "st29-001",
-        "name": "モンキー・Ｄ・ルフィ 【リーダー】【スタートデッキ EGGHEAD】【黄】【ST29-001】",
-        "modelNo": "ST29-001",
-        "tags": [],
-        "latestPrice": 100,
-        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/ST29-001.png"
-      }
-    ]
-  },
-  {
     "candidateId": "candidate_P-045_promo",
     "suggestedCanonicalId": "P-045_PROMO",
     "canonicalName": "ロロノア・ゾロ【プロモ】《紫》",
@@ -7209,6 +7057,96 @@
         ],
         "latestPrice": 100,
         "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/P-045.jpeg"
+      }
+    ]
+  },
+  {
+    "candidateId": "candidate_ST29-001_base",
+    "suggestedCanonicalId": "ST29-001_BASE",
+    "canonicalName": "モンキー・D・ルフィ【L】《黄》 ST29-001",
+    "modelCode": "ST29-001",
+    "signature": "base",
+    "candidateScore": 65,
+    "confidence": 65,
+    "nameScore": 16,
+    "imageScore": null,
+    "imageStats": {
+      "max": null,
+      "median": null,
+      "min": null,
+      "pairCount": 0,
+      "hashedRecords": 0,
+      "totalRecords": 4
+    },
+    "priceStats": {
+      "min": 100,
+      "max": 800,
+      "ratio": 8
+    },
+    "maxPrice": 800,
+    "riskLevel": "high",
+    "warnings": [
+      "同一店舗の複数商品を含む（mercard 3件）",
+      "価格差 約8倍（価格は参考情報）",
+      "店舗間の画像比較データなし"
+    ],
+    "duplicateShops": [
+      {
+        "shopId": "mercard",
+        "count": 3
+      }
+    ],
+    "conditionConflict": false,
+    "records": [
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "st29-001@onepiecemagazinevol2+リダプロモ",
+        "identityKey": "st29-001@onepiecemagazinevol2+リダプロモ",
+        "name": "モンキー・D・ルフィ【リーダープロモ】《黄》 ONE PIECE magazine vol.2版ST29-001",
+        "modelNo": "ONE PIECE magazine vol.2版ST29-001",
+        "tags": [
+          "onepiecemagazinevol2",
+          "リダプロモ"
+        ],
+        "latestPrice": 800,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20261209_dbf30f.png"
+      },
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "st29-001@リダプロモ+ワンピスマガジン特集ヒロインズ021",
+        "identityKey": "st29-001@リダプロモ+ワンピスマガジン特集ヒロインズ021",
+        "name": "モンキー・D・ルフィ【リーダープロモ】《黄》 ONE PIECE magazine 特集ヒロインズ021版ST29-001",
+        "modelNo": "ワンピースマガジン特集ヒロインズ021版ST29-001",
+        "tags": [
+          "リダプロモ",
+          "ワンピスマガジン特集ヒロインズ021"
+        ],
+        "latestPrice": 800,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20261209_dbf30f.png"
+      },
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "st29-001",
+        "identityKey": "st29-001",
+        "name": "モンキー・D・ルフィ【L】《黄》 ST29-001",
+        "modelNo": "ST29-001",
+        "tags": [],
+        "latestPrice": 100,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/info/ST29-001.jpg"
+      },
+      {
+        "shopId": "torecard",
+        "shopName": "トレカード秋葉原",
+        "sourceKey": "st29-001",
+        "identityKey": "st29-001",
+        "name": "モンキー・Ｄ・ルフィ 【リーダー】【スタートデッキ EGGHEAD】【黄】【ST29-001】",
+        "modelNo": "ST29-001",
+        "tags": [],
+        "latestPrice": 100,
+        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/ST29-001.png"
       }
     ]
   },
@@ -7717,88 +7655,6 @@
         ],
         "latestPrice": 10,
         "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP06-047_p1.jpeg"
-      }
-    ]
-  },
-  {
-    "candidateId": "candidate_P-093_promo",
-    "suggestedCanonicalId": "P-093_PROMO",
-    "canonicalName": "トラファルガー・ロー【プロモ】《紫》 交流会配布版P-093",
-    "modelCode": "P-093",
-    "signature": "promo",
-    "candidateScore": 65,
-    "confidence": 65,
-    "nameScore": 17,
-    "imageScore": null,
-    "imageStats": {
-      "max": null,
-      "median": null,
-      "min": null,
-      "pairCount": 0,
-      "hashedRecords": 0,
-      "totalRecords": 3
-    },
-    "priceStats": {
-      "min": 100,
-      "max": 600,
-      "ratio": 6
-    },
-    "maxPrice": 600,
-    "riskLevel": "high",
-    "warnings": [
-      "同一店舗の複数商品を含む（mercard 2件）",
-      "価格差 約6倍（価格は参考情報）",
-      "店舗間の画像比較データなし"
-    ],
-    "duplicateShops": [
-      {
-        "shopId": "mercard",
-        "count": 2
-      }
-    ],
-    "conditionConflict": false,
-    "records": [
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "p-093@promo+プロモションパックexvol5",
-        "identityKey": "p-093@promo+プロモションパックexvol5",
-        "name": "トラファルガー・ロー【プロモ】《紫》 プロモーションパックEXVol.5P-093",
-        "modelNo": "プロモーションパックEXVol.5P-093",
-        "tags": [
-          "promo",
-          "プロモションパックexvol5"
-        ],
-        "latestPrice": 600,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20260930_706a6c.jpg"
-      },
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "p-093@promo+交流会配布",
-        "identityKey": "p-093@promo+交流会配布",
-        "name": "トラファルガー・ロー【プロモ】《紫》 交流会配布版P-093",
-        "modelNo": "交流会配布版P-093",
-        "tags": [
-          "promo",
-          "交流会配布"
-        ],
-        "latestPrice": 400,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20250502_8f0c96.png"
-      },
-      {
-        "shopId": "torecard",
-        "shopName": "トレカード秋葉原",
-        "sourceKey": "p-093@promo+交流会",
-        "identityKey": "p-093@promo+交流会",
-        "name": "トラファルガー・ロー 【P】【プロモ】【交流会】【紫】【P-093】",
-        "modelNo": "P-093",
-        "tags": [
-          "promo",
-          "交流会"
-        ],
-        "latestPrice": 100,
-        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/P-093.png"
       }
     ]
   },
@@ -8398,6 +8254,88 @@
         ],
         "latestPrice": 10,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20220916_6016b1.png"
+      }
+    ]
+  },
+  {
+    "candidateId": "candidate_P-093_promo",
+    "suggestedCanonicalId": "P-093_PROMO",
+    "canonicalName": "トラファルガー・ロー【プロモ】《紫》 交流会配布版P-093",
+    "modelCode": "P-093",
+    "signature": "promo",
+    "candidateScore": 65,
+    "confidence": 65,
+    "nameScore": 17,
+    "imageScore": null,
+    "imageStats": {
+      "max": null,
+      "median": null,
+      "min": null,
+      "pairCount": 0,
+      "hashedRecords": 0,
+      "totalRecords": 3
+    },
+    "priceStats": {
+      "min": 100,
+      "max": 500,
+      "ratio": 5
+    },
+    "maxPrice": 500,
+    "riskLevel": "high",
+    "warnings": [
+      "同一店舗の複数商品を含む（mercard 2件）",
+      "価格差 約5倍（価格は参考情報）",
+      "店舗間の画像比較データなし"
+    ],
+    "duplicateShops": [
+      {
+        "shopId": "mercard",
+        "count": 2
+      }
+    ],
+    "conditionConflict": false,
+    "records": [
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "p-093@promo+プロモションパックexvol5",
+        "identityKey": "p-093@promo+プロモションパックexvol5",
+        "name": "トラファルガー・ロー【プロモ】《紫》 プロモーションパックEXVol.5P-093",
+        "modelNo": "プロモーションパックEXVol.5P-093",
+        "tags": [
+          "promo",
+          "プロモションパックexvol5"
+        ],
+        "latestPrice": 500,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20260930_706a6c.jpg"
+      },
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "p-093@promo+交流会配布",
+        "identityKey": "p-093@promo+交流会配布",
+        "name": "トラファルガー・ロー【プロモ】《紫》 交流会配布版P-093",
+        "modelNo": "交流会配布版P-093",
+        "tags": [
+          "promo",
+          "交流会配布"
+        ],
+        "latestPrice": 350,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20250502_8f0c96.png"
+      },
+      {
+        "shopId": "torecard",
+        "shopName": "トレカード秋葉原",
+        "sourceKey": "p-093@promo+交流会",
+        "identityKey": "p-093@promo+交流会",
+        "name": "トラファルガー・ロー 【P】【プロモ】【交流会】【紫】【P-093】",
+        "modelNo": "P-093",
+        "tags": [
+          "promo",
+          "交流会"
+        ],
+        "latestPrice": 100,
+        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/P-093.png"
       }
     ]
   },
@@ -17750,7 +17688,7 @@
           "eb05",
           "leader-parallel"
         ],
-        "latestPrice": 2000,
+        "latestPrice": 1800,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/EB05/74.png"
       },
       {
@@ -17994,7 +17932,7 @@
           "アフロバンダイカドゲムフェスタ",
           "バンダイカドゲムフェスタ"
         ],
-        "latestPrice": 1000,
+        "latestPrice": 800,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20251108_aea2bc.png"
       },
       {
@@ -20476,8 +20414,8 @@
     "canonicalName": "シャンクス【SPパラレル】《緑》 SPOP13-028『OP17』",
     "modelCode": "OP13-028",
     "signature": "parallel+sp",
-    "candidateScore": 75,
-    "confidence": 75,
+    "candidateScore": 76,
+    "confidence": 76,
     "nameScore": 50,
     "imageScore": null,
     "imageStats": {
@@ -20489,9 +20427,9 @@
       "totalRecords": 2
     },
     "priceStats": {
-      "min": 10000,
+      "min": 11000,
       "max": 17000,
-      "ratio": 1.7
+      "ratio": 1.5
     },
     "maxPrice": 17000,
     "riskLevel": "low",
@@ -20527,7 +20465,7 @@
           "parallel",
           "sp"
         ],
-        "latestPrice": 10000,
+        "latestPrice": 11000,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP17/136.png"
       }
     ]
@@ -21404,68 +21342,6 @@
     ]
   },
   {
-    "candidateId": "candidate_OP02-099_parallel_sp",
-    "suggestedCanonicalId": "OP02-099_PARALLEL_SP",
-    "canonicalName": "サカズキ【SPパラレル】《黒》 SPOP02-099『OP04』",
-    "modelCode": "OP02-099",
-    "signature": "parallel+sp",
-    "candidateScore": 78,
-    "confidence": 78,
-    "nameScore": 53,
-    "imageScore": null,
-    "imageStats": {
-      "max": null,
-      "median": null,
-      "min": null,
-      "pairCount": 0,
-      "hashedRecords": 0,
-      "totalRecords": 2
-    },
-    "priceStats": {
-      "min": 5500,
-      "max": 6000,
-      "ratio": 1.1
-    },
-    "maxPrice": 6000,
-    "riskLevel": "low",
-    "warnings": [
-      "店舗間の画像比較データなし"
-    ],
-    "duplicateShops": [],
-    "conditionConflict": false,
-    "records": [
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "op02-099@op04+parallel+sp",
-        "identityKey": "op02-099@op04+parallel+sp",
-        "name": "サカズキ【SPパラレル】《黒》 SPOP02-099『OP04』",
-        "modelNo": "SPOP02-099『OP04』",
-        "tags": [
-          "op04",
-          "parallel",
-          "sp"
-        ],
-        "latestPrice": 6000,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP04/OP04-S005.jpg"
-      },
-      {
-        "shopId": "torecard",
-        "shopName": "トレカード秋葉原",
-        "sourceKey": "op02-099@parallel+sp",
-        "identityKey": "op02-099@parallel+sp",
-        "name": "サカズキ 【SR】【SP】【パラレル】【黒】【OP02-099】",
-        "modelNo": "OP02-099",
-        "tags": [
-          "parallel",
-          "sp"
-        ],
-        "latestPrice": 5500,
-        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP02-099_p2.jpeg"
-      }
-    ]
-  },
-  {
     "candidateId": "candidate_OP03-008_parallel_sp",
     "suggestedCanonicalId": "OP03-008_PARALLEL_SP",
     "canonicalName": "バギー【SPパラレル】《赤》 SPOP03-008『OP06』",
@@ -21705,6 +21581,68 @@
         ],
         "latestPrice": 5000,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/bp03/OP03-012.jpg"
+      }
+    ]
+  },
+  {
+    "candidateId": "candidate_OP02-099_parallel_sp",
+    "suggestedCanonicalId": "OP02-099_PARALLEL_SP",
+    "canonicalName": "サカズキ【SPパラレル】《黒》 SPOP02-099『OP04』",
+    "modelCode": "OP02-099",
+    "signature": "parallel+sp",
+    "candidateScore": 78,
+    "confidence": 78,
+    "nameScore": 53,
+    "imageScore": null,
+    "imageStats": {
+      "max": null,
+      "median": null,
+      "min": null,
+      "pairCount": 0,
+      "hashedRecords": 0,
+      "totalRecords": 2
+    },
+    "priceStats": {
+      "min": 5000,
+      "max": 5500,
+      "ratio": 1.1
+    },
+    "maxPrice": 5500,
+    "riskLevel": "low",
+    "warnings": [
+      "店舗間の画像比較データなし"
+    ],
+    "duplicateShops": [],
+    "conditionConflict": false,
+    "records": [
+      {
+        "shopId": "torecard",
+        "shopName": "トレカード秋葉原",
+        "sourceKey": "op02-099@parallel+sp",
+        "identityKey": "op02-099@parallel+sp",
+        "name": "サカズキ 【SR】【SP】【パラレル】【黒】【OP02-099】",
+        "modelNo": "OP02-099",
+        "tags": [
+          "parallel",
+          "sp"
+        ],
+        "latestPrice": 5500,
+        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP02-099_p2.jpeg"
+      },
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "op02-099@op04+parallel+sp",
+        "identityKey": "op02-099@op04+parallel+sp",
+        "name": "サカズキ【SPパラレル】《黒》 SPOP02-099『OP04』",
+        "modelNo": "SPOP02-099『OP04』",
+        "tags": [
+          "op04",
+          "parallel",
+          "sp"
+        ],
+        "latestPrice": 5000,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP04/OP04-S005.jpg"
       }
     ]
   },
@@ -23442,6 +23380,67 @@
         ],
         "latestPrice": 1500,
         "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/P-007.jpeg"
+      }
+    ]
+  },
+  {
+    "candidateId": "candidate_P-096_promo",
+    "suggestedCanonicalId": "P-096_PROMO",
+    "canonicalName": "少女【プロモ】《青》 ONE PIECE magazine別冊 Focus on ONE PIECE FAN LETTER版P-096",
+    "modelCode": "P-096",
+    "signature": "promo",
+    "candidateScore": 71,
+    "confidence": 71,
+    "nameScore": 41,
+    "imageScore": null,
+    "imageStats": {
+      "max": null,
+      "median": null,
+      "min": null,
+      "pairCount": 0,
+      "hashedRecords": 0,
+      "totalRecords": 2
+    },
+    "priceStats": {
+      "min": 400,
+      "max": 2500,
+      "ratio": 6.3
+    },
+    "maxPrice": 2500,
+    "riskLevel": "low",
+    "warnings": [
+      "店舗間の画像比較データなし"
+    ],
+    "duplicateShops": [],
+    "conditionConflict": false,
+    "records": [
+      {
+        "shopId": "torecard",
+        "shopName": "トレカード秋葉原",
+        "sourceKey": "p-096@onepiecemagazine別冊focuson〝onepiecefanletter〟付録+promo",
+        "identityKey": "p-096@onepiecemagazine別冊focuson〝onepiecefanletter〟付録+promo",
+        "name": "少女 【P】【プロモ】【ONE PIECE magazine別冊 Focus on〝ONE PIECE FAN LETTER〟付録】【青】【P-096】",
+        "modelNo": "P-096",
+        "tags": [
+          "onepiecemagazine別冊focuson〝onepiecefanletter〟付録",
+          "promo"
+        ],
+        "latestPrice": 2500,
+        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/P-096.png"
+      },
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "p-096@onepiecemagazine別冊focusononepiecefanletter+promo",
+        "identityKey": "p-096@onepiecemagazine別冊focusononepiecefanletter+promo",
+        "name": "少女【プロモ】《青》 ONE PIECE magazine別冊 Focus on ONE PIECE FAN LETTER版P-096",
+        "modelNo": "ONE PIECE magazine別冊 Focus on ONE PIECE FAN LETTER版P-096",
+        "tags": [
+          "onepiecemagazine別冊focusononepiecefanletter",
+          "promo"
+        ],
+        "latestPrice": 400,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20250604_a69b2a.png"
       }
     ]
   },
