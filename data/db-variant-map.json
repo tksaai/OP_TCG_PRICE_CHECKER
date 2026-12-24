@@ -1,8 +1,8 @@
 {
   "format": "op-tcg-db-variant-map",
   "version": 1,
-  "generatedAt": "2026-12-23T22:50:23.214Z",
-  "catalogGeneratedAt": "2026-12-23T20:37:21.432Z",
+  "generatedAt": "2026-12-24T13:42:22.994Z",
+  "catalogGeneratedAt": "2026-12-24T10:27:52.410Z",
   "mappings": {
     "EB01-001::EB01-001": {
       "priceKey": "eb01-001",
@@ -7654,6 +7654,13 @@
       "confirmedBy": "image-path",
       "cardNumber": "OP08-119",
       "variantId": "OP08-119_p1"
+    },
+    "OP09-001::OP09-001": {
+      "priceKey": "op09-001",
+      "method": "image-path",
+      "confirmedBy": "image-path",
+      "cardNumber": "OP09-001",
+      "variantId": "OP09-001"
     },
     "OP09-001::OP09-001_p1": {
       "priceKey": "op09-001@leader-parallel",

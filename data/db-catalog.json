@@ -1,12 +1,12 @@
 {
   "format": "op-tcg-db-catalog",
   "version": 1,
-  "generatedAt": "2026-12-23T20:37:21.432Z",
-  "syncedAt": "2026-12-23T22:50:22.884Z",
+  "generatedAt": "2026-12-24T10:27:52.410Z",
+  "syncedAt": "2026-12-24T13:42:22.809Z",
   "sourceCounts": {
     "cards": 3315,
     "manifestCards": 3315,
-    "provisionalCards": 31
+    "provisionalCards": 32
   },
   "variants": [
     {
@@ -9302,6 +9302,24 @@
       "identityTags": [],
       "provisional": true,
       "provisionalUniqueId": "EB06-013_EB06-013.png"
+    },
+    {
+      "variantKey": "EB06-015::EB06-015",
+      "cardNumber": "EB06-015",
+      "cardName": "クリーク",
+      "variantId": "EB06-015",
+      "variantType": "normal",
+      "variantIndex": 0,
+      "label": "仮DB: エクストラブースター EAST BLUE",
+      "getInfo": "エクストラブースター EAST BLUE【EB-06】",
+      "source": "provisional",
+      "sourceUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/info/EB06-015.png",
+      "path": "CardsWebP/Provisional/EB06/EB06-015_EB06-015.webp",
+      "fallbackPath": "CardsWebP/Provisional/EB06/EB06-015_EB06-015.webp",
+      "imageHash": null,
+      "identityTags": [],
+      "provisional": true,
+      "provisionalUniqueId": "EB06-015_EB06-015.png"
     },
     {
       "variantKey": "EB06-016::EB06-016",
@@ -49044,7 +49062,7 @@
       "variantType": "alternate-art",
       "variantIndex": 1,
       "label": "別イラスト 2",
-      "getInfo": "ブースターパック 新たなる皇帝【OP-09】",
+      "getInfo": "スタートデッキ 緑黄 ヤマト【ST-28】",
       "source": "official",
       "sourceUrl": "",
       "path": "CardsWebP/OP09/OP09-035 (1).webp",
@@ -84008,7 +84026,7 @@
       "variantType": "normal",
       "variantIndex": 0,
       "label": "通常",
-      "getInfo": "Vジャンプ10月特大号付録（2024年8月21日売） カードリスト",
+      "getInfo": "ONE PIECE CARD THE BEST vol.2【PRB-02】",
       "source": "official",
       "sourceUrl": "",
       "path": "CardsWebP/P/P-081.webp",
@@ -84089,7 +84107,7 @@
       "variantType": "normal",
       "variantIndex": 0,
       "label": "通常",
-      "getInfo": "最強ジャンプ10月号付録（2024年9月4日売） カードリスト",
+      "getInfo": "ONE PIECE CARD THE BEST vol.2【PRB-02】",
       "source": "official",
       "sourceUrl": "",
       "path": "CardsWebP/P/P-082.webp",
