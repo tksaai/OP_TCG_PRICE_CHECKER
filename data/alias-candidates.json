@@ -1058,14 +1058,14 @@
     },
     "priceStats": {
       "min": 8500,
-      "max": 30000,
-      "ratio": 3.5
+      "max": 33000,
+      "ratio": 3.9
     },
-    "maxPrice": 30000,
+    "maxPrice": 33000,
     "riskLevel": "high",
     "warnings": [
       "同一店舗の複数商品を含む（mercard 2件）",
-      "価格差 約3.5倍（価格は参考情報）",
+      "価格差 約3.9倍（価格は参考情報）",
       "店舗間の画像比較データなし"
     ],
     "duplicateShops": [
@@ -1089,7 +1089,7 @@
           "sp",
           "和柄sp"
         ],
-        "latestPrice": 30000,
+        "latestPrice": 33000,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP09/13.jpg"
       },
       {
@@ -7123,7 +7123,7 @@
           "リダプロモ",
           "ワンピスマガジン特集ヒロインズ021"
         ],
-        "latestPrice": 800,
+        "latestPrice": 700,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20261209_dbf30f.png"
       },
       {
@@ -15108,9 +15108,9 @@
       "totalRecords": 4
     },
     "priceStats": {
-      "min": 11000,
+      "min": 10000,
       "max": 25000,
-      "ratio": 2.3
+      "ratio": 2.5
     },
     "maxPrice": 25000,
     "riskLevel": "medium",
@@ -15180,7 +15180,7 @@
           "onepiecemagazine",
           "promo"
         ],
-        "latestPrice": 11000,
+        "latestPrice": 10000,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20250907_1bfd0d.png"
       }
     ]
@@ -23937,6 +23937,66 @@
     ]
   },
   {
+    "candidateId": "candidate_OP13-068_judge",
+    "suggestedCanonicalId": "OP13-068_JUDGE",
+    "canonicalName": "ダグラス・バレット【プロモ】《紫》※JUDGE 公認ジャッジ版OP13-068",
+    "modelCode": "OP13-068",
+    "signature": "judge",
+    "candidateScore": 70,
+    "confidence": 70,
+    "nameScore": 22,
+    "imageScore": null,
+    "imageStats": {
+      "max": null,
+      "median": null,
+      "min": null,
+      "pairCount": 0,
+      "hashedRecords": 0,
+      "totalRecords": 2
+    },
+    "priceStats": {
+      "min": 1300,
+      "max": 1500,
+      "ratio": 1.2
+    },
+    "maxPrice": 1500,
+    "riskLevel": "low",
+    "warnings": [
+      "店舗間の画像比較データなし"
+    ],
+    "duplicateShops": [],
+    "conditionConflict": false,
+    "records": [
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "op13-068@judge",
+        "identityKey": "op13-068@judge",
+        "name": "ダグラス・バレット【プロモ】《紫》※JUDGE 公認ジャッジ版OP13-068",
+        "modelNo": "OP13-068",
+        "tags": [
+          "judge"
+        ],
+        "latestPrice": 1500,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20260417_eb06ba.png"
+      },
+      {
+        "shopId": "torecard",
+        "shopName": "トレカード秋葉原",
+        "sourceKey": "op13-068@judge+プロモションパックvol3",
+        "identityKey": "op13-068@judge+プロモションパックvol3",
+        "name": "ダグラス・バレット 【C】【プロモ】【JUDGE】【公認ジャッジプロモーションパック Vol.3】【紫】【OP13-068】",
+        "modelNo": "OP13-068",
+        "tags": [
+          "judge",
+          "プロモションパックvol3"
+        ],
+        "latestPrice": 1300,
+        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP13-068_x1.jpg"
+      }
+    ]
+  },
+  {
     "candidateId": "candidate_EB01-012_asia_flagship_promo_unopened",
     "suggestedCanonicalId": "EB01-012_ASIA_FLAGSHIP_PROMO_UNOPENED",
     "canonicalName": "キャベンディッシュ【プロモ】《緑》ForAsia未開封",
@@ -24059,66 +24119,6 @@
         ],
         "latestPrice": 1000,
         "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/ST20-003_x1.jpg"
-      }
-    ]
-  },
-  {
-    "candidateId": "candidate_OP13-068_judge",
-    "suggestedCanonicalId": "OP13-068_JUDGE",
-    "canonicalName": "ダグラス・バレット【プロモ】《紫》※JUDGE 公認ジャッジ版OP13-068",
-    "modelCode": "OP13-068",
-    "signature": "judge",
-    "candidateScore": 70,
-    "confidence": 70,
-    "nameScore": 22,
-    "imageScore": null,
-    "imageStats": {
-      "max": null,
-      "median": null,
-      "min": null,
-      "pairCount": 0,
-      "hashedRecords": 0,
-      "totalRecords": 2
-    },
-    "priceStats": {
-      "min": 1200,
-      "max": 1300,
-      "ratio": 1.1
-    },
-    "maxPrice": 1300,
-    "riskLevel": "low",
-    "warnings": [
-      "店舗間の画像比較データなし"
-    ],
-    "duplicateShops": [],
-    "conditionConflict": false,
-    "records": [
-      {
-        "shopId": "torecard",
-        "shopName": "トレカード秋葉原",
-        "sourceKey": "op13-068@judge+プロモションパックvol3",
-        "identityKey": "op13-068@judge+プロモションパックvol3",
-        "name": "ダグラス・バレット 【C】【プロモ】【JUDGE】【公認ジャッジプロモーションパック Vol.3】【紫】【OP13-068】",
-        "modelNo": "OP13-068",
-        "tags": [
-          "judge",
-          "プロモションパックvol3"
-        ],
-        "latestPrice": 1300,
-        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP13-068_x1.jpg"
-      },
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "op13-068@judge",
-        "identityKey": "op13-068@judge",
-        "name": "ダグラス・バレット【プロモ】《紫》※JUDGE 公認ジャッジ版OP13-068",
-        "modelNo": "OP13-068",
-        "tags": [
-          "judge"
-        ],
-        "latestPrice": 1200,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20260417_eb06ba.png"
       }
     ]
   },
@@ -25411,6 +25411,68 @@
     ]
   },
   {
+    "candidateId": "candidate_OP05-077_foil_prb02",
+    "suggestedCanonicalId": "OP05-077_FOIL_PRB02",
+    "canonicalName": "ガンマナイフ【BEST2ホイル版】《紫》 OP05-077",
+    "modelCode": "OP05-077",
+    "signature": "foil+prb02",
+    "candidateScore": 67,
+    "confidence": 67,
+    "nameScore": 19,
+    "imageScore": null,
+    "imageStats": {
+      "max": null,
+      "median": null,
+      "min": null,
+      "pairCount": 0,
+      "hashedRecords": 0,
+      "totalRecords": 2
+    },
+    "priceStats": {
+      "min": 100,
+      "max": 200,
+      "ratio": 2
+    },
+    "maxPrice": 200,
+    "riskLevel": "low",
+    "warnings": [
+      "店舗間の画像比較データなし"
+    ],
+    "duplicateShops": [],
+    "conditionConflict": false,
+    "records": [
+      {
+        "shopId": "torecard",
+        "shopName": "トレカード秋葉原",
+        "sourceKey": "op05-077@foil+prb02",
+        "identityKey": "op05-077@foil+prb02",
+        "name": "ガンマナイフ 【PRB-02】【C】【フォイル】【紫】【OP05-077】",
+        "modelNo": "OP05-077",
+        "tags": [
+          "foil",
+          "prb02"
+        ],
+        "latestPrice": 200,
+        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP05-077_p1.png"
+      },
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "op05-077@foil+prb02+加工",
+        "identityKey": "op05-077@foil+prb02+加工",
+        "name": "ガンマナイフ【BEST2ホイル版】《紫》 OP05-077",
+        "modelNo": "BEST2ホイル加工OP05-077",
+        "tags": [
+          "foil",
+          "prb02",
+          "加工"
+        ],
+        "latestPrice": 100,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/PRB02/27.png"
+      }
+    ]
+  },
+  {
     "candidateId": "candidate_OP07-076_foil_prb02",
     "suggestedCanonicalId": "OP07-076_FOIL_PRB02",
     "canonicalName": "ノロノロビームソード【BEST2ホイル版】《紫》 OP07-076",
@@ -25594,68 +25656,6 @@
         ],
         "latestPrice": 200,
         "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP01-013_p1.jpeg"
-      }
-    ]
-  },
-  {
-    "candidateId": "candidate_OP05-077_foil_prb02",
-    "suggestedCanonicalId": "OP05-077_FOIL_PRB02",
-    "canonicalName": "ガンマナイフ【BEST2ホイル版】《紫》 OP05-077",
-    "modelCode": "OP05-077",
-    "signature": "foil+prb02",
-    "candidateScore": 66,
-    "confidence": 66,
-    "nameScore": 19,
-    "imageScore": null,
-    "imageStats": {
-      "max": null,
-      "median": null,
-      "min": null,
-      "pairCount": 0,
-      "hashedRecords": 0,
-      "totalRecords": 2
-    },
-    "priceStats": {
-      "min": 50,
-      "max": 200,
-      "ratio": 4
-    },
-    "maxPrice": 200,
-    "riskLevel": "low",
-    "warnings": [
-      "店舗間の画像比較データなし"
-    ],
-    "duplicateShops": [],
-    "conditionConflict": false,
-    "records": [
-      {
-        "shopId": "torecard",
-        "shopName": "トレカード秋葉原",
-        "sourceKey": "op05-077@foil+prb02",
-        "identityKey": "op05-077@foil+prb02",
-        "name": "ガンマナイフ 【PRB-02】【C】【フォイル】【紫】【OP05-077】",
-        "modelNo": "OP05-077",
-        "tags": [
-          "foil",
-          "prb02"
-        ],
-        "latestPrice": 200,
-        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP05-077_p1.png"
-      },
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "op05-077@foil+prb02+加工",
-        "identityKey": "op05-077@foil+prb02+加工",
-        "name": "ガンマナイフ【BEST2ホイル版】《紫》 OP05-077",
-        "modelNo": "BEST2ホイル加工OP05-077",
-        "tags": [
-          "foil",
-          "prb02",
-          "加工"
-        ],
-        "latestPrice": 50,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/PRB02/27.png"
       }
     ]
   },
