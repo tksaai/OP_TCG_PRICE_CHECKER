@@ -1,11 +1,11 @@
 {
-  "date": "2026/12/25",
+  "date": "2026/12/26",
   "shops": [
     {
       "id": "mercard",
       "name": "メルカード",
       "fetched": 3130,
-      "previous": 5266,
+      "previous": 5274,
       "status": "active",
       "healthy": true,
       "error": null,
@@ -14,12 +14,12 @@
     {
       "id": "torecard",
       "name": "トレカード秋葉原",
-      "fetched": 0,
+      "fetched": 2090,
       "previous": 2409,
-      "status": "paused",
+      "status": "active",
       "healthy": true,
       "error": null,
-      "message": "公式サイトで店頭買取・宅配買取を休止中"
+      "message": ""
     }
   ]
 }

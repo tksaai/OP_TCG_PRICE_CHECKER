@@ -1,8 +1,8 @@
 {
   "format": "op-tcg-db-variant-map",
   "version": 1,
-  "generatedAt": "2026-12-25T13:35:05.393Z",
-  "catalogGeneratedAt": "2026-12-25T10:39:42.865Z",
+  "generatedAt": "2026-12-25T22:46:18.944Z",
+  "catalogGeneratedAt": "2026-12-25T18:45:50.285Z",
   "mappings": {
     "EB01-001::EB01-001": {
       "priceKey": "eb01-001",
@@ -304,6 +304,13 @@
       "confirmedBy": "image-path",
       "cardNumber": "EB01-046",
       "variantId": "EB01-046_p1"
+    },
+    "EB01-046::EB01-046_p2": {
+      "priceKey": "eb01-046@promo+始めようキャンペン",
+      "method": "image-path",
+      "confirmedBy": "image-path",
+      "cardNumber": "EB01-046",
+      "variantId": "EB01-046_p2"
     },
     "EB01-048::EB01-048": {
       "priceKey": "eb01-048",
@@ -1630,10 +1637,17 @@
     },
     "EB05-001::EB05-001": {
       "priceKey": "eb05-001",
-      "method": "normal-variant-tags",
-      "confirmedBy": "variant-tags",
+      "method": "image-path",
+      "confirmedBy": "image-path",
       "cardNumber": "EB05-001",
       "variantId": "EB05-001"
+    },
+    "EB05-001::EB05-001_p1": {
+      "priceKey": "eb05-001@parallel",
+      "method": "image-path",
+      "confirmedBy": "image-path",
+      "cardNumber": "EB05-001",
+      "variantId": "EB05-001_p1"
     },
     "EB05-002::EB05-002": {
       "priceKey": "eb05-002",
@@ -1644,17 +1658,38 @@
     },
     "EB05-004::EB05-004": {
       "priceKey": "eb05-004",
-      "method": "normal-variant-tags",
-      "confirmedBy": "variant-tags",
+      "method": "image-path",
+      "confirmedBy": "image-path",
       "cardNumber": "EB05-004",
       "variantId": "EB05-004"
     },
+    "EB05-004::EB05-004_p1": {
+      "priceKey": "eb05-004@parallel",
+      "method": "image-path",
+      "confirmedBy": "image-path",
+      "cardNumber": "EB05-004",
+      "variantId": "EB05-004_p1"
+    },
     "EB05-006::EB05-006": {
       "priceKey": "eb05-006",
-      "method": "normal-variant-tags",
-      "confirmedBy": "variant-tags",
+      "method": "image-path",
+      "confirmedBy": "image-path",
       "cardNumber": "EB05-006",
       "variantId": "EB05-006"
+    },
+    "EB05-006::EB05-006_p1": {
+      "priceKey": "eb05-006@parallel",
+      "method": "image-path",
+      "confirmedBy": "image-path",
+      "cardNumber": "EB05-006",
+      "variantId": "EB05-006_p1"
+    },
+    "EB05-006::EB05-006_p2": {
+      "priceKey": "eb05-006@parallel+sp",
+      "method": "image-path",
+      "confirmedBy": "image-path",
+      "cardNumber": "EB05-006",
+      "variantId": "EB05-006_p2"
     },
     "EB05-009::EB05-009": {
       "priceKey": "eb05-009",
@@ -1662,6 +1697,20 @@
       "confirmedBy": "variant-tags",
       "cardNumber": "EB05-009",
       "variantId": "EB05-009"
+    },
+    "EB05-010::EB05-010_p1": {
+      "priceKey": "eb05-010@leader-parallel",
+      "method": "image-path",
+      "confirmedBy": "image-path",
+      "cardNumber": "EB05-010",
+      "variantId": "EB05-010_p1"
+    },
+    "EB05-010::EB05-010_p2": {
+      "priceKey": "eb05-010@leader-parallel+スパ",
+      "method": "image-path",
+      "confirmedBy": "image-path",
+      "cardNumber": "EB05-010",
+      "variantId": "EB05-010_p2"
     },
     "EB05-012::EB05-012": {
       "priceKey": "eb05-012",
@@ -1672,17 +1721,45 @@
     },
     "EB05-014::EB05-014": {
       "priceKey": "eb05-014",
-      "method": "normal-variant-tags",
-      "confirmedBy": "variant-tags",
+      "method": "image-path",
+      "confirmedBy": "image-path",
       "cardNumber": "EB05-014",
       "variantId": "EB05-014"
     },
+    "EB05-014::EB05-014_p1": {
+      "priceKey": "eb05-014@parallel",
+      "method": "image-path",
+      "confirmedBy": "image-path",
+      "cardNumber": "EB05-014",
+      "variantId": "EB05-014_p1"
+    },
+    "EB05-014::EB05-014_p2": {
+      "priceKey": "eb05-014@comic",
+      "method": "image-path",
+      "confirmedBy": "image-path",
+      "cardNumber": "EB05-014",
+      "variantId": "EB05-014_p2"
+    },
     "EB05-016::EB05-016": {
       "priceKey": "eb05-016",
-      "method": "normal-variant-tags",
-      "confirmedBy": "variant-tags",
+      "method": "image-path",
+      "confirmedBy": "image-path",
       "cardNumber": "EB05-016",
       "variantId": "EB05-016"
+    },
+    "EB05-016::EB05-016_p1": {
+      "priceKey": "eb05-016@parallel",
+      "method": "image-path",
+      "confirmedBy": "image-path",
+      "cardNumber": "EB05-016",
+      "variantId": "EB05-016_p1"
+    },
+    "EB05-016::EB05-016_p2": {
+      "priceKey": "eb05-016@parallel+sp",
+      "method": "image-path",
+      "confirmedBy": "image-path",
+      "cardNumber": "EB05-016",
+      "variantId": "EB05-016_p2"
     },
     "EB05-018::EB05-018": {
       "priceKey": "eb05-018",
@@ -1690,6 +1767,13 @@
       "confirmedBy": "variant-tags",
       "cardNumber": "EB05-018",
       "variantId": "EB05-018"
+    },
+    "EB05-018::EB05-018_p1": {
+      "priceKey": "eb05-018@parallel",
+      "method": "image-path",
+      "confirmedBy": "image-path",
+      "cardNumber": "EB05-018",
+      "variantId": "EB05-018_p1"
     },
     "EB05-020::EB05-020": {
       "priceKey": "eb05-020",
@@ -1700,10 +1784,17 @@
     },
     "EB05-021::EB05-021": {
       "priceKey": "eb05-021",
-      "method": "normal-variant-tags",
-      "confirmedBy": "variant-tags",
+      "method": "image-path",
+      "confirmedBy": "image-path",
       "cardNumber": "EB05-021",
       "variantId": "EB05-021"
+    },
+    "EB05-021::EB05-021_p1": {
+      "priceKey": "eb05-021@parallel",
+      "method": "image-path",
+      "confirmedBy": "image-path",
+      "cardNumber": "EB05-021",
+      "variantId": "EB05-021_p1"
     },
     "EB05-024::EB05-024": {
       "priceKey": "eb05-024",
@@ -1721,10 +1812,17 @@
     },
     "EB05-028::EB05-028": {
       "priceKey": "eb05-028",
-      "method": "normal-variant-tags",
-      "confirmedBy": "variant-tags",
+      "method": "image-path",
+      "confirmedBy": "image-path",
       "cardNumber": "EB05-028",
       "variantId": "EB05-028"
+    },
+    "EB05-028::EB05-028_p1": {
+      "priceKey": "eb05-028@parallel",
+      "method": "image-path",
+      "confirmedBy": "image-path",
+      "cardNumber": "EB05-028",
+      "variantId": "EB05-028_p1"
     },
     "EB05-030::EB05-030": {
       "priceKey": "eb05-030",
@@ -1740,26 +1838,47 @@
       "cardNumber": "EB05-031",
       "variantId": "EB05-031"
     },
+    "EB05-031::EB05-031_p1": {
+      "priceKey": "eb05-031@parallel+sp",
+      "method": "image-path",
+      "confirmedBy": "image-path",
+      "cardNumber": "EB05-031",
+      "variantId": "EB05-031_p1"
+    },
     "EB05-033::EB05-033": {
       "priceKey": "eb05-033",
-      "method": "normal-variant-tags",
-      "confirmedBy": "variant-tags",
+      "method": "image-path",
+      "confirmedBy": "image-path",
       "cardNumber": "EB05-033",
       "variantId": "EB05-033"
     },
     "EB05-034::EB05-034": {
       "priceKey": "eb05-034",
-      "method": "normal-variant-tags",
-      "confirmedBy": "variant-tags",
+      "method": "image-path",
+      "confirmedBy": "image-path",
       "cardNumber": "EB05-034",
       "variantId": "EB05-034"
     },
+    "EB05-034::EB05-034_p1": {
+      "priceKey": "eb05-034@parallel",
+      "method": "image-path",
+      "confirmedBy": "image-path",
+      "cardNumber": "EB05-034",
+      "variantId": "EB05-034_p1"
+    },
     "EB05-037::EB05-037": {
       "priceKey": "eb05-037",
-      "method": "normal-variant-tags",
-      "confirmedBy": "variant-tags",
+      "method": "image-path",
+      "confirmedBy": "image-path",
       "cardNumber": "EB05-037",
       "variantId": "EB05-037"
+    },
+    "EB05-037::EB05-037_p1": {
+      "priceKey": "eb05-037@parallel",
+      "method": "image-path",
+      "confirmedBy": "image-path",
+      "cardNumber": "EB05-037",
+      "variantId": "EB05-037_p1"
     },
     "EB05-040::EB05-040": {
       "priceKey": "eb05-040",
@@ -1775,6 +1894,13 @@
       "cardNumber": "EB05-043",
       "variantId": "EB05-043"
     },
+    "EB05-043::EB05-043_p1": {
+      "priceKey": "eb05-043@parallel",
+      "method": "image-path",
+      "confirmedBy": "image-path",
+      "cardNumber": "EB05-043",
+      "variantId": "EB05-043_p1"
+    },
     "EB05-044::EB05-044": {
       "priceKey": "eb05-044",
       "method": "normal-variant-tags",
@@ -1784,10 +1910,17 @@
     },
     "EB05-046::EB05-046": {
       "priceKey": "eb05-046",
-      "method": "normal-variant-tags",
-      "confirmedBy": "variant-tags",
+      "method": "image-path",
+      "confirmedBy": "image-path",
       "cardNumber": "EB05-046",
       "variantId": "EB05-046"
+    },
+    "EB05-046::EB05-046_p1": {
+      "priceKey": "eb05-046@parallel",
+      "method": "image-path",
+      "confirmedBy": "image-path",
+      "cardNumber": "EB05-046",
+      "variantId": "EB05-046_p1"
     },
     "EB05-047::EB05-047": {
       "priceKey": "eb05-047",
@@ -1819,17 +1952,45 @@
     },
     "EB05-052::EB05-052": {
       "priceKey": "eb05-052",
-      "method": "normal-variant-tags",
-      "confirmedBy": "variant-tags",
+      "method": "image-path",
+      "confirmedBy": "image-path",
       "cardNumber": "EB05-052",
       "variantId": "EB05-052"
     },
+    "EB05-052::EB05-052_p1": {
+      "priceKey": "eb05-052@parallel",
+      "method": "image-path",
+      "confirmedBy": "image-path",
+      "cardNumber": "EB05-052",
+      "variantId": "EB05-052_p1"
+    },
     "EB05-055::EB05-055": {
       "priceKey": "eb05-055",
-      "method": "normal-variant-tags",
-      "confirmedBy": "variant-tags",
+      "method": "image-path",
+      "confirmedBy": "image-path",
       "cardNumber": "EB05-055",
       "variantId": "EB05-055"
+    },
+    "EB05-055::EB05-055_p1": {
+      "priceKey": "eb05-055@parallel",
+      "method": "image-path",
+      "confirmedBy": "image-path",
+      "cardNumber": "EB05-055",
+      "variantId": "EB05-055_p1"
+    },
+    "EB05-055::EB05-055_p2": {
+      "priceKey": "eb05-055@newly-drawn+parallel",
+      "method": "image-path",
+      "confirmedBy": "image-path",
+      "cardNumber": "EB05-055",
+      "variantId": "EB05-055_p2"
+    },
+    "EB05-055::EB05-055_p3": {
+      "priceKey": "eb05-055@newly-drawn+parallel+箔押し",
+      "method": "image-path",
+      "confirmedBy": "image-path",
+      "cardNumber": "EB05-055",
+      "variantId": "EB05-055_p3"
     },
     "EB05-057::EB05-057": {
       "priceKey": "eb05-057",
@@ -1837,6 +1998,13 @@
       "confirmedBy": "variant-tags",
       "cardNumber": "EB05-057",
       "variantId": "EB05-057"
+    },
+    "EB05-057::EB05-057_p1": {
+      "priceKey": "eb05-057@parallel",
+      "method": "image-path",
+      "confirmedBy": "image-path",
+      "cardNumber": "EB05-057",
+      "variantId": "EB05-057_p1"
     },
     "EB05-059::EB05-059": {
       "priceKey": "eb05-059",
@@ -1847,10 +2015,17 @@
     },
     "EB05-061::EB05-061": {
       "priceKey": "eb05-061",
-      "method": "normal-variant-tags",
-      "confirmedBy": "variant-tags",
+      "method": "image-path",
+      "confirmedBy": "image-path",
       "cardNumber": "EB05-061",
       "variantId": "EB05-061"
+    },
+    "EB05-061::EB05-061_p1": {
+      "priceKey": "eb05-061@parallel",
+      "method": "image-path",
+      "confirmedBy": "image-path",
+      "cardNumber": "EB05-061",
+      "variantId": "EB05-061_p1"
     },
     "OP01-001::OP01-001": {
       "priceKey": "op01-001",
@@ -1907,6 +2082,13 @@
       "confirmedBy": "variant-tags",
       "cardNumber": "OP01-005",
       "variantId": "OP01-005"
+    },
+    "OP01-005::OP01-005_p1": {
+      "priceKey": "op01-005@promo+フィナレセット",
+      "method": "image-path",
+      "confirmedBy": "image-path",
+      "cardNumber": "OP01-005",
+      "variantId": "OP01-005_p1"
     },
     "OP01-005::OP01-005_p2": {
       "priceKey": "op01-005@parallel+promo+プレミアムカドコレクションfilmred",
@@ -2006,13 +2188,6 @@
       "cardNumber": "OP01-016",
       "variantId": "OP01-016_p3"
     },
-    "OP01-016::OP01-016_p4": {
-      "priceKey": "op01-016@parallel+sp",
-      "method": "image-path",
-      "confirmedBy": "image-path",
-      "cardNumber": "OP01-016",
-      "variantId": "OP01-016_p4"
-    },
     "OP01-016::OP01-016_p5": {
       "priceKey": "op01-016@parallel+promo+プレミアムカドコレクションガルズエディション",
       "method": "image-path",
@@ -2033,6 +2208,13 @@
       "confirmedBy": "image-path",
       "cardNumber": "OP01-016",
       "variantId": "OP01-016_p8"
+    },
+    "OP01-016::OP01-016_p9": {
+      "priceKey": "op01-016@parallel+sp",
+      "method": "image-path",
+      "confirmedBy": "image-path",
+      "cardNumber": "OP01-016",
+      "variantId": "OP01-016_p9"
     },
     "OP01-017::OP01-017": {
       "priceKey": "op01-017",
@@ -2119,7 +2301,7 @@
       "variantId": "OP01-025_p1"
     },
     "OP01-025::OP01-025_p4": {
-      "priceKey": "op01-025@promo",
+      "priceKey": "op01-025@flagship+promo",
       "method": "image-path",
       "confirmedBy": "image-path",
       "cardNumber": "OP01-025",
@@ -2145,6 +2327,13 @@
       "confirmedBy": "variant-tags",
       "cardNumber": "OP01-029",
       "variantId": "OP01-029"
+    },
+    "OP01-029::OP01-029_p2": {
+      "priceKey": "op01-029@parallel+promo+プレミアムカドコレクションベストセレクション",
+      "method": "image-path",
+      "confirmedBy": "image-path",
+      "cardNumber": "OP01-029",
+      "variantId": "OP01-029_p2"
     },
     "OP01-029::OP01-029_p4": {
       "priceKey": "op01-029@full-art",
@@ -4197,6 +4386,13 @@
       "cardNumber": "OP04-016",
       "variantId": "OP04-016"
     },
+    "OP04-016::OP04-016_p2": {
+      "priceKey": "op04-016@promo+プロモションカドセット2026",
+      "method": "image-path",
+      "confirmedBy": "image-path",
+      "cardNumber": "OP04-016",
+      "variantId": "OP04-016_p2"
+    },
     "OP04-019::OP04-019_p1": {
       "priceKey": "op04-019@leader-parallel",
       "method": "image-path",
@@ -5464,13 +5660,6 @@
       "cardNumber": "OP05-102",
       "variantId": "OP05-102_p1"
     },
-    "OP05-102::OP05-102_p2": {
-      "priceKey": "op05-102@parallel+promo+プロモションパックex",
-      "method": "image-path",
-      "confirmedBy": "image-path",
-      "cardNumber": "OP05-102",
-      "variantId": "OP05-102_p2"
-    },
     "OP05-105::OP05-105": {
       "priceKey": "op05-105",
       "method": "normal-variant-tags",
@@ -5771,13 +5960,6 @@
       "confirmedBy": "image-path",
       "cardNumber": "OP06-025",
       "variantId": "OP06-025_p1"
-    },
-    "OP06-025::OP06-025_p2": {
-      "priceKey": "op06-025@parallel+promo+プロモションパックex",
-      "method": "image-path",
-      "confirmedBy": "image-path",
-      "cardNumber": "OP06-025",
-      "variantId": "OP06-025_p2"
     },
     "OP06-033::OP06-033": {
       "priceKey": "op06-033",
@@ -6163,13 +6345,6 @@
       "confirmedBy": "variant-tags",
       "cardNumber": "OP06-092",
       "variantId": "OP06-092"
-    },
-    "OP06-092::OP06-092_p1": {
-      "priceKey": "op06-092@parallel+promo+プロモションパックex",
-      "method": "image-path",
-      "confirmedBy": "image-path",
-      "cardNumber": "OP06-092",
-      "variantId": "OP06-092_p1"
     },
     "OP06-093::OP06-093": {
       "priceKey": "op06-093",
@@ -6773,13 +6948,6 @@
       "cardNumber": "OP07-064",
       "variantId": "OP07-064_p2"
     },
-    "OP07-064::OP07-064_p3": {
-      "priceKey": "op07-064@parallel+promo+プロモションパックex",
-      "method": "image-path",
-      "confirmedBy": "image-path",
-      "cardNumber": "OP07-064",
-      "variantId": "OP07-064_p3"
-    },
     "OP07-065::OP07-065": {
       "priceKey": "op07-065",
       "method": "image-path",
@@ -7185,13 +7353,6 @@
       "confirmedBy": "image-path",
       "cardNumber": "OP08-015",
       "variantId": "OP08-015_p1"
-    },
-    "OP08-020::OP08-020_p1": {
-      "priceKey": "op08-020@parallel+promo+プロモションパックex",
-      "method": "image-path",
-      "confirmedBy": "image-path",
-      "cardNumber": "OP08-020",
-      "variantId": "OP08-020_p1"
     },
     "OP08-021::OP08-021_p1": {
       "priceKey": "op08-021@leader-parallel",
@@ -8040,13 +8201,6 @@
       "cardNumber": "OP09-065",
       "variantId": "OP09-065_p1"
     },
-    "OP09-065::OP09-065_p2": {
-      "priceKey": "op09-065@parallel+promo+プロモションパックex",
-      "method": "image-path",
-      "confirmedBy": "image-path",
-      "cardNumber": "OP09-065",
-      "variantId": "OP09-065_p2"
-    },
     "OP09-068::OP09-068": {
       "priceKey": "op09-068",
       "method": "image-path",
@@ -8144,6 +8298,13 @@
       "confirmedBy": "variant-tags",
       "cardNumber": "OP09-088",
       "variantId": "OP09-088"
+    },
+    "OP09-089::OP09-089_p1": {
+      "priceKey": "op09-089@promo+プロモションパック",
+      "method": "image-path",
+      "confirmedBy": "image-path",
+      "cardNumber": "OP09-089",
+      "variantId": "OP09-089_p1"
     },
     "OP09-090::OP09-090": {
       "priceKey": "op09-090",
@@ -9502,6 +9663,13 @@
       "confirmedBy": "variant-tags",
       "cardNumber": "OP12-010",
       "variantId": "OP12-010"
+    },
+    "OP12-012::OP12-012": {
+      "priceKey": "op12-012",
+      "method": "normal-variant-tags",
+      "confirmedBy": "variant-tags",
+      "cardNumber": "OP12-012",
+      "variantId": "OP12-012"
     },
     "OP12-014::OP12-014": {
       "priceKey": "op12-014",
@@ -14011,6 +14179,13 @@
       "cardNumber": "OP17-109",
       "variantId": "OP17-109"
     },
+    "OP17-109::OP17-109_p1": {
+      "priceKey": "op17-109@parallel+sp",
+      "method": "image-path",
+      "confirmedBy": "image-path",
+      "cardNumber": "OP17-109",
+      "variantId": "OP17-109_p1"
+    },
     "OP17-110::OP17-110": {
       "priceKey": "op17-110",
       "method": "normal-variant-tags",
@@ -14123,6 +14298,13 @@
       "cardNumber": "OP17-119",
       "variantId": "OP17-119_p1"
     },
+    "OP18-001::OP18-001_p1": {
+      "priceKey": "op18-001@leader-parallel",
+      "method": "image-path",
+      "confirmedBy": "image-path",
+      "cardNumber": "OP18-001",
+      "variantId": "OP18-001_p1"
+    },
     "OP18-002::OP18-002": {
       "priceKey": "op18-002",
       "method": "image-path",
@@ -14136,6 +14318,13 @@
       "confirmedBy": "image-path",
       "cardNumber": "OP18-004",
       "variantId": "OP18-004"
+    },
+    "OP18-004::OP18-004_p1": {
+      "priceKey": "op18-004@parallel",
+      "method": "image-path",
+      "confirmedBy": "image-path",
+      "cardNumber": "OP18-004",
+      "variantId": "OP18-004_p1"
     },
     "OP18-008::OP18-008": {
       "priceKey": "op18-008",
@@ -14165,6 +14354,13 @@
       "cardNumber": "OP18-011",
       "variantId": "OP18-011"
     },
+    "OP18-011::OP18-011_p1": {
+      "priceKey": "op18-011@parallel",
+      "method": "image-path",
+      "confirmedBy": "image-path",
+      "cardNumber": "OP18-011",
+      "variantId": "OP18-011_p1"
+    },
     "OP18-013::OP18-013": {
       "priceKey": "op18-013",
       "method": "image-path",
@@ -14193,6 +14389,20 @@
       "cardNumber": "OP18-020",
       "variantId": "OP18-020"
     },
+    "OP18-021::OP18-021_p1": {
+      "priceKey": "op18-021@leader-parallel",
+      "method": "image-path",
+      "confirmedBy": "image-path",
+      "cardNumber": "OP18-021",
+      "variantId": "OP18-021_p1"
+    },
+    "OP18-022::OP18-022_p1": {
+      "priceKey": "op18-022@leader-parallel",
+      "method": "image-path",
+      "confirmedBy": "image-path",
+      "cardNumber": "OP18-022",
+      "variantId": "OP18-022_p1"
+    },
     "OP18-026::OP18-026": {
       "priceKey": "op18-026",
       "method": "image-path",
@@ -14214,6 +14424,13 @@
       "cardNumber": "OP18-029",
       "variantId": "OP18-029"
     },
+    "OP18-029::OP18-029_p1": {
+      "priceKey": "op18-029@parallel",
+      "method": "image-path",
+      "confirmedBy": "image-path",
+      "cardNumber": "OP18-029",
+      "variantId": "OP18-029_p1"
+    },
     "OP18-031::OP18-031": {
       "priceKey": "op18-031",
       "method": "image-path",
@@ -14221,12 +14438,26 @@
       "cardNumber": "OP18-031",
       "variantId": "OP18-031"
     },
+    "OP18-031::OP18-031_p1": {
+      "priceKey": "op18-031@parallel",
+      "method": "image-path",
+      "confirmedBy": "image-path",
+      "cardNumber": "OP18-031",
+      "variantId": "OP18-031_p1"
+    },
     "OP18-034::OP18-034": {
       "priceKey": "op18-034",
       "method": "image-path",
       "confirmedBy": "image-path",
       "cardNumber": "OP18-034",
       "variantId": "OP18-034"
+    },
+    "OP18-034::OP18-034_p1": {
+      "priceKey": "op18-034@parallel",
+      "method": "image-path",
+      "confirmedBy": "image-path",
+      "cardNumber": "OP18-034",
+      "variantId": "OP18-034_p1"
     },
     "OP18-036::OP18-036": {
       "priceKey": "op18-036",
@@ -14249,6 +14480,13 @@
       "cardNumber": "OP18-039",
       "variantId": "OP18-039"
     },
+    "OP18-041::OP18-041_p1": {
+      "priceKey": "op18-041@leader-parallel",
+      "method": "image-path",
+      "confirmedBy": "image-path",
+      "cardNumber": "OP18-041",
+      "variantId": "OP18-041_p1"
+    },
     "OP18-044::OP18-044": {
       "priceKey": "op18-044",
       "method": "image-path",
@@ -14263,12 +14501,26 @@
       "cardNumber": "OP18-046",
       "variantId": "OP18-046"
     },
+    "OP18-046::OP18-046_p1": {
+      "priceKey": "op18-046@parallel",
+      "method": "image-path",
+      "confirmedBy": "image-path",
+      "cardNumber": "OP18-046",
+      "variantId": "OP18-046_p1"
+    },
     "OP18-048::OP18-048": {
       "priceKey": "op18-048",
       "method": "image-path",
       "confirmedBy": "image-path",
       "cardNumber": "OP18-048",
       "variantId": "OP18-048"
+    },
+    "OP18-048::OP18-048_p1": {
+      "priceKey": "op18-048@parallel",
+      "method": "image-path",
+      "confirmedBy": "image-path",
+      "cardNumber": "OP18-048",
+      "variantId": "OP18-048_p1"
     },
     "OP18-050::OP18-050": {
       "priceKey": "op18-050",
@@ -14283,6 +14535,13 @@
       "confirmedBy": "image-path",
       "cardNumber": "OP18-051",
       "variantId": "OP18-051"
+    },
+    "OP18-051::OP18-051_p1": {
+      "priceKey": "op18-051@parallel",
+      "method": "image-path",
+      "confirmedBy": "image-path",
+      "cardNumber": "OP18-051",
+      "variantId": "OP18-051_p1"
     },
     "OP18-052::OP18-052": {
       "priceKey": "op18-052",
@@ -14319,12 +14578,26 @@
       "cardNumber": "OP18-059",
       "variantId": "OP18-059"
     },
+    "OP18-060::OP18-060_p1": {
+      "priceKey": "op18-060@leader-parallel",
+      "method": "image-path",
+      "confirmedBy": "image-path",
+      "cardNumber": "OP18-060",
+      "variantId": "OP18-060_p1"
+    },
     "OP18-061::OP18-061": {
       "priceKey": "op18-061",
       "method": "image-path",
       "confirmedBy": "image-path",
       "cardNumber": "OP18-061",
       "variantId": "OP18-061"
+    },
+    "OP18-061::OP18-061_p1": {
+      "priceKey": "op18-061@parallel",
+      "method": "image-path",
+      "confirmedBy": "image-path",
+      "cardNumber": "OP18-061",
+      "variantId": "OP18-061_p1"
     },
     "OP18-063::OP18-063": {
       "priceKey": "op18-063",
@@ -14340,12 +14613,33 @@
       "cardNumber": "OP18-064",
       "variantId": "OP18-064"
     },
+    "OP18-064::OP18-064_p1": {
+      "priceKey": "op18-064@parallel+トレジャレア",
+      "method": "image-path",
+      "confirmedBy": "image-path",
+      "cardNumber": "OP18-064",
+      "variantId": "OP18-064_p1"
+    },
     "OP18-065::OP18-065": {
       "priceKey": "op18-065",
       "method": "image-path",
       "confirmedBy": "image-path",
       "cardNumber": "OP18-065",
       "variantId": "OP18-065"
+    },
+    "OP18-065::OP18-065_p1": {
+      "priceKey": "op18-065@parallel",
+      "method": "image-path",
+      "confirmedBy": "image-path",
+      "cardNumber": "OP18-065",
+      "variantId": "OP18-065_p1"
+    },
+    "OP18-065::OP18-065_p2": {
+      "priceKey": "op18-065@comic+神の騎士団",
+      "method": "image-path",
+      "confirmedBy": "image-path",
+      "cardNumber": "OP18-065",
+      "variantId": "OP18-065_p2"
     },
     "OP18-070::OP18-070": {
       "priceKey": "op18-070",
@@ -14403,6 +14697,13 @@
       "cardNumber": "OP18-079",
       "variantId": "OP18-079"
     },
+    "OP18-079::OP18-079_p1": {
+      "priceKey": "op18-079@leader-parallel",
+      "method": "image-path",
+      "confirmedBy": "image-path",
+      "cardNumber": "OP18-079",
+      "variantId": "OP18-079_p1"
+    },
     "OP18-080::OP18-080": {
       "priceKey": "op18-080",
       "method": "image-path",
@@ -14417,12 +14718,33 @@
       "cardNumber": "OP18-083",
       "variantId": "OP18-083"
     },
+    "OP18-083::OP18-083_p1": {
+      "priceKey": "op18-083@parallel",
+      "method": "image-path",
+      "confirmedBy": "image-path",
+      "cardNumber": "OP18-083",
+      "variantId": "OP18-083_p1"
+    },
     "OP18-084::OP18-084": {
       "priceKey": "op18-084",
       "method": "image-path",
       "confirmedBy": "image-path",
       "cardNumber": "OP18-084",
       "variantId": "OP18-084"
+    },
+    "OP18-084::OP18-084_p1": {
+      "priceKey": "op18-084@parallel",
+      "method": "image-path",
+      "confirmedBy": "image-path",
+      "cardNumber": "OP18-084",
+      "variantId": "OP18-084_p1"
+    },
+    "OP18-084::OP18-084_p2": {
+      "priceKey": "op18-084@parallel+sp",
+      "method": "image-path",
+      "confirmedBy": "image-path",
+      "cardNumber": "OP18-084",
+      "variantId": "OP18-084_p2"
     },
     "OP18-085::OP18-085": {
       "priceKey": "op18-085",
@@ -14438,12 +14760,26 @@
       "cardNumber": "OP18-088",
       "variantId": "OP18-088"
     },
+    "OP18-088::OP18-088_p1": {
+      "priceKey": "op18-088@parallel",
+      "method": "image-path",
+      "confirmedBy": "image-path",
+      "cardNumber": "OP18-088",
+      "variantId": "OP18-088_p1"
+    },
     "OP18-092::OP18-092": {
       "priceKey": "op18-092",
       "method": "image-path",
       "confirmedBy": "image-path",
       "cardNumber": "OP18-092",
       "variantId": "OP18-092"
+    },
+    "OP18-093::OP18-093": {
+      "priceKey": "op18-093",
+      "method": "normal-variant-tags",
+      "confirmedBy": "variant-tags",
+      "cardNumber": "OP18-093",
+      "variantId": "OP18-093"
     },
     "OP18-095::OP18-095": {
       "priceKey": "op18-095",
@@ -14459,6 +14795,13 @@
       "cardNumber": "OP18-096",
       "variantId": "OP18-096"
     },
+    "OP18-096::OP18-096_p1": {
+      "priceKey": "op18-096@parallel",
+      "method": "image-path",
+      "confirmedBy": "image-path",
+      "cardNumber": "OP18-096",
+      "variantId": "OP18-096_p1"
+    },
     "OP18-097::OP18-097": {
       "priceKey": "op18-097",
       "method": "image-path",
@@ -14473,12 +14816,26 @@
       "cardNumber": "OP18-099",
       "variantId": "OP18-099"
     },
+    "OP18-099::OP18-099_p1": {
+      "priceKey": "op18-099@parallel",
+      "method": "image-path",
+      "confirmedBy": "image-path",
+      "cardNumber": "OP18-099",
+      "variantId": "OP18-099_p1"
+    },
     "OP18-100::OP18-100": {
       "priceKey": "op18-100",
       "method": "image-path",
       "confirmedBy": "image-path",
       "cardNumber": "OP18-100",
       "variantId": "OP18-100"
+    },
+    "OP18-100::OP18-100_p1": {
+      "priceKey": "op18-100@parallel",
+      "method": "image-path",
+      "confirmedBy": "image-path",
+      "cardNumber": "OP18-100",
+      "variantId": "OP18-100_p1"
     },
     "OP18-101::OP18-101": {
       "priceKey": "op18-101",
@@ -14529,6 +14886,13 @@
       "cardNumber": "OP18-113",
       "variantId": "OP18-113"
     },
+    "OP18-113::OP18-113_p1": {
+      "priceKey": "op18-113@parallel",
+      "method": "image-path",
+      "confirmedBy": "image-path",
+      "cardNumber": "OP18-113",
+      "variantId": "OP18-113_p1"
+    },
     "OP18-115::OP18-115": {
       "priceKey": "op18-115",
       "method": "image-path",
@@ -14557,12 +14921,33 @@
       "cardNumber": "OP18-118",
       "variantId": "OP18-118"
     },
+    "OP18-118::OP18-118_p1": {
+      "priceKey": "op18-118@parallel",
+      "method": "image-path",
+      "confirmedBy": "image-path",
+      "cardNumber": "OP18-118",
+      "variantId": "OP18-118_p1"
+    },
     "OP18-119::OP18-119": {
       "priceKey": "op18-119",
       "method": "image-path",
       "confirmedBy": "image-path",
       "cardNumber": "OP18-119",
       "variantId": "OP18-119"
+    },
+    "OP18-119::OP18-119_p1": {
+      "priceKey": "op18-119@parallel+特別イラスト",
+      "method": "image-path",
+      "confirmedBy": "image-path",
+      "cardNumber": "OP18-119",
+      "variantId": "OP18-119_p1"
+    },
+    "OP18-119::OP18-119_p2": {
+      "priceKey": "op18-119@parallel+特別イラスト+箔押し",
+      "method": "image-path",
+      "confirmedBy": "image-path",
+      "cardNumber": "OP18-119",
+      "variantId": "OP18-119_p2"
     },
     "P-001::P-001_p1": {
       "priceKey": "p-001@parallel+promo+プレミアムカドコレクション25周年エディション",
@@ -15012,13 +15397,6 @@
       "cardNumber": "P-066",
       "variantId": "P-066"
     },
-    "P-066::P-066_p1": {
-      "priceKey": "p-066@parallel+promo+プロモションパックex",
-      "method": "image-path",
-      "confirmedBy": "image-path",
-      "cardNumber": "P-066",
-      "variantId": "P-066_p1"
-    },
     "P-067::P-067": {
       "priceKey": "p-067",
       "method": "normal-variant-tags",
@@ -15089,13 +15467,6 @@
       "cardNumber": "P-081",
       "variantId": "P-081_p1"
     },
-    "P-082::P-082_p1": {
-      "priceKey": "p-082@p1+promo+vジャンプ",
-      "method": "image-path",
-      "confirmedBy": "image-path",
-      "cardNumber": "P-082",
-      "variantId": "P-082_p1"
-    },
     "P-084::P-084": {
       "priceKey": "p-084",
       "method": "normal-variant-tags",
@@ -15130,6 +15501,13 @@
       "confirmedBy": "image-path",
       "cardNumber": "P-088",
       "variantId": "P-088_p1"
+    },
+    "P-088::P-088_r1": {
+      "priceKey": "p-088@prb02+promo",
+      "method": "image-path",
+      "confirmedBy": "image-path",
+      "cardNumber": "P-088",
+      "variantId": "P-088_r1"
     },
     "P-089::P-089": {
       "priceKey": "p-089",
@@ -15524,7 +15902,7 @@
       "variantId": "ST01-006_p4"
     },
     "ST01-006::ST01-006_p6": {
-      "priceKey": "st01-006@promo",
+      "priceKey": "st01-006@flagship+promo",
       "method": "image-path",
       "confirmedBy": "image-path",
       "cardNumber": "ST01-006",
@@ -15676,6 +16054,13 @@
       "confirmedBy": "image-path",
       "cardNumber": "ST01-013",
       "variantId": "ST01-013_p5"
+    },
+    "ST01-014::ST01-014_p3": {
+      "priceKey": "st01-014@full-art",
+      "method": "image-path",
+      "confirmedBy": "image-path",
+      "cardNumber": "ST01-014",
+      "variantId": "ST01-014_p3"
     },
     "ST01-015::ST01-015_p3": {
       "priceKey": "st01-015@parallel+promo+スタンダドバトル",
@@ -15908,13 +16293,6 @@
       "cardNumber": "ST04-003",
       "variantId": "ST04-003_p4"
     },
-    "ST04-003::ST04-003_p5": {
-      "priceKey": "st04-003@parallel+promo+プロモションパックex",
-      "method": "image-path",
-      "confirmedBy": "image-path",
-      "cardNumber": "ST04-003",
-      "variantId": "ST04-003_p5"
-    },
     "ST04-004::ST04-004": {
       "priceKey": "st04-004",
       "method": "normal-variant-tags",
@@ -15930,7 +16308,7 @@
       "variantId": "ST04-005"
     },
     "ST04-005::ST04-005_p2": {
-      "priceKey": "st04-005@promo",
+      "priceKey": "st04-005@flagship+promo",
       "method": "image-path",
       "confirmedBy": "image-path",
       "cardNumber": "ST04-005",
@@ -16925,8 +17303,8 @@
     },
     "ST21-001::ST21-001": {
       "priceKey": "st21-001",
-      "method": "image-path",
-      "confirmedBy": "image-path",
+      "method": "normal-variant-tags",
+      "confirmedBy": "variant-tags",
       "cardNumber": "ST21-001",
       "variantId": "ST21-001"
     },
@@ -17534,8 +17912,8 @@
     },
     "ST30-004::ST30-004": {
       "priceKey": "st30-004",
-      "method": "normal-variant-tags",
-      "confirmedBy": "variant-tags",
+      "method": "image-path",
+      "confirmedBy": "image-path",
       "cardNumber": "ST30-004",
       "variantId": "ST30-004"
     },
