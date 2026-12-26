@@ -82,14 +82,14 @@
     },
     "priceStats": {
       "min": 40000,
-      "max": 150000,
-      "ratio": 3.8
+      "max": 132000,
+      "ratio": 3.3
     },
-    "maxPrice": 150000,
+    "maxPrice": 132000,
     "riskLevel": "high",
     "warnings": [
       "同一店舗の複数商品を含む（mercard 2件）",
-      "価格差 約3.8倍（価格は参考情報）",
+      "価格差 約3.3倍（価格は参考情報）",
       "店舗間の画像比較データなし"
     ],
     "duplicateShops": [
@@ -110,7 +110,7 @@
         "tags": [
           "comic"
         ],
-        "latestPrice": 150000,
+        "latestPrice": 132000,
         "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP11-118_p2.png"
       },
       {
@@ -1490,7 +1490,7 @@
       {
         "shopId": "mercard",
         "shopName": "メルカード",
-        "sourceKey": "st01-006@flagship+promo",
+        "sourceKey": "st01-006@promo",
         "identityKey": "st01-006@promo",
         "name": "トニートニー・チョッパー【プロモ】《赤》 フラッグシップバトル版ST01-006",
         "modelNo": "ST01-006",
@@ -16235,6 +16235,21 @@
       {
         "shopId": "mercard",
         "shopName": "メルカード",
+        "sourceKey": "op01-016@eb05+parallel+sp",
+        "identityKey": "op01-016@eb05+parallel+sp",
+        "name": "ナミ【SPパラレル】《赤》 SPOP01-016『EB05』",
+        "modelNo": "SPOP01-016『EB05』",
+        "tags": [
+          "eb05",
+          "parallel",
+          "sp"
+        ],
+        "latestPrice": 18000,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/EB05/69.png"
+      },
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
         "sourceKey": "op01-016@op05+parallel+sp+和柄sp",
         "identityKey": "op01-016@op05+parallel+sp+和柄sp",
         "name": "ナミ【SPパラレル】《赤》 和柄SPOP01-016『OP05』",
@@ -16247,21 +16262,6 @@
         ],
         "latestPrice": 18000,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20230909_c53b9c.png"
-      },
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "op01-016@eb05+parallel+sp",
-        "identityKey": "op01-016@eb05+parallel+sp",
-        "name": "ナミ【SPパラレル】《赤》 SPOP01-016『EB05』",
-        "modelNo": "SPOP01-016『EB05』",
-        "tags": [
-          "eb05",
-          "parallel",
-          "sp"
-        ],
-        "latestPrice": 17000,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/EB05/69.png"
       },
       {
         "shopId": "mercard",
@@ -16299,9 +16299,9 @@
       "totalRecords": 4
     },
     "priceStats": {
-      "min": 7000,
+      "min": 7500,
       "max": 17000,
-      "ratio": 2.4
+      "ratio": 2.3
     },
     "maxPrice": 17000,
     "riskLevel": "medium",
@@ -16378,7 +16378,7 @@
           "prb02",
           "sp"
         ],
-        "latestPrice": 7000,
+        "latestPrice": 7500,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/PRB02/102.png"
       }
     ]
@@ -20761,66 +20761,6 @@
     ]
   },
   {
-    "candidateId": "candidate_OP17-022_comic",
-    "suggestedCanonicalId": "OP17-022_COMIC",
-    "canonicalName": "シャンクス【コミック版パラレル】《緑》 OP17-022",
-    "modelCode": "OP17-022",
-    "signature": "comic",
-    "candidateScore": 67,
-    "confidence": 67,
-    "nameScore": 10,
-    "imageScore": null,
-    "imageStats": {
-      "max": null,
-      "median": null,
-      "min": null,
-      "pairCount": 0,
-      "hashedRecords": 0,
-      "totalRecords": 2
-    },
-    "priceStats": {
-      "min": 100000,
-      "max": 110000,
-      "ratio": 1.1
-    },
-    "maxPrice": 110000,
-    "riskLevel": "low",
-    "warnings": [
-      "店舗間の画像比較データなし"
-    ],
-    "duplicateShops": [],
-    "conditionConflict": false,
-    "records": [
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "op17-022@comic+コミック",
-        "identityKey": "op17-022@comic+コミック",
-        "name": "シャンクス【コミック版パラレル】《緑》 OP17-022",
-        "modelNo": "コミックパラレル版OP17-022",
-        "tags": [
-          "comic",
-          "コミック"
-        ],
-        "latestPrice": 110000,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP17/124.png"
-      },
-      {
-        "shopId": "torecard",
-        "shopName": "トレカード秋葉原",
-        "sourceKey": "op17-022@comic",
-        "identityKey": "op17-022@comic",
-        "name": "シャンクス 【SR】【スーパーパラレル】【緑】【OP17-022】",
-        "modelNo": "OP17-022",
-        "tags": [
-          "comic"
-        ],
-        "latestPrice": 100000,
-        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP17-022_p2.png"
-      }
-    ]
-  },
-  {
     "candidateId": "candidate_OP09-093_parallel_silver_sp",
     "suggestedCanonicalId": "OP09-093_PARALLEL_SILVER_SP",
     "canonicalName": "マーシャル・D・ティーチ『銀』【三周年SPパラレル】《黒》 SPOP09-093『OP12』",
@@ -20886,6 +20826,66 @@
     ]
   },
   {
+    "candidateId": "candidate_OP17-022_comic",
+    "suggestedCanonicalId": "OP17-022_COMIC",
+    "canonicalName": "シャンクス【コミック版パラレル】《緑》 OP17-022",
+    "modelCode": "OP17-022",
+    "signature": "comic",
+    "candidateScore": 67,
+    "confidence": 67,
+    "nameScore": 10,
+    "imageScore": null,
+    "imageStats": {
+      "max": null,
+      "median": null,
+      "min": null,
+      "pairCount": 0,
+      "hashedRecords": 0,
+      "totalRecords": 2
+    },
+    "priceStats": {
+      "min": 100000,
+      "max": 100000,
+      "ratio": 1
+    },
+    "maxPrice": 100000,
+    "riskLevel": "low",
+    "warnings": [
+      "店舗間の画像比較データなし"
+    ],
+    "duplicateShops": [],
+    "conditionConflict": false,
+    "records": [
+      {
+        "shopId": "torecard",
+        "shopName": "トレカード秋葉原",
+        "sourceKey": "op17-022@comic",
+        "identityKey": "op17-022@comic",
+        "name": "シャンクス 【SR】【スーパーパラレル】【緑】【OP17-022】",
+        "modelNo": "OP17-022",
+        "tags": [
+          "comic"
+        ],
+        "latestPrice": 100000,
+        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP17-022_p2.png"
+      },
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "op17-022@comic+コミック",
+        "identityKey": "op17-022@comic+コミック",
+        "name": "シャンクス【コミック版パラレル】《緑》 OP17-022",
+        "modelNo": "コミックパラレル版OP17-022",
+        "tags": [
+          "comic",
+          "コミック"
+        ],
+        "latestPrice": 100000,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP17/124.png"
+      }
+    ]
+  },
+  {
     "candidateId": "candidate_OP09-004_gold_parallel_sp",
     "suggestedCanonicalId": "OP09-004_GOLD_PARALLEL_SP",
     "canonicalName": "シャンクス『金』【三周年SPパラレル】《赤》 SPOP09-004『OP13』",
@@ -20904,9 +20904,9 @@
       "totalRecords": 2
     },
     "priceStats": {
-      "min": 70000,
+      "min": 65000,
       "max": 75000,
-      "ratio": 1.1
+      "ratio": 1.2
     },
     "maxPrice": 75000,
     "riskLevel": "low",
@@ -20945,7 +20945,7 @@
           "sp",
           "三周年"
         ],
-        "latestPrice": 70000,
+        "latestPrice": 65000,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP13/7.png"
       }
     ]
@@ -21385,8 +21385,8 @@
     "canonicalName": "シャンクス『銀』【三周年SPパラレル】《赤》 SPOP09-004『OP13』",
     "modelCode": "OP09-004",
     "signature": "parallel+silver+sp",
-    "candidateScore": 69,
-    "confidence": 69,
+    "candidateScore": 68,
+    "confidence": 68,
     "nameScore": 17,
     "imageScore": null,
     "imageStats": {
@@ -21398,9 +21398,9 @@
       "totalRecords": 2
     },
     "priceStats": {
-      "min": 45000,
+      "min": 40000,
       "max": 50000,
-      "ratio": 1.1
+      "ratio": 1.3
     },
     "maxPrice": 50000,
     "riskLevel": "low",
@@ -21439,7 +21439,7 @@
           "sp",
           "三周年"
         ],
-        "latestPrice": 45000,
+        "latestPrice": 40000,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP13/8.png"
       }
     ]
@@ -21681,7 +21681,7 @@
       {
         "shopId": "torecard",
         "shopName": "トレカード秋葉原",
-        "sourceKey": "op06-069@asia+flagship+promo+unopened",
+        "sourceKey": "op06-069@asia+promo+unopened",
         "identityKey": "op06-069@asia+flagship+promo+unopened",
         "name": "ヴィンスモーク・レイジュ 【SR】【パラレル】【プロモ】【未開封】【Asia】【フラッグシップバトル】【紫】【OP06-069】",
         "modelNo": "OP06-069",
@@ -21747,7 +21747,7 @@
       {
         "shopId": "torecard",
         "shopName": "トレカード秋葉原",
-        "sourceKey": "op09-069@asia+flagship+promo+unopened",
+        "sourceKey": "op09-069@asia+promo+unopened",
         "identityKey": "op09-069@asia+flagship+promo+unopened",
         "name": "トラファルガー・ロー 【R】【パラレル】【プロモ】【未開封】【Asia】【フラッグシップバトル】【紫】【OP09-069】",
         "modelNo": "OP09-069",
@@ -23671,7 +23671,7 @@
       {
         "shopId": "torecard",
         "shopName": "トレカード秋葉原",
-        "sourceKey": "op06-093@asia+flagship+promo+unopened",
+        "sourceKey": "op06-093@asia+promo+unopened",
         "identityKey": "op06-093@asia+flagship+promo+unopened",
         "name": "ペローナ 【SR】【パラレル】【プロモ】【未開封】【Asia】【フラッグシップバトル】【黒】【OP06-093】",
         "modelNo": "OP06-093",
@@ -24975,7 +24975,7 @@
       {
         "shopId": "torecard",
         "shopName": "トレカード秋葉原",
-        "sourceKey": "op08-067@asia+flagship+promo+unopened",
+        "sourceKey": "op08-067@asia+promo+unopened",
         "identityKey": "op08-067@asia+flagship+promo+unopened",
         "name": "シャーロット・プリン 【R】【パラレル】【プロモ】【未開封】【Asia】【フラッグシップバトル】【紫】【OP08-067】",
         "modelNo": "OP08-067",
@@ -25832,7 +25832,7 @@
       {
         "shopId": "torecard",
         "shopName": "トレカード秋葉原",
-        "sourceKey": "eb01-012@asia+flagship+promo+unopened",
+        "sourceKey": "eb01-012@asia+promo+unopened",
         "identityKey": "eb01-012@asia+flagship+promo+unopened",
         "name": "キャベンディッシュ 【SR】【パラレル】【プロモ】【未開封】【Asia】【フラッグシップバトル】【緑】【EB01-012】",
         "modelNo": "EB01-012",
@@ -26265,7 +26265,7 @@
       {
         "shopId": "torecard",
         "shopName": "トレカード秋葉原",
-        "sourceKey": "op08-084@asia+flagship+promo+unopened",
+        "sourceKey": "op08-084@asia+promo+unopened",
         "identityKey": "op08-084@asia+flagship+promo+unopened",
         "name": "ジャック 【SR】【パラレル】【プロモ】【未開封】【フラッグシップバトル】【Asia】【黒】【OP08-084】",
         "modelNo": "OP08-084",
