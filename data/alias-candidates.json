@@ -63,86 +63,6 @@
     ]
   },
   {
-    "candidateId": "candidate_OP11-118_comic",
-    "suggestedCanonicalId": "OP11-118_COMIC",
-    "canonicalName": "モンキー・D・ルフィ【コミック版パラレル】《青》",
-    "modelCode": "OP11-118",
-    "signature": "comic",
-    "candidateScore": 66,
-    "confidence": 66,
-    "nameScore": 19,
-    "imageScore": null,
-    "imageStats": {
-      "max": null,
-      "median": null,
-      "min": null,
-      "pairCount": 0,
-      "hashedRecords": 1,
-      "totalRecords": 3
-    },
-    "priceStats": {
-      "min": 40000,
-      "max": 132000,
-      "ratio": 3.3
-    },
-    "maxPrice": 132000,
-    "riskLevel": "high",
-    "warnings": [
-      "同一店舗の複数商品を含む（mercard 2件）",
-      "価格差 約3.3倍（価格は参考情報）",
-      "店舗間の画像比較データなし"
-    ],
-    "duplicateShops": [
-      {
-        "shopId": "mercard",
-        "count": 2
-      }
-    ],
-    "conditionConflict": false,
-    "records": [
-      {
-        "shopId": "torecard",
-        "shopName": "トレカード秋葉原",
-        "sourceKey": "op11-118@comic",
-        "identityKey": "op11-118@comic",
-        "name": "モンキー・Ｄ・ルフィ 【シークレット】【スーパーパラレル】【青】【OP11-118】",
-        "modelNo": "OP11-118",
-        "tags": [
-          "comic"
-        ],
-        "latestPrice": 132000,
-        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP11-118_p2.png"
-      },
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "op11-118@comic",
-        "identityKey": "op11-118@comic",
-        "name": "モンキー・D・ルフィ【コミック版パラレル】《青》 OP11-118",
-        "modelNo": "OP11-118",
-        "tags": [
-          "comic"
-        ],
-        "latestPrice": 110000,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP11/126.png"
-      },
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "op11-118@comic+コミック",
-        "identityKey": "op11-118@comic+コミック",
-        "name": "モンキー・D・ルフィ【コミック版パラレル】《青》",
-        "modelNo": "コミックパラレル版OP11-118",
-        "tags": [
-          "comic",
-          "コミック"
-        ],
-        "latestPrice": 40000,
-        "imageUrl": ""
-      }
-    ]
-  },
-  {
     "candidateId": "candidate_ST01-007_parallel_promo",
     "suggestedCanonicalId": "ST01-007_PARALLEL_PROMO",
     "canonicalName": "ナミ【プロモ】《赤》",
@@ -351,201 +271,6 @@
         ],
         "latestPrice": 8000,
         "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/ST15-005_p1.png"
-      }
-    ]
-  },
-  {
-    "candidateId": "candidate_ST21-014_promo",
-    "suggestedCanonicalId": "ST21-014_PROMO",
-    "canonicalName": "モンキー・Ｄ・ルフィ【プロモ】《赤》",
-    "modelCode": "ST21-014",
-    "signature": "promo",
-    "candidateScore": 65,
-    "confidence": 65,
-    "nameScore": 19,
-    "imageScore": 100,
-    "imageStats": {
-      "max": 100,
-      "median": 100,
-      "min": 100,
-      "pairCount": 2,
-      "hashedRecords": 3,
-      "totalRecords": 4
-    },
-    "priceStats": {
-      "min": 10000,
-      "max": 80000,
-      "ratio": 8
-    },
-    "maxPrice": 80000,
-    "riskLevel": "high",
-    "warnings": [
-      "同一店舗の複数商品を含む（torecard 2件、mercard 2件）",
-      "価格差 約8倍（価格は参考情報）"
-    ],
-    "duplicateShops": [
-      {
-        "shopId": "torecard",
-        "count": 2
-      },
-      {
-        "shopId": "mercard",
-        "count": 2
-      }
-    ],
-    "conditionConflict": false,
-    "records": [
-      {
-        "shopId": "torecard",
-        "shopName": "トレカード秋葉原",
-        "sourceKey": "st21-014@onepiecemagazine+promo",
-        "identityKey": "st21-014@onepiecemagazine+promo",
-        "name": "モンキー・D・ルフィ 【SR】【プロモ】【ONE PIECE magazine】【赤】【ST21-014】",
-        "modelNo": "ONE PIECE magazine版ST21-014",
-        "tags": [
-          "onepiecemagazine",
-          "promo"
-        ],
-        "latestPrice": 80000,
-        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/ST21-014_p3.png"
-      },
-      {
-        "shopId": "torecard",
-        "shopName": "トレカード秋葉原",
-        "sourceKey": "st21-014@promo",
-        "identityKey": "st21-014@promo",
-        "name": "モンキー・Ｄ・ルフィ【プロモ】《赤》",
-        "modelNo": "ST21-014",
-        "tags": [
-          "promo"
-        ],
-        "latestPrice": 25000,
-        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/ST21-014_p3.png"
-      },
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "st21-014@promo",
-        "identityKey": "st21-014@promo",
-        "name": "モンキー・Ｄ・ルフィ【プロモ】《赤》",
-        "modelNo": "ST21-014",
-        "tags": [
-          "promo"
-        ],
-        "latestPrice": 22000,
-        "imageUrl": "https://www.mercardop.jp/data/mercardop/product/20250907_1bfd0d.png"
-      },
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "st21-014@onepiecemagazine+promo",
-        "identityKey": "st21-014@onepiecemagazine+promo",
-        "name": "モンキー・D・ルフィ【プロモ】《赤》 ONE PIECE magazine版ST21-014",
-        "modelNo": "ONE PIECE magazine版ST21-014",
-        "tags": [
-          "onepiecemagazine",
-          "promo"
-        ],
-        "latestPrice": 10000,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20250907_1bfd0d.png"
-      }
-    ]
-  },
-  {
-    "candidateId": "candidate_OP17-079_leader-parallel",
-    "suggestedCanonicalId": "OP17-079_LEADER-PARALLEL",
-    "canonicalName": "モンキー・D・ルフィ【リーダーパラレル】《黒》 OP17-079",
-    "modelCode": "OP17-079",
-    "signature": "leader-parallel",
-    "candidateScore": 64,
-    "confidence": 64,
-    "nameScore": 15,
-    "imageScore": null,
-    "imageStats": {
-      "max": null,
-      "median": null,
-      "min": null,
-      "pairCount": 0,
-      "hashedRecords": 0,
-      "totalRecords": 4
-    },
-    "priceStats": {
-      "min": 1300,
-      "max": 80000,
-      "ratio": 61.5
-    },
-    "maxPrice": 80000,
-    "riskLevel": "high",
-    "warnings": [
-      "同一店舗の複数商品を含む（torecard 2件、mercard 2件）",
-      "価格差 約61.5倍（価格は参考情報）",
-      "店舗間の画像比較データなし"
-    ],
-    "duplicateShops": [
-      {
-        "shopId": "torecard",
-        "count": 2
-      },
-      {
-        "shopId": "mercard",
-        "count": 2
-      }
-    ],
-    "conditionConflict": false,
-    "records": [
-      {
-        "shopId": "torecard",
-        "shopName": "トレカード秋葉原",
-        "sourceKey": "op17-079@leader-parallel+スパ",
-        "identityKey": "op17-079@leader-parallel+スパ",
-        "name": "モンキー・Ｄ・ルフィ 【スーパーリーダーパラレル】【黒】【OP17-079】",
-        "modelNo": "OP17-079",
-        "tags": [
-          "leader-parallel",
-          "スパ"
-        ],
-        "latestPrice": 80000,
-        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP17-079_p2.png"
-      },
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "op17-079@leader-parallel+コミック",
-        "identityKey": "op17-079@leader-parallel+コミック",
-        "name": "モンキー・D・ルフィ【コミック版リーダーパラレル】《黒》 OP17-079",
-        "modelNo": "コミックリーダーパラレル版OP17-079",
-        "tags": [
-          "leader-parallel",
-          "コミック"
-        ],
-        "latestPrice": 65000,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP17/122.png"
-      },
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "op17-079@leader-parallel",
-        "identityKey": "op17-079@leader-parallel",
-        "name": "モンキー・D・ルフィ【リーダーパラレル】《黒》 OP17-079",
-        "modelNo": "パラレル版OP17-079",
-        "tags": [
-          "leader-parallel"
-        ],
-        "latestPrice": 1300,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP17/142.png"
-      },
-      {
-        "shopId": "torecard",
-        "shopName": "トレカード秋葉原",
-        "sourceKey": "op17-079@leader-parallel",
-        "identityKey": "op17-079@leader-parallel",
-        "name": "モンキー・Ｄ・ルフィ 【リーダーパラレル】【黒】【OP17-079】",
-        "modelNo": "パラレル版OP17-079",
-        "tags": [
-          "leader-parallel"
-        ],
-        "latestPrice": 1300,
-        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP17-079_p1.png"
       }
     ]
   },
@@ -798,6 +523,104 @@
         ],
         "latestPrice": 2800,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/EB05/80.png"
+      }
+    ]
+  },
+  {
+    "candidateId": "candidate_OP17-079_leader-parallel",
+    "suggestedCanonicalId": "OP17-079_LEADER-PARALLEL",
+    "canonicalName": "モンキー・D・ルフィ【リーダーパラレル】《黒》 OP17-079",
+    "modelCode": "OP17-079",
+    "signature": "leader-parallel",
+    "candidateScore": 64,
+    "confidence": 64,
+    "nameScore": 15,
+    "imageScore": null,
+    "imageStats": {
+      "max": null,
+      "median": null,
+      "min": null,
+      "pairCount": 0,
+      "hashedRecords": 0,
+      "totalRecords": 4
+    },
+    "priceStats": {
+      "min": 1300,
+      "max": 65000,
+      "ratio": 50
+    },
+    "maxPrice": 65000,
+    "riskLevel": "high",
+    "warnings": [
+      "同一店舗の複数商品を含む（torecard 2件、mercard 2件）",
+      "価格差 約50倍（価格は参考情報）",
+      "店舗間の画像比較データなし"
+    ],
+    "duplicateShops": [
+      {
+        "shopId": "torecard",
+        "count": 2
+      },
+      {
+        "shopId": "mercard",
+        "count": 2
+      }
+    ],
+    "conditionConflict": false,
+    "records": [
+      {
+        "shopId": "torecard",
+        "shopName": "トレカード秋葉原",
+        "sourceKey": "op17-079@leader-parallel+スパ",
+        "identityKey": "op17-079@leader-parallel+スパ",
+        "name": "モンキー・Ｄ・ルフィ 【スーパーリーダーパラレル】【黒】【OP17-079】",
+        "modelNo": "OP17-079",
+        "tags": [
+          "leader-parallel",
+          "スパ"
+        ],
+        "latestPrice": 65000,
+        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP17-079_p2.png"
+      },
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "op17-079@leader-parallel+コミック",
+        "identityKey": "op17-079@leader-parallel+コミック",
+        "name": "モンキー・D・ルフィ【コミック版リーダーパラレル】《黒》 OP17-079",
+        "modelNo": "コミックリーダーパラレル版OP17-079",
+        "tags": [
+          "leader-parallel",
+          "コミック"
+        ],
+        "latestPrice": 65000,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP17/122.png"
+      },
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "op17-079@leader-parallel",
+        "identityKey": "op17-079@leader-parallel",
+        "name": "モンキー・D・ルフィ【リーダーパラレル】《黒》 OP17-079",
+        "modelNo": "パラレル版OP17-079",
+        "tags": [
+          "leader-parallel"
+        ],
+        "latestPrice": 1300,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP17/142.png"
+      },
+      {
+        "shopId": "torecard",
+        "shopName": "トレカード秋葉原",
+        "sourceKey": "op17-079@leader-parallel",
+        "identityKey": "op17-079@leader-parallel",
+        "name": "モンキー・Ｄ・ルフィ 【リーダーパラレル】【黒】【OP17-079】",
+        "modelNo": "パラレル版OP17-079",
+        "tags": [
+          "leader-parallel"
+        ],
+        "latestPrice": 1300,
+        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP17-079_p1.png"
       }
     ]
   },
@@ -1689,7 +1512,7 @@
       {
         "shopId": "mercard",
         "shopName": "メルカード",
-        "sourceKey": "st01-006@flagship+promo",
+        "sourceKey": "st01-006@promo",
         "identityKey": "st01-006@promo",
         "name": "トニートニー・チョッパー【プロモ】《赤》 フラッグシップバトル版ST01-006",
         "modelNo": "ST01-006",
@@ -1740,6 +1563,103 @@
         ],
         "latestPrice": 150,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20260429_b78930.png"
+      }
+    ]
+  },
+  {
+    "candidateId": "candidate_ST21-014_promo",
+    "suggestedCanonicalId": "ST21-014_PROMO",
+    "canonicalName": "モンキー・Ｄ・ルフィ【プロモ】《赤》",
+    "modelCode": "ST21-014",
+    "signature": "promo",
+    "candidateScore": 66,
+    "confidence": 66,
+    "nameScore": 19,
+    "imageScore": 100,
+    "imageStats": {
+      "max": 100,
+      "median": 100,
+      "min": 100,
+      "pairCount": 2,
+      "hashedRecords": 3,
+      "totalRecords": 4
+    },
+    "priceStats": {
+      "min": 8000,
+      "max": 25000,
+      "ratio": 3.1
+    },
+    "maxPrice": 25000,
+    "riskLevel": "high",
+    "warnings": [
+      "同一店舗の複数商品を含む（torecard 2件、mercard 2件）",
+      "価格差 約3.1倍（価格は参考情報）"
+    ],
+    "duplicateShops": [
+      {
+        "shopId": "torecard",
+        "count": 2
+      },
+      {
+        "shopId": "mercard",
+        "count": 2
+      }
+    ],
+    "conditionConflict": false,
+    "records": [
+      {
+        "shopId": "torecard",
+        "shopName": "トレカード秋葉原",
+        "sourceKey": "st21-014@promo",
+        "identityKey": "st21-014@promo",
+        "name": "モンキー・Ｄ・ルフィ【プロモ】《赤》",
+        "modelNo": "ST21-014",
+        "tags": [
+          "promo"
+        ],
+        "latestPrice": 25000,
+        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/ST21-014_p3.png"
+      },
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "st21-014@promo",
+        "identityKey": "st21-014@promo",
+        "name": "モンキー・Ｄ・ルフィ【プロモ】《赤》",
+        "modelNo": "ST21-014",
+        "tags": [
+          "promo"
+        ],
+        "latestPrice": 22000,
+        "imageUrl": "https://www.mercardop.jp/data/mercardop/product/20250907_1bfd0d.png"
+      },
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "st21-014@onepiecemagazine+promo",
+        "identityKey": "st21-014@onepiecemagazine+promo",
+        "name": "モンキー・D・ルフィ【プロモ】《赤》 ONE PIECE magazine版ST21-014",
+        "modelNo": "ONE PIECE magazine版ST21-014",
+        "tags": [
+          "onepiecemagazine",
+          "promo"
+        ],
+        "latestPrice": 10000,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20250907_1bfd0d.png"
+      },
+      {
+        "shopId": "torecard",
+        "shopName": "トレカード秋葉原",
+        "sourceKey": "st21-014@onepiecemagazine+promo",
+        "identityKey": "st21-014@onepiecemagazine+promo",
+        "name": "モンキー・D・ルフィ 【SR】【プロモ】【ONE PIECE magazine】【赤】【ST21-014】",
+        "modelNo": "ONE PIECE magazine版ST21-014",
+        "tags": [
+          "onepiecemagazine",
+          "promo"
+        ],
+        "latestPrice": 8000,
+        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/ST21-014_p3.png"
       }
     ]
   },
@@ -14481,7 +14401,7 @@
           "cs",
           "unopened"
         ],
-        "latestPrice": 1500000,
+        "latestPrice": 1300000,
         "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/ST10-006_p2.jpeg"
       },
       {
@@ -14497,6 +14417,87 @@
         ],
         "latestPrice": 1200000,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20231204_786a59.png"
+      }
+    ]
+  },
+  {
+    "candidateId": "candidate_OP05-091_cs_unopened",
+    "suggestedCanonicalId": "OP05-091_CS_UNOPENED",
+    "canonicalName": "レベッカ【プロモ】《黒》未開封",
+    "modelCode": "OP05-091",
+    "signature": "cs+unopened",
+    "candidateScore": 70,
+    "confidence": 70,
+    "nameScore": 26,
+    "imageScore": null,
+    "imageStats": {
+      "max": null,
+      "median": null,
+      "min": null,
+      "pairCount": 0,
+      "hashedRecords": 0,
+      "totalRecords": 3
+    },
+    "priceStats": {
+      "min": 450000,
+      "max": 750000,
+      "ratio": 1.7
+    },
+    "maxPrice": 750000,
+    "riskLevel": "medium",
+    "warnings": [
+      "同一店舗の複数商品を含む（mercard 2件）",
+      "店舗間の画像比較データなし"
+    ],
+    "duplicateShops": [
+      {
+        "shopId": "mercard",
+        "count": 2
+      }
+    ],
+    "conditionConflict": false,
+    "records": [
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "op05-091@promo+unopened",
+        "identityKey": "op05-091@promo+unopened",
+        "name": "レベッカ【プロモ】《黒》未開封",
+        "modelNo": "OP05-091",
+        "tags": [
+          "cs",
+          "unopened"
+        ],
+        "latestPrice": 750000,
+        "imageUrl": "https://www.mercardop.jp/data/mercardop/product/20241218_84046c.png"
+      },
+      {
+        "shopId": "torecard",
+        "shopName": "トレカード秋葉原",
+        "sourceKey": "op05-091@cs+unopened",
+        "identityKey": "op05-091@cs+unopened",
+        "name": "レベッカ 【SR】【パラレル】【プロモ】【チャンピオンシップ】【黒】【OP05-091】【未開封】",
+        "modelNo": "チャンピオンシップ版OP05-091",
+        "tags": [
+          "cs",
+          "unopened"
+        ],
+        "latestPrice": 500000,
+        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP05-091.png"
+      },
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "op05-091@cs+unopened",
+        "identityKey": "op05-091@cs+unopened",
+        "name": "レベッカ【プロモ】《黒》未開封",
+        "modelNo": "チャンピオンシップ版OP05-091",
+        "tags": [
+          "cs",
+          "unopened"
+        ],
+        "latestPrice": 450000,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20241218_84046c.png"
       }
     ]
   },
@@ -14600,94 +14601,13 @@
     ]
   },
   {
-    "candidateId": "candidate_OP05-091_cs_unopened",
-    "suggestedCanonicalId": "OP05-091_CS_UNOPENED",
-    "canonicalName": "レベッカ【プロモ】《黒》未開封",
-    "modelCode": "OP05-091",
-    "signature": "cs+unopened",
-    "candidateScore": 69,
-    "confidence": 69,
-    "nameScore": 26,
-    "imageScore": null,
-    "imageStats": {
-      "max": null,
-      "median": null,
-      "min": null,
-      "pairCount": 0,
-      "hashedRecords": 0,
-      "totalRecords": 3
-    },
-    "priceStats": {
-      "min": 400000,
-      "max": 750000,
-      "ratio": 1.9
-    },
-    "maxPrice": 750000,
-    "riskLevel": "medium",
-    "warnings": [
-      "同一店舗の複数商品を含む（mercard 2件）",
-      "店舗間の画像比較データなし"
-    ],
-    "duplicateShops": [
-      {
-        "shopId": "mercard",
-        "count": 2
-      }
-    ],
-    "conditionConflict": false,
-    "records": [
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "op05-091@promo+unopened",
-        "identityKey": "op05-091@promo+unopened",
-        "name": "レベッカ【プロモ】《黒》未開封",
-        "modelNo": "OP05-091",
-        "tags": [
-          "cs",
-          "unopened"
-        ],
-        "latestPrice": 750000,
-        "imageUrl": "https://www.mercardop.jp/data/mercardop/product/20241218_84046c.png"
-      },
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "op05-091@cs+unopened",
-        "identityKey": "op05-091@cs+unopened",
-        "name": "レベッカ【プロモ】《黒》未開封",
-        "modelNo": "チャンピオンシップ版OP05-091",
-        "tags": [
-          "cs",
-          "unopened"
-        ],
-        "latestPrice": 450000,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20241218_84046c.png"
-      },
-      {
-        "shopId": "torecard",
-        "shopName": "トレカード秋葉原",
-        "sourceKey": "op05-091@cs+unopened",
-        "identityKey": "op05-091@cs+unopened",
-        "name": "レベッカ 【SR】【パラレル】【プロモ】【チャンピオンシップ】【黒】【OP05-091】【未開封】",
-        "modelNo": "チャンピオンシップ版OP05-091",
-        "tags": [
-          "cs",
-          "unopened"
-        ],
-        "latestPrice": 400000,
-        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP05-091.png"
-      }
-    ]
-  },
-  {
     "candidateId": "candidate_OP14-120_cs_unopened",
     "suggestedCanonicalId": "OP14-120_CS_UNOPENED",
     "canonicalName": "クロコダイル【プロモ】《黒》未開封",
     "modelCode": "OP14-120",
     "signature": "cs+unopened",
-    "candidateScore": 67,
-    "confidence": 67,
+    "candidateScore": 68,
+    "confidence": 68,
     "nameScore": 17,
     "imageScore": null,
     "imageStats": {
@@ -14699,9 +14619,9 @@
       "totalRecords": 4
     },
     "priceStats": {
-      "min": 350000,
+      "min": 400000,
       "max": 600000,
-      "ratio": 1.7
+      "ratio": 1.5
     },
     "maxPrice": 600000,
     "riskLevel": "medium",
@@ -14774,7 +14694,7 @@
           "cs",
           "unopened"
         ],
-        "latestPrice": 350000,
+        "latestPrice": 400000,
         "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP14-120_x1.png"
       }
     ]
@@ -14884,8 +14804,8 @@
     "canonicalName": "ネフェルタリ・ビビ【プロモ】《黒》未開封",
     "modelCode": "OP05-086",
     "signature": "cs+unopened",
-    "candidateScore": 67,
-    "confidence": 67,
+    "candidateScore": 68,
+    "confidence": 68,
     "nameScore": 17,
     "imageScore": null,
     "imageStats": {
@@ -14897,9 +14817,9 @@
       "totalRecords": 3
     },
     "priceStats": {
-      "min": 200000,
+      "min": 250000,
       "max": 350000,
-      "ratio": 1.8
+      "ratio": 1.4
     },
     "maxPrice": 350000,
     "riskLevel": "medium",
@@ -14930,6 +14850,20 @@
         "imageUrl": "https://www.mercardop.jp/data/mercardop/product/20240914_1f14f7.png"
       },
       {
+        "shopId": "torecard",
+        "shopName": "トレカード秋葉原",
+        "sourceKey": "op05-086@cs+unopened",
+        "identityKey": "op05-086@cs+unopened",
+        "name": "ネフェルタリ・ビビ 【R】【パラレル】【プロモ】【チャンピオンシップ】【黒】【OP05-086】【未開封】",
+        "modelNo": "チャンピオンシップ版OP05-086",
+        "tags": [
+          "cs",
+          "unopened"
+        ],
+        "latestPrice": 270000,
+        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP05-086_p1.jpeg"
+      },
+      {
         "shopId": "mercard",
         "shopName": "メルカード",
         "sourceKey": "op05-086@cs+unopened",
@@ -14942,20 +14876,6 @@
         ],
         "latestPrice": 250000,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20240914_1f14f7.png"
-      },
-      {
-        "shopId": "torecard",
-        "shopName": "トレカード秋葉原",
-        "sourceKey": "op05-086@cs+unopened",
-        "identityKey": "op05-086@cs+unopened",
-        "name": "ネフェルタリ・ビビ 【R】【パラレル】【プロモ】【チャンピオンシップ】【黒】【OP05-086】【未開封】",
-        "modelNo": "チャンピオンシップ版OP05-086",
-        "tags": [
-          "cs",
-          "unopened"
-        ],
-        "latestPrice": 200000,
-        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP05-086_p1.jpeg"
       }
     ]
   },
@@ -14979,10 +14899,10 @@
     },
     "priceStats": {
       "min": 200000,
-      "max": 270000,
-      "ratio": 1.4
+      "max": 250000,
+      "ratio": 1.3
     },
-    "maxPrice": 270000,
+    "maxPrice": 250000,
     "riskLevel": "medium",
     "warnings": [
       "同一店舗の複数商品を含む（torecard 2件、mercard 2件）",
@@ -15000,20 +14920,6 @@
     ],
     "conditionConflict": false,
     "records": [
-      {
-        "shopId": "torecard",
-        "shopName": "トレカード秋葉原",
-        "sourceKey": "st10-013@cs+unopened",
-        "identityKey": "st10-013@cs+unopened",
-        "name": "ユースタス・キッド 【SR】【パラレル】【プロモ】【チャンピオンシップ】【未開封】【紫】【ST10-013】",
-        "modelNo": "チャンピオンシップ版ST10-013",
-        "tags": [
-          "cs",
-          "unopened"
-        ],
-        "latestPrice": 270000,
-        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/ST10-013_p2.jpeg"
-      },
       {
         "shopId": "torecard",
         "shopName": "トレカード秋葉原",
@@ -15041,6 +14947,20 @@
         ],
         "latestPrice": 250000,
         "imageUrl": "https://www.mercardop.jp/data/mercardop/product/20231015_8a1f3b.jpg"
+      },
+      {
+        "shopId": "torecard",
+        "shopName": "トレカード秋葉原",
+        "sourceKey": "st10-013@cs+unopened",
+        "identityKey": "st10-013@cs+unopened",
+        "name": "ユースタス・キッド 【SR】【パラレル】【プロモ】【チャンピオンシップ】【未開封】【紫】【ST10-013】",
+        "modelNo": "チャンピオンシップ版ST10-013",
+        "tags": [
+          "cs",
+          "unopened"
+        ],
+        "latestPrice": 220000,
+        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/ST10-013_p2.jpeg"
       },
       {
         "shopId": "mercard",
@@ -15158,105 +15078,6 @@
     ]
   },
   {
-    "candidateId": "candidate_OP03-112_cs_unopened",
-    "suggestedCanonicalId": "OP03-112_CS_UNOPENED",
-    "canonicalName": "シャーロット・プリン【プロモ】《黄》未開封",
-    "modelCode": "OP03-112",
-    "signature": "cs+unopened",
-    "candidateScore": 69,
-    "confidence": 69,
-    "nameScore": 22,
-    "imageScore": null,
-    "imageStats": {
-      "max": null,
-      "median": null,
-      "min": null,
-      "pairCount": 0,
-      "hashedRecords": 0,
-      "totalRecords": 4
-    },
-    "priceStats": {
-      "min": 160000,
-      "max": 220000,
-      "ratio": 1.4
-    },
-    "maxPrice": 220000,
-    "riskLevel": "medium",
-    "warnings": [
-      "同一店舗の複数商品を含む（torecard 2件、mercard 2件）",
-      "店舗間の画像比較データなし"
-    ],
-    "duplicateShops": [
-      {
-        "shopId": "torecard",
-        "count": 2
-      },
-      {
-        "shopId": "mercard",
-        "count": 2
-      }
-    ],
-    "conditionConflict": false,
-    "records": [
-      {
-        "shopId": "torecard",
-        "shopName": "トレカード秋葉原",
-        "sourceKey": "op03-112@cs+unopened",
-        "identityKey": "op03-112@cs+unopened",
-        "name": "シャーロット・プリン 【R】【パラレル】【プロモ】【未開封】【チャンピオンシップ】【黄】【OP03-112】",
-        "modelNo": "チャンピオンシップ版OP03-112",
-        "tags": [
-          "cs",
-          "unopened"
-        ],
-        "latestPrice": 220000,
-        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP03-112_p2.jpeg"
-      },
-      {
-        "shopId": "torecard",
-        "shopName": "トレカード秋葉原",
-        "sourceKey": "op03-112@promo+unopened",
-        "identityKey": "op03-112@promo+unopened",
-        "name": "シャーロット・プリン【プロモ】《黄》未開封",
-        "modelNo": "OP03-112",
-        "tags": [
-          "cs",
-          "unopened"
-        ],
-        "latestPrice": 190000,
-        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP03-112_p2.jpeg"
-      },
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "op03-112@promo+unopened",
-        "identityKey": "op03-112@promo+unopened",
-        "name": "シャーロット・プリン【プロモ】《黄》未開封",
-        "modelNo": "OP03-112",
-        "tags": [
-          "cs",
-          "unopened"
-        ],
-        "latestPrice": 190000,
-        "imageUrl": "https://www.mercardop.jp/data/mercardop/product/20240406_9d6d9e.png"
-      },
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "op03-112@cs+unopened",
-        "identityKey": "op03-112@cs+unopened",
-        "name": "シャーロット・プリン【プロモ】《黄》未開封",
-        "modelNo": "チャンピオンシップ版OP03-112",
-        "tags": [
-          "cs",
-          "unopened"
-        ],
-        "latestPrice": 160000,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20240406_9d6d9e.png"
-      }
-    ]
-  },
-  {
     "candidateId": "candidate_OP09-009_cs_unopened",
     "suggestedCanonicalId": "OP09-009_CS_UNOPENED",
     "canonicalName": "ベン・ベックマン 【プロモ】《赤》未開封",
@@ -15336,7 +15157,7 @@
           "cs",
           "unopened"
         ],
-        "latestPrice": 130000,
+        "latestPrice": 120000,
         "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP09-009_p2.png"
       },
       {
@@ -15456,8 +15277,8 @@
     "canonicalName": "しらほし【プロモ】《黄》未開封",
     "modelCode": "OP03-116",
     "signature": "cs+unopened",
-    "candidateScore": 70,
-    "confidence": 70,
+    "candidateScore": 71,
+    "confidence": 71,
     "nameScore": 26,
     "imageScore": null,
     "imageStats": {
@@ -15469,9 +15290,9 @@
       "totalRecords": 3
     },
     "priceStats": {
-      "min": 140000,
+      "min": 170000,
       "max": 200000,
-      "ratio": 1.4
+      "ratio": 1.2
     },
     "maxPrice": 200000,
     "riskLevel": "medium",
@@ -15526,7 +15347,7 @@
           "cs",
           "unopened"
         ],
-        "latestPrice": 140000,
+        "latestPrice": 170000,
         "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP03-116_p5.jpeg"
       }
     ]
@@ -15550,7 +15371,7 @@
       "totalRecords": 4
     },
     "priceStats": {
-      "min": 150000,
+      "min": 160000,
       "max": 200000,
       "ratio": 1.3
     },
@@ -15601,6 +15422,20 @@
         "imageUrl": "https://www.mercardop.jp/data/mercardop/product/20240406_f85807.png"
       },
       {
+        "shopId": "torecard",
+        "shopName": "トレカード秋葉原",
+        "sourceKey": "op03-123@cs+unopened",
+        "identityKey": "op03-123@cs+unopened",
+        "name": "シャーロット・カタクリ 【シークレット】【パラレル】【プロモ】【未開封】【チャンピオンシップ】【黄】【OP03-123】",
+        "modelNo": "チャンピオンシップ版OP03-123",
+        "tags": [
+          "cs",
+          "unopened"
+        ],
+        "latestPrice": 170000,
+        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP03-123_p2.jpeg"
+      },
+      {
         "shopId": "mercard",
         "shopName": "メルカード",
         "sourceKey": "op03-123@cs+unopened",
@@ -15613,20 +15448,105 @@
         ],
         "latestPrice": 160000,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20240406_f85807.png"
+      }
+    ]
+  },
+  {
+    "candidateId": "candidate_OP03-112_cs_unopened",
+    "suggestedCanonicalId": "OP03-112_CS_UNOPENED",
+    "canonicalName": "シャーロット・プリン【プロモ】《黄》未開封",
+    "modelCode": "OP03-112",
+    "signature": "cs+unopened",
+    "candidateScore": 70,
+    "confidence": 70,
+    "nameScore": 22,
+    "imageScore": null,
+    "imageStats": {
+      "max": null,
+      "median": null,
+      "min": null,
+      "pairCount": 0,
+      "hashedRecords": 0,
+      "totalRecords": 4
+    },
+    "priceStats": {
+      "min": 160000,
+      "max": 190000,
+      "ratio": 1.2
+    },
+    "maxPrice": 190000,
+    "riskLevel": "medium",
+    "warnings": [
+      "同一店舗の複数商品を含む（torecard 2件、mercard 2件）",
+      "店舗間の画像比較データなし"
+    ],
+    "duplicateShops": [
+      {
+        "shopId": "torecard",
+        "count": 2
       },
+      {
+        "shopId": "mercard",
+        "count": 2
+      }
+    ],
+    "conditionConflict": false,
+    "records": [
       {
         "shopId": "torecard",
         "shopName": "トレカード秋葉原",
-        "sourceKey": "op03-123@cs+unopened",
-        "identityKey": "op03-123@cs+unopened",
-        "name": "シャーロット・カタクリ 【シークレット】【パラレル】【プロモ】【未開封】【チャンピオンシップ】【黄】【OP03-123】",
-        "modelNo": "チャンピオンシップ版OP03-123",
+        "sourceKey": "op03-112@promo+unopened",
+        "identityKey": "op03-112@promo+unopened",
+        "name": "シャーロット・プリン【プロモ】《黄》未開封",
+        "modelNo": "OP03-112",
         "tags": [
           "cs",
           "unopened"
         ],
-        "latestPrice": 150000,
-        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP03-123_p2.jpeg"
+        "latestPrice": 190000,
+        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP03-112_p2.jpeg"
+      },
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "op03-112@promo+unopened",
+        "identityKey": "op03-112@promo+unopened",
+        "name": "シャーロット・プリン【プロモ】《黄》未開封",
+        "modelNo": "OP03-112",
+        "tags": [
+          "cs",
+          "unopened"
+        ],
+        "latestPrice": 190000,
+        "imageUrl": "https://www.mercardop.jp/data/mercardop/product/20240406_9d6d9e.png"
+      },
+      {
+        "shopId": "torecard",
+        "shopName": "トレカード秋葉原",
+        "sourceKey": "op03-112@cs+unopened",
+        "identityKey": "op03-112@cs+unopened",
+        "name": "シャーロット・プリン 【R】【パラレル】【プロモ】【未開封】【チャンピオンシップ】【黄】【OP03-112】",
+        "modelNo": "チャンピオンシップ版OP03-112",
+        "tags": [
+          "cs",
+          "unopened"
+        ],
+        "latestPrice": 170000,
+        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP03-112_p2.jpeg"
+      },
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "op03-112@cs+unopened",
+        "identityKey": "op03-112@cs+unopened",
+        "name": "シャーロット・プリン【プロモ】《黄》未開封",
+        "modelNo": "チャンピオンシップ版OP03-112",
+        "tags": [
+          "cs",
+          "unopened"
+        ],
+        "latestPrice": 160000,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/20240406_9d6d9e.png"
       }
     ]
   },
@@ -15682,20 +15602,6 @@
         "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP06-119_p3.png"
       },
       {
-        "shopId": "torecard",
-        "shopName": "トレカード秋葉原",
-        "sourceKey": "op06-119@comic+prb02",
-        "identityKey": "op06-119@comic+prb02",
-        "name": "サンジ 【PRB-02】【シークレット】【スーパーパラレル】【青】【OP06-119】",
-        "modelNo": "OP06-119[PRB02]",
-        "tags": [
-          "comic",
-          "prb02"
-        ],
-        "latestPrice": 170000,
-        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP06-119_p3.png"
-      },
-      {
         "shopId": "mercard",
         "shopName": "メルカード",
         "sourceKey": "op06-119@comic",
@@ -15708,6 +15614,99 @@
         ],
         "latestPrice": 120000,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/PRB02/101.png"
+      },
+      {
+        "shopId": "torecard",
+        "shopName": "トレカード秋葉原",
+        "sourceKey": "op06-119@comic+prb02",
+        "identityKey": "op06-119@comic+prb02",
+        "name": "サンジ 【PRB-02】【シークレット】【スーパーパラレル】【青】【OP06-119】",
+        "modelNo": "OP06-119[PRB02]",
+        "tags": [
+          "comic",
+          "prb02"
+        ],
+        "latestPrice": 120000,
+        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP06-119_p3.png"
+      }
+    ]
+  },
+  {
+    "candidateId": "candidate_OP11-118_comic",
+    "suggestedCanonicalId": "OP11-118_COMIC",
+    "canonicalName": "モンキー・D・ルフィ【コミック版パラレル】《青》",
+    "modelCode": "OP11-118",
+    "signature": "comic",
+    "candidateScore": 67,
+    "confidence": 67,
+    "nameScore": 19,
+    "imageScore": null,
+    "imageStats": {
+      "max": null,
+      "median": null,
+      "min": null,
+      "pairCount": 0,
+      "hashedRecords": 1,
+      "totalRecords": 3
+    },
+    "priceStats": {
+      "min": 40000,
+      "max": 110000,
+      "ratio": 2.8
+    },
+    "maxPrice": 110000,
+    "riskLevel": "medium",
+    "warnings": [
+      "同一店舗の複数商品を含む（mercard 2件）",
+      "店舗間の画像比較データなし"
+    ],
+    "duplicateShops": [
+      {
+        "shopId": "mercard",
+        "count": 2
+      }
+    ],
+    "conditionConflict": false,
+    "records": [
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "op11-118@comic",
+        "identityKey": "op11-118@comic",
+        "name": "モンキー・D・ルフィ【コミック版パラレル】《青》 OP11-118",
+        "modelNo": "OP11-118",
+        "tags": [
+          "comic"
+        ],
+        "latestPrice": 110000,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP11/126.png"
+      },
+      {
+        "shopId": "torecard",
+        "shopName": "トレカード秋葉原",
+        "sourceKey": "op11-118@comic",
+        "identityKey": "op11-118@comic",
+        "name": "モンキー・Ｄ・ルフィ 【シークレット】【スーパーパラレル】【青】【OP11-118】",
+        "modelNo": "OP11-118",
+        "tags": [
+          "comic"
+        ],
+        "latestPrice": 100000,
+        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP11-118_p2.png"
+      },
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "op11-118@comic+コミック",
+        "identityKey": "op11-118@comic+コミック",
+        "name": "モンキー・D・ルフィ【コミック版パラレル】《青》",
+        "modelNo": "コミックパラレル版OP11-118",
+        "tags": [
+          "comic",
+          "コミック"
+        ],
+        "latestPrice": 40000,
+        "imageUrl": ""
       }
     ]
   },
@@ -20378,8 +20377,8 @@
     "canonicalName": "モンキー・D・ルフィ【海賊団スーパーパラレル】《黄》 EB04-061『OP17』",
     "modelCode": "EB04-061",
     "signature": "comic",
-    "candidateScore": 78,
-    "confidence": 78,
+    "candidateScore": 77,
+    "confidence": 77,
     "nameScore": 52,
     "imageScore": null,
     "imageStats": {
@@ -20391,9 +20390,9 @@
       "totalRecords": 2
     },
     "priceStats": {
-      "min": 1000000,
+      "min": 950000,
       "max": 1100000,
-      "ratio": 1.1
+      "ratio": 1.2
     },
     "maxPrice": 1100000,
     "riskLevel": "low",
@@ -20429,7 +20428,7 @@
           "comic",
           "海賊団"
         ],
-        "latestPrice": 1000000,
+        "latestPrice": 950000,
         "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/EB04-061_p3.png"
       }
     ]
@@ -20565,71 +20564,6 @@
     ]
   },
   {
-    "candidateId": "candidate_OP09-093_gold_parallel_sp",
-    "suggestedCanonicalId": "OP09-093_GOLD_PARALLEL_SP",
-    "canonicalName": "マーシャル・D・ティーチ『金』【三周年SPパラレル】《黒》 SPOP09-093『OP12』",
-    "modelCode": "OP09-093",
-    "signature": "gold+parallel+sp",
-    "candidateScore": 70,
-    "confidence": 70,
-    "nameScore": 24,
-    "imageScore": null,
-    "imageStats": {
-      "max": null,
-      "median": null,
-      "min": null,
-      "pairCount": 0,
-      "hashedRecords": 1,
-      "totalRecords": 2
-    },
-    "priceStats": {
-      "min": 180000,
-      "max": 250000,
-      "ratio": 1.4
-    },
-    "maxPrice": 250000,
-    "riskLevel": "low",
-    "warnings": [
-      "店舗間の画像比較データなし"
-    ],
-    "duplicateShops": [],
-    "conditionConflict": false,
-    "records": [
-      {
-        "shopId": "torecard",
-        "shopName": "トレカード秋葉原",
-        "sourceKey": "op09-093@gold+parallel+sp",
-        "identityKey": "op09-093@gold+parallel+sp",
-        "name": "マーシャル・D・ティーチ 【金】【SR】【SP】【パラレル】【黒】【OP09-093】",
-        "modelNo": "OP09-093",
-        "tags": [
-          "gold",
-          "parallel",
-          "sp"
-        ],
-        "latestPrice": 250000,
-        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP09-093_p5.png"
-      },
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "op09-093@gold+op12+parallel+sp+三周年",
-        "identityKey": "op09-093@gold+op12+parallel+sp+三周年",
-        "name": "マーシャル・D・ティーチ『金』【三周年SPパラレル】《黒》 SPOP09-093『OP12』",
-        "modelNo": "SPOP09-093『OP12』",
-        "tags": [
-          "gold",
-          "op12",
-          "parallel",
-          "sp",
-          "三周年"
-        ],
-        "latestPrice": 180000,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP12/121.png"
-      }
-    ]
-  },
-  {
     "candidateId": "candidate_ST10-006_anniv1_en_promo",
     "suggestedCanonicalId": "ST10-006_ANNIV1_EN_PROMO",
     "canonicalName": "モンキー・D・ルフィ【プロモ】《赤》【英語版 1nd ANNIVERSARY SET】※浮世絵",
@@ -20692,6 +20626,71 @@
         ],
         "latestPrice": 130000,
         "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/ST10-006_x1.jpg"
+      }
+    ]
+  },
+  {
+    "candidateId": "candidate_OP09-093_gold_parallel_sp",
+    "suggestedCanonicalId": "OP09-093_GOLD_PARALLEL_SP",
+    "canonicalName": "マーシャル・D・ティーチ『金』【三周年SPパラレル】《黒》 SPOP09-093『OP12』",
+    "modelCode": "OP09-093",
+    "signature": "gold+parallel+sp",
+    "candidateScore": 71,
+    "confidence": 71,
+    "nameScore": 24,
+    "imageScore": null,
+    "imageStats": {
+      "max": null,
+      "median": null,
+      "min": null,
+      "pairCount": 0,
+      "hashedRecords": 1,
+      "totalRecords": 2
+    },
+    "priceStats": {
+      "min": 170000,
+      "max": 180000,
+      "ratio": 1.1
+    },
+    "maxPrice": 180000,
+    "riskLevel": "low",
+    "warnings": [
+      "店舗間の画像比較データなし"
+    ],
+    "duplicateShops": [],
+    "conditionConflict": false,
+    "records": [
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "op09-093@gold+op12+parallel+sp+三周年",
+        "identityKey": "op09-093@gold+op12+parallel+sp+三周年",
+        "name": "マーシャル・D・ティーチ『金』【三周年SPパラレル】《黒》 SPOP09-093『OP12』",
+        "modelNo": "SPOP09-093『OP12』",
+        "tags": [
+          "gold",
+          "op12",
+          "parallel",
+          "sp",
+          "三周年"
+        ],
+        "latestPrice": 180000,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP12/121.png"
+      },
+      {
+        "shopId": "torecard",
+        "shopName": "トレカード秋葉原",
+        "sourceKey": "op09-093@gold+parallel+sp",
+        "identityKey": "op09-093@gold+parallel+sp",
+        "name": "マーシャル・D・ティーチ 【金】【SR】【SP】【パラレル】【黒】【OP09-093】",
+        "modelNo": "OP09-093",
+        "tags": [
+          "gold",
+          "parallel",
+          "sp"
+        ],
+        "latestPrice": 170000,
+        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP09-093_p5.png"
       }
     ]
   },
@@ -20886,6 +20885,66 @@
     ]
   },
   {
+    "candidateId": "candidate_OP17-005_comic",
+    "suggestedCanonicalId": "OP17-005_COMIC",
+    "canonicalName": "エドワード・ニューゲート【コミック版パラレル】《赤》 OP17-005",
+    "modelCode": "OP17-005",
+    "signature": "comic",
+    "candidateScore": 70,
+    "confidence": 70,
+    "nameScore": 21,
+    "imageScore": null,
+    "imageStats": {
+      "max": null,
+      "median": null,
+      "min": null,
+      "pairCount": 0,
+      "hashedRecords": 0,
+      "totalRecords": 2
+    },
+    "priceStats": {
+      "min": 65000,
+      "max": 70000,
+      "ratio": 1.1
+    },
+    "maxPrice": 70000,
+    "riskLevel": "low",
+    "warnings": [
+      "店舗間の画像比較データなし"
+    ],
+    "duplicateShops": [],
+    "conditionConflict": false,
+    "records": [
+      {
+        "shopId": "torecard",
+        "shopName": "トレカード秋葉原",
+        "sourceKey": "op17-005@comic",
+        "identityKey": "op17-005@comic",
+        "name": "エドワード・ニューゲート 【SR】【スーパーパラレル】【赤】【OP17-005】",
+        "modelNo": "OP17-005",
+        "tags": [
+          "comic"
+        ],
+        "latestPrice": 70000,
+        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP17-005_p2.png"
+      },
+      {
+        "shopId": "mercard",
+        "shopName": "メルカード",
+        "sourceKey": "op17-005@comic+コミック",
+        "identityKey": "op17-005@comic+コミック",
+        "name": "エドワード・ニューゲート【コミック版パラレル】《赤》 OP17-005",
+        "modelNo": "コミックパラレル版OP17-005",
+        "tags": [
+          "comic",
+          "コミック"
+        ],
+        "latestPrice": 65000,
+        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP17/123.png"
+      }
+    ]
+  },
+  {
     "candidateId": "candidate_OP09-004_gold_parallel_sp",
     "suggestedCanonicalId": "OP09-004_GOLD_PARALLEL_SP",
     "canonicalName": "シャンクス『金』【三周年SPパラレル】《赤》 SPOP09-004『OP13』",
@@ -20905,10 +20964,10 @@
     },
     "priceStats": {
       "min": 65000,
-      "max": 75000,
-      "ratio": 1.2
+      "max": 70000,
+      "ratio": 1.1
     },
-    "maxPrice": 75000,
+    "maxPrice": 70000,
     "riskLevel": "low",
     "warnings": [
       "店舗間の画像比較データなし"
@@ -20928,7 +20987,7 @@
           "parallel",
           "sp"
         ],
-        "latestPrice": 75000,
+        "latestPrice": 70000,
         "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP09-004_p5.png"
       },
       {
@@ -21013,73 +21072,13 @@
     ]
   },
   {
-    "candidateId": "candidate_OP17-005_comic",
-    "suggestedCanonicalId": "OP17-005_COMIC",
-    "canonicalName": "エドワード・ニューゲート【コミック版パラレル】《赤》 OP17-005",
-    "modelCode": "OP17-005",
-    "signature": "comic",
-    "candidateScore": 70,
-    "confidence": 70,
-    "nameScore": 21,
-    "imageScore": null,
-    "imageStats": {
-      "max": null,
-      "median": null,
-      "min": null,
-      "pairCount": 0,
-      "hashedRecords": 0,
-      "totalRecords": 2
-    },
-    "priceStats": {
-      "min": 65000,
-      "max": 65000,
-      "ratio": 1
-    },
-    "maxPrice": 65000,
-    "riskLevel": "low",
-    "warnings": [
-      "店舗間の画像比較データなし"
-    ],
-    "duplicateShops": [],
-    "conditionConflict": false,
-    "records": [
-      {
-        "shopId": "torecard",
-        "shopName": "トレカード秋葉原",
-        "sourceKey": "op17-005@comic",
-        "identityKey": "op17-005@comic",
-        "name": "エドワード・ニューゲート 【SR】【スーパーパラレル】【赤】【OP17-005】",
-        "modelNo": "OP17-005",
-        "tags": [
-          "comic"
-        ],
-        "latestPrice": 65000,
-        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP17-005_p2.png"
-      },
-      {
-        "shopId": "mercard",
-        "shopName": "メルカード",
-        "sourceKey": "op17-005@comic+コミック",
-        "identityKey": "op17-005@comic+コミック",
-        "name": "エドワード・ニューゲート【コミック版パラレル】《赤》 OP17-005",
-        "modelNo": "コミックパラレル版OP17-005",
-        "tags": [
-          "comic",
-          "コミック"
-        ],
-        "latestPrice": 65000,
-        "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP17/123.png"
-      }
-    ]
-  },
-  {
     "candidateId": "candidate_OP17-112_comic",
     "suggestedCanonicalId": "OP17-112_COMIC",
     "canonicalName": "シャーロット・リンリン【コミック版パラレル】《黄》 OP17-112",
     "modelCode": "OP17-112",
     "signature": "comic",
-    "candidateScore": 69,
-    "confidence": 69,
+    "candidateScore": 68,
+    "confidence": 68,
     "nameScore": 17,
     "imageScore": null,
     "imageStats": {
@@ -21091,9 +21090,9 @@
       "totalRecords": 2
     },
     "priceStats": {
-      "min": 60000,
+      "min": 52000,
       "max": 65000,
-      "ratio": 1.1
+      "ratio": 1.3
     },
     "maxPrice": 65000,
     "riskLevel": "low",
@@ -21127,7 +21126,7 @@
         "tags": [
           "comic"
         ],
-        "latestPrice": 60000,
+        "latestPrice": 52000,
         "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP17-112_p2.png"
       }
     ]
@@ -21151,9 +21150,9 @@
       "totalRecords": 2
     },
     "priceStats": {
-      "min": 55000,
+      "min": 60000,
       "max": 65000,
-      "ratio": 1.2
+      "ratio": 1.1
     },
     "maxPrice": 65000,
     "riskLevel": "low",
@@ -21187,7 +21186,7 @@
         "tags": [
           "comic"
         ],
-        "latestPrice": 55000,
+        "latestPrice": 60000,
         "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP17-062_p2.png"
       }
     ]
@@ -21339,10 +21338,10 @@
     },
     "priceStats": {
       "min": 50000,
-      "max": 55000,
-      "ratio": 1.1
+      "max": 52000,
+      "ratio": 1
     },
-    "maxPrice": 55000,
+    "maxPrice": 52000,
     "riskLevel": "low",
     "warnings": [
       "店舗間の画像比較データなし"
@@ -21360,7 +21359,7 @@
         "tags": [
           "comic"
         ],
-        "latestPrice": 55000,
+        "latestPrice": 52000,
         "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/EB05-014_p2.png"
       },
       {
@@ -21681,7 +21680,7 @@
       {
         "shopId": "torecard",
         "shopName": "トレカード秋葉原",
-        "sourceKey": "op06-069@asia+flagship+promo+unopened",
+        "sourceKey": "op06-069@asia+promo+unopened",
         "identityKey": "op06-069@asia+flagship+promo+unopened",
         "name": "ヴィンスモーク・レイジュ 【SR】【パラレル】【プロモ】【未開封】【Asia】【フラッグシップバトル】【紫】【OP06-069】",
         "modelNo": "OP06-069",
@@ -21747,7 +21746,7 @@
       {
         "shopId": "torecard",
         "shopName": "トレカード秋葉原",
-        "sourceKey": "op09-069@asia+flagship+promo+unopened",
+        "sourceKey": "op09-069@asia+promo+unopened",
         "identityKey": "op09-069@asia+flagship+promo+unopened",
         "name": "トラファルガー・ロー 【R】【パラレル】【プロモ】【未開封】【Asia】【フラッグシップバトル】【紫】【OP09-069】",
         "modelNo": "OP09-069",
@@ -23671,7 +23670,7 @@
       {
         "shopId": "torecard",
         "shopName": "トレカード秋葉原",
-        "sourceKey": "op06-093@asia+flagship+promo+unopened",
+        "sourceKey": "op06-093@asia+promo+unopened",
         "identityKey": "op06-093@asia+flagship+promo+unopened",
         "name": "ペローナ 【SR】【パラレル】【プロモ】【未開封】【Asia】【フラッグシップバトル】【黒】【OP06-093】",
         "modelNo": "OP06-093",
@@ -24975,7 +24974,7 @@
       {
         "shopId": "torecard",
         "shopName": "トレカード秋葉原",
-        "sourceKey": "op08-067@asia+flagship+promo+unopened",
+        "sourceKey": "op08-067@asia+promo+unopened",
         "identityKey": "op08-067@asia+flagship+promo+unopened",
         "name": "シャーロット・プリン 【R】【パラレル】【プロモ】【未開封】【Asia】【フラッグシップバトル】【紫】【OP08-067】",
         "modelNo": "OP08-067",
@@ -25832,7 +25831,7 @@
       {
         "shopId": "torecard",
         "shopName": "トレカード秋葉原",
-        "sourceKey": "eb01-012@asia+flagship+promo+unopened",
+        "sourceKey": "eb01-012@asia+promo+unopened",
         "identityKey": "eb01-012@asia+flagship+promo+unopened",
         "name": "キャベンディッシュ 【SR】【パラレル】【プロモ】【未開封】【Asia】【フラッグシップバトル】【緑】【EB01-012】",
         "modelNo": "EB01-012",
@@ -26265,7 +26264,7 @@
       {
         "shopId": "torecard",
         "shopName": "トレカード秋葉原",
-        "sourceKey": "op08-084@asia+flagship+promo+unopened",
+        "sourceKey": "op08-084@asia+promo+unopened",
         "identityKey": "op08-084@asia+flagship+promo+unopened",
         "name": "ジャック 【SR】【パラレル】【プロモ】【未開封】【フラッグシップバトル】【Asia】【黒】【OP08-084】",
         "modelNo": "OP08-084",
