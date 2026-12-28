@@ -1017,15 +1017,15 @@
       "totalRecords": 4
     },
     "priceStats": {
-      "min": 2700,
+      "min": 2300,
       "max": 45000,
-      "ratio": 16.7
+      "ratio": 19.6
     },
     "maxPrice": 45000,
     "riskLevel": "high",
     "warnings": [
       "同一店舗の複数商品を含む（mercard 2件、torecard 2件）",
-      "価格差 約16.7倍（価格は参考情報）",
+      "価格差 約19.6倍（価格は参考情報）",
       "店舗間の画像比較データなし"
     ],
     "duplicateShops": [
@@ -1066,7 +1066,7 @@
           "特別イラスト",
           "箔押し"
         ],
-        "latestPrice": 40000,
+        "latestPrice": 35000,
         "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP18-119_p2.png"
       },
       {
@@ -1093,7 +1093,7 @@
           "parallel",
           "特別イラスト"
         ],
-        "latestPrice": 2700,
+        "latestPrice": 2300,
         "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP18-119_p1.png"
       }
     ]
@@ -1114,23 +1114,27 @@
       "min": null,
       "pairCount": 0,
       "hashedRecords": 0,
-      "totalRecords": 3
+      "totalRecords": 4
     },
     "priceStats": {
-      "min": 3000,
+      "min": 2500,
       "max": 45000,
-      "ratio": 15
+      "ratio": 18
     },
     "maxPrice": 45000,
     "riskLevel": "high",
     "warnings": [
-      "同一店舗の複数商品を含む（mercard 2件）",
-      "価格差 約15倍（価格は参考情報）",
+      "同一店舗の複数商品を含む（mercard 2件、torecard 2件）",
+      "価格差 約18倍（価格は参考情報）",
       "店舗間の画像比較データなし"
     ],
     "duplicateShops": [
       {
         "shopId": "mercard",
+        "count": 2
+      },
+      {
+        "shopId": "torecard",
         "count": 2
       }
     ],
@@ -1149,6 +1153,20 @@
         ],
         "latestPrice": 45000,
         "imageUrl": "https://akihabara-cardshop.com/wp-content/themes/wp/img/product/OP18/126.png"
+      },
+      {
+        "shopId": "torecard",
+        "shopName": "トレカード秋葉原",
+        "sourceKey": "op18-060@leader-parallel+スパ",
+        "identityKey": "op18-060@leader-parallel+スパ",
+        "name": "軍子宮 【スーパーリーダーパラレル】【紫黒】【OP18-060】",
+        "modelNo": "OP18-060",
+        "tags": [
+          "leader-parallel",
+          "スパ"
+        ],
+        "latestPrice": 37000,
+        "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP18-060_p2.png"
       },
       {
         "shopId": "mercard",
@@ -1173,7 +1191,7 @@
         "tags": [
           "leader-parallel"
         ],
-        "latestPrice": 3000,
+        "latestPrice": 2500,
         "imageUrl": "https://torecard3.ocnk.net/data/torecard3/product/OP18-060_p1.png"
       }
     ]

@@ -1,8 +1,8 @@
 {
   "format": "op-tcg-db-variant-map",
   "version": 1,
-  "generatedAt": "2026-12-27T22:07:22.872Z",
-  "catalogGeneratedAt": "2026-12-27T19:50:16.305Z",
+  "generatedAt": "2026-12-28T16:24:15.724Z",
+  "catalogGeneratedAt": "2026-12-28T11:38:24.502Z",
   "mappings": {
     "EB01-001::EB01-001": {
       "priceKey": "eb01-001",
@@ -14584,6 +14584,13 @@
       "confirmedBy": "image-path",
       "cardNumber": "OP18-060",
       "variantId": "OP18-060_p1"
+    },
+    "OP18-060::OP18-060_p2": {
+      "priceKey": "op18-060@leader-parallel+スパ",
+      "method": "image-path",
+      "confirmedBy": "image-path",
+      "cardNumber": "OP18-060",
+      "variantId": "OP18-060_p2"
     },
     "OP18-061::OP18-061": {
       "priceKey": "op18-061",
