@@ -1,8 +1,8 @@
 {
   "format": "op-tcg-db-variant-map",
   "version": 1,
-  "generatedAt": "2026-12-29T23:28:34.103Z",
-  "catalogGeneratedAt": "2026-12-29T17:18:49.305Z",
+  "generatedAt": "2026-12-30T14:07:25.261Z",
+  "catalogGeneratedAt": "2026-12-30T14:04:15.280Z",
   "mappings": {
     "EB01-001::EB01-001": {
       "priceKey": "eb01-001",
@@ -1943,6 +1943,13 @@
       "cardNumber": "EB05-050",
       "variantId": "EB05-050"
     },
+    "EB05-050::EB05-050_p2": {
+      "priceKey": "eb05-050@parallel+promo+スタンダドバトル",
+      "method": "image-path",
+      "confirmedBy": "image-path",
+      "cardNumber": "EB05-050",
+      "variantId": "EB05-050_p2"
+    },
     "EB05-051::EB05-051": {
       "priceKey": "eb05-051",
       "method": "normal-variant-tags",
@@ -2301,7 +2308,7 @@
       "variantId": "OP01-025_p1"
     },
     "OP01-025::OP01-025_p4": {
-      "priceKey": "op01-025@flagship+promo",
+      "priceKey": "op01-025@promo",
       "method": "image-path",
       "confirmedBy": "image-path",
       "cardNumber": "OP01-025",
@@ -15909,7 +15916,7 @@
       "variantId": "ST01-006_p4"
     },
     "ST01-006::ST01-006_p6": {
-      "priceKey": "st01-006@flagship+promo",
+      "priceKey": "st01-006@promo",
       "method": "image-path",
       "confirmedBy": "image-path",
       "cardNumber": "ST01-006",
@@ -16315,7 +16322,7 @@
       "variantId": "ST04-005"
     },
     "ST04-005::ST04-005_p2": {
-      "priceKey": "st04-005@flagship+promo",
+      "priceKey": "st04-005@promo",
       "method": "image-path",
       "confirmedBy": "image-path",
       "cardNumber": "ST04-005",
